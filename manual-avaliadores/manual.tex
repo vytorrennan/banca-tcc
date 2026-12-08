@@ -7,7 +7,6 @@
 \usepackage{lmodern}
 \usepackage[a4paper,margin=2.4cm]{geometry}
 \usepackage{microtype}
-\usepackage{xcolor}
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
@@ -15,61 +14,63 @@
 \usepackage{fancyvrb}
 \usepackage{fvextra}
 \usepackage[hidelinks]{hyperref}
-\usepackage{titlesec}
 
-\definecolor{codigo}{HTML}{F4F5F7}
-\definecolor{borda}{HTML}{C9CDD3}
-\definecolor{tinta}{HTML}{1F3A5F}
-\titleformat{\section}{\Large\bfseries\color{tinta}}{Passo \thesection:}{0.4em}{}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.6em}
-\setlist{itemsep=0.25em,topsep=0.3em}
+\setlist{itemsep=0.15em,topsep=0.4em}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
 \urlstyle{tt}
-
-\DefineVerbatimEnvironment{cmd}{Verbatim}{fontsize=\small,breaklines=true,breakanywhere=true,
-  frame=single,rulecolor=\color{borda},framesep=2.5mm}
+\DefineVerbatimEnvironment{cmd}{Verbatim}{fontsize=\small,breaklines=true,breakanywhere=true,xleftmargin=1.5em}
 \newcommand{\arq}[1]{\texttt{#1}}
-\newcommand{\caixa}[1]{\par\noindent\fcolorbox{borda}{codigo}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small #1}}\par}
 
-\hypersetup{pdftitle={Manual para a Banca Examinadora}, pdfauthor={Vytor Rennan Carvalho}}
+\title{Manual de Acesso e Reprodução para a Banca Examinadora}
+\author{Vytor Rennan Carvalho\\[0.3em]
+  \small Bacharelado em Sistemas de Informação\\
+  \small Instituto Federal do Norte de Minas Gerais (IFNMG), Campus Januária\\
+  \small\href{mailto:imvytorcarvalho@gmail.com}{\texttt{imvytorcarvalho@gmail.com}}}
+\date{Dezembro de 2026}
+\hypersetup{pdftitle={Manual de Acesso e Reprodução para a Banca Examinadora}, pdfauthor={Vytor Rennan Carvalho}}
 
 \begin{document}
 
-\begin{center}
-  {\small\color{gray} INSTITUTO FEDERAL DO NORTE DE MINAS GERAIS · CAMPUS JANUÁRIA}\\[0.2em]
-  {\small\color{gray} Bacharelado em Sistemas de Informação}\\[2.2em]
-  {\huge\bfseries\color{tinta} Manual para a Banca Examinadora}\\[0.8em]
-  {\large Como acessar o código do TCC, testá-lo e conferir os resultados}
-\end{center}
-
-\vspace{1.4em}
-{\color{borda}\hrule height 0.6pt}
-\vspace{1.1em}
-
-\begin{center}
-\renewcommand{\arraystretch}{1.45}
-\begin{tabular}{@{}r@{\hspace{1.2em}}p{11.5cm}@{}}
-  {\small\bfseries\color{tinta} Trabalho}   & \emph{Comunicação Semântica Aplicada a Canais Degradados e Ambientes da Internet das Coisas Robóticas} \\
-  {\small\bfseries\color{tinta} Autor}      & Vytor Rennan Carvalho \\
-  {\small\bfseries\color{tinta} Contato}    & \href{mailto:imvytorcarvalho@gmail.com}{\texttt{imvytorcarvalho@gmail.com}} \\
-  {\small\bfseries\color{tinta} Orientador} & Prof.\ MSc.\ Felipe Augusto Oliveira Mota \\
-  {\small\bfseries\color{tinta} Data}       & Dezembro de 2026 \\
+\begin{titlepage}
+\centering
+{\large INSTITUTO FEDERAL DO NORTE DE MINAS GERAIS\par}
+{\large CAMPUS JANUÁRIA\par}
+\vspace{0.3em}
+{BACHARELADO EM SISTEMAS DE INFORMAÇÃO\par}
+\vspace{4cm}
+{\Large VYTOR RENNAN CARVALHO\par}
+\vspace{4cm}
+{\LARGE\bfseries MANUAL DE ACESSO E REPRODUÇÃO\\[0.3em] PARA A BANCA EXAMINADORA\par}
+\vspace{1.5em}
+{\large Material complementar do Trabalho de Conclusão de Curso\par}
+\vspace{0.5em}
+{\large\itshape Comunicação Semântica Aplicada a Canais Degradados\\ e Ambientes da Internet das Coisas Robóticas\par}
+\vfill
+\begin{tabular}{@{}l@{\hspace{1em}}l@{}}
+Orientador: & Prof.\ MSc.\ Felipe Augusto Oliveira Mota \\
+Contato:    & \href{mailto:imvytorcarvalho@gmail.com}{\texttt{imvytorcarvalho@gmail.com}} \\
 \end{tabular}
-\end{center}
+\par\vspace{3cm}
+{\large JANUÁRIA -- MG\par}
+{\large 2026\par}
+\end{titlepage}
 
-\vspace{0.6em}
-{\color{borda}\hrule height 0.6pt}
-\vspace{1.4em}
+\begin{abstract}
+Este manual acompanha o Trabalho de Conclusão de Curso \emph{Comunicação Semântica Aplicada a Canais
+Degradados e Ambientes da Internet das Coisas Robóticas}, orientado pelo Prof.\ MSc.\ Felipe Augusto
+Oliveira Mota. Ele explica como a banca examinadora pode acessar o código-fonte, instalá-lo, executar
+os testes e conferir os resultados apresentados na monografia. O material está em repositórios privados
+porque os resultados ainda serão publicados; pede-se que não seja compartilhado.
+\end{abstract}
 
-\caixa{\textbf{Material confidencial.} Os resultados ainda serão publicados, por isso o código fica em
-repositórios privados, abertos apenas à banca. Por favor, não compartilhe o material.}
+\section{Visão geral}
 
-\subsection*{Visão geral}
+A verificação tem cinco passos, cada um com um único comando, descritos nas Seções~\ref{sec:baixar} a~\ref{sec:conferir}. Ao todo, levam cerca de 10 minutos (Tabela~\ref{tab:passos}).
 
-São cinco passos, cada um com um único comando. Ao todo, levam cerca de 10 minutos.
-
-\begin{center}
+\begin{table}[ht]
+\centering
+\caption{Passos da verificação.}
+\label{tab:passos}
 \begin{tabular}{@{}cll@{}}
 \toprule
 \textbf{Passo} & \textbf{O que faz} & \textbf{Tempo} \\
@@ -81,16 +82,19 @@ São cinco passos, cada um com um único comando. Ao todo, levam cerca de 10 min
 5 & Conferir os números da monografia & segundos \\
 \bottomrule
 \end{tabular}
-\end{center}
+\end{table}
 
 Os comandos foram testados no Linux (Ubuntu 24.04). No Windows, use o WSL, que roda o Ubuntu dentro do Windows.
 
 % ======================================================================
-\section{Baixar o código}
+\section{Baixar o código}\label{sec:baixar}
 
-Você receberá por e-mail um convite do GitHub para cada um dos quatro repositórios abaixo. Aceite os quatro.
+Cada avaliador receberá por e-mail um convite do GitHub para cada um dos quatro repositórios da Tabela~\ref{tab:repos}, que devem ser aceitos.
 
-\begin{center}\small
+\begin{table}[ht]
+\centering\small
+\caption{Repositórios da banca.}
+\label{tab:repos}
 \begin{tabularx}{\linewidth}{@{}lL@{}}
 \toprule
 \textbf{Repositório} & \textbf{O que tem} \\
@@ -101,7 +105,7 @@ Você receberá por e-mail um convite do GitHub para cada um dos quatro reposit�
 \arq{banca-tcc}                               & Este manual, a monografia, o ambiente IoRT e o estudo de granularidade \\
 \bottomrule
 \end{tabularx}
-\end{center}
+\end{table}
 
 Depois, abra o terminal e rode os comandos abaixo. Eles instalam o que é necessário, fazem o login no
 GitHub e baixam os quatro repositórios para uma pasta chamada \arq{avaliacao-tcc}:
@@ -117,10 +121,10 @@ done
 
 No \arq{gh auth login}, escolha \emph{GitHub.com}, depois \emph{HTTPS} e por fim \emph{Login with a web browser}.
 
-\caixa{Rode todos os comandos dos próximos passos \textbf{dentro da pasta \arq{avaliacao-tcc}}.}
+Todos os comandos das seções seguintes devem ser executados dentro da pasta \arq{avaliacao-tcc}.
 
 % ======================================================================
-\section{Instalar}
+\section{Instalar}\label{sec:instalar}
 
 \begin{cmd}
 bash tcc/manual-avaliadores/scripts/1-instalar.sh
@@ -169,11 +173,11 @@ Por exemplo, no canal \emph{awgn-0} a v2 entrega 100\% das mensagens gastando ce
 O LDPC 5G também entrega 100\%, mas gasta 2150, e o Reed-Solomon não entrega nenhuma. O script também
 gera uma página \arq{report.html}, que abre no navegador.
 
-\caixa{Este passo é só uma demonstração. Os números da monografia vêm de campanhas muito maiores, que
-são conferidas no passo~5.}
+Este passo é só uma demonstração. Os números da monografia vêm de campanhas muito maiores, que
+são conferidas na Seção~\ref{sec:conferir}.
 
 % ======================================================================
-\section{Conferir os números da monografia}
+\section{Conferir os números da monografia}\label{sec:conferir}
 
 \begin{cmd}
 bash tcc/manual-avaliadores/scripts/4-conferir-resultados.sh
@@ -196,9 +200,12 @@ No final, o script mostra o veredito do avaliador para cada campanha da Seção~
 revisões, que precisam ser assinadas por uma pessoa de fora do projeto.
 
 % ======================================================================
-\section*{Onde encontrar cada parte}
+\section{Onde encontrar cada parte}
 
-\begin{center}\small
+\begin{table}[ht]
+\centering\small
+\caption{Localização de cada parte da monografia nos repositórios.}
+\label{tab:mapa}
 \begin{tabularx}{\linewidth}{@{}p{5.3cm}L@{}}
 \toprule
 \textbf{Parte da monografia} & \textbf{Pasta} \\
@@ -213,18 +220,18 @@ Ambiente IoRT (Seções 3.3 e 4.3)    & \arq{tcc/projects/iort-home/} \\
 Granularidade (Seções 3.4 e 4.4)    & \arq{tcc/projects/granularity/} \\
 \bottomrule
 \end{tabularx}
-\end{center}
+\end{table}
 
 Cada repositório tem um \arq{README.md} com mais detalhes. Para repetir uma campanha completa, veja
 \arq{semantic-communication-v2/docs/EVALUATION.md}.
 
 % ======================================================================
-\section*{Se algo der errado}
+\section{Problemas comuns}
 
 \begin{itemize}
   \item \textbf{``Pasta não encontrada''}: rode os comandos dentro da pasta \arq{avaliacao-tcc}.
   \item \textbf{``Instale o Python 3.12''}: versões antigas do Ubuntu não têm o Python 3.12. Instale o
-        \arq{uv} com o comando abaixo, abra um novo terminal e repita o passo~2. O script usa o \arq{uv} automaticamente.
+        \arq{uv} com o comando abaixo, abra um novo terminal e repita a instalação (Seção~\ref{sec:instalar}). O script usa o \arq{uv} automaticamente.
 \begin{cmd}
 curl -LsSf https://astral.sh/uv/install.sh | sh
 \end{cmd}
