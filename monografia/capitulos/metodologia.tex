@@ -62,7 +62,7 @@ Com o objetivo de estabelecer uma referência justa frente a sistemas reais, a l
 
 No protocolo padronizado, optou-se pela utilização de compressores e códigos amplamente empregados em produção, considerando sua representatividade prática. Para texto e dados estruturados, empregaram-se JSON, CBOR e Zstandard, com e sem dicionário treinado. Em áudio, adotaram-se Opus e FLAC sem perdas; em imagem, avaliaram-se JPEG, WebP, AVIF e JPEG XL.
 
-Na camada física, as quatro famílias de referência foram instanciadas por meio da biblioteca Sionna \cite{Hoydis2022}: LDPC 5G NR, Polar 5G com CRC, Convolucional com Viterbi e Reed-Solomon encurtado. Esses códigos operam sobre BPSK ou QAM com mapeamento de Gray, selecionando-se na calibração o perfil de melhor desempenho para cada canal. Os parâmetros completos de blocos, taxas e ordens de modulação constam no \autoref{ape:parametros}.
+Na camada física, LDPC 5G NR, Polar 5G com CRC e Convolucional com Viterbi foram instanciados pela biblioteca Sionna \cite{Hoydis2022}, e Reed-Solomon encurtado pela biblioteca \texttt{reedsolo}. Esses códigos operam sobre BPSK ou QAM com mapeamento de Gray, selecionando-se na calibração o perfil de melhor desempenho para cada canal. Os parâmetros completos de blocos, taxas e ordens de modulação constam no \autoref{ape:parametros}.
 
 Os códigos Turbo foram excluídos após testes preliminares porque a decodificação MAP em CPU demandou cerca de 19~s por pacote curto, inviabilizando as campanhas no prazo disponível. Pelo mesmo motivo de custo computacional, somado à restrição normativa do 5G NR a blocos curtos de controle, o Polar 5G não foi incluído nas trilhas de áudio e imagem. Assim, a campanha de áudio comparou três famílias de canal ao longo de nove blocos de robustez.
 

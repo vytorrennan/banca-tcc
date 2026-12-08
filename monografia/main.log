@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.30)  8 DEC 2026 03:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.30)  8 DEC 2026 03:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2189,51 +2189,51 @@ Cap\'{\i }tulo 4.
 [32
 
 ]
-<imagens/fig-ber-bler.pdf, id=712, 520.34402pt x 220.42351pt>
+<imagens/fig-ber-bler.pdf, id=714, 520.34402pt x 220.42351pt>
 File: imagens/fig-ber-bler.pdf Graphic file (type pdf)
 <use imagens/fig-ber-bler.pdf>
 Package pdftex.def Info: imagens/fig-ber-bler.pdf  used on input line 54.
 (pdftex.def)             Requested size: 436.80305pt x 185.04347pt.
  [33 <./imagens/fig-ber-bler.pdf>]
-<imagens/fig-v1-v2-evolucao.pdf, id=774, 409.49689pt x 182.92943pt>
+<imagens/fig-v1-v2-evolucao.pdf, id=776, 409.49689pt x 182.92943pt>
 File: imagens/fig-v1-v2-evolucao.pdf Graphic file (type pdf)
 <use imagens/fig-v1-v2-evolucao.pdf>
 Package pdftex.def Info: imagens/fig-v1-v2-evolucao.pdf  used on input line 107
 .
 (pdftex.def)             Requested size: 432.24861pt x 193.10316pt.
  [34] [35 <./imagens/fig-v1-v2-evolucao.pdf>] [36]
-<imagens/fig-v2-vs-ldpc.pdf, id=813, 401.72585pt x 194.08008pt>
+<imagens/fig-v2-vs-ldpc.pdf, id=815, 401.72585pt x 194.08008pt>
 File: imagens/fig-v2-vs-ldpc.pdf Graphic file (type pdf)
 <use imagens/fig-v2-vs-ldpc.pdf>
 Package pdftex.def Info: imagens/fig-v2-vs-ldpc.pdf  used on input line 206.
 (pdftex.def)             Requested size: 436.80305pt x 211.02779pt.
  [37] [38 <./imagens/fig-v2-vs-ldpc.pdf>] [39] [40] [41]
-<imagens/fig-iort-desempenho.pdf, id=871, 402.84705pt x 282.40106pt>
+<imagens/fig-iort-desempenho.pdf, id=873, 402.84705pt x 282.40106pt>
 File: imagens/fig-iort-desempenho.pdf Graphic file (type pdf)
 <use imagens/fig-iort-desempenho.pdf>
 Package pdftex.def Info: imagens/fig-iort-desempenho.pdf  used on input line 41
 8.
 (pdftex.def)             Requested size: 436.80305pt x 306.20375pt.
  [42]
-<imagens/iort-gz-manipulacao.png, id=886, 1616.0375pt x 1214.5375pt>
+<imagens/iort-gz-manipulacao.png, id=888, 1616.0375pt x 1214.5375pt>
 File: imagens/iort-gz-manipulacao.png Graphic file (type png)
 <use imagens/iort-gz-manipulacao.png>
 Package pdftex.def Info: imagens/iort-gz-manipulacao.png  used on input line 56
 2.
 (pdftex.def)             Requested size: 286.65222pt x 215.41975pt.
-<imagens/iort-gz-casa.png, id=887, 1616.0375pt x 1214.5375pt>
+<imagens/iort-gz-casa.png, id=889, 1616.0375pt x 1214.5375pt>
 File: imagens/iort-gz-casa.png Graphic file (type png)
 <use imagens/iort-gz-casa.png>
 Package pdftex.def Info: imagens/iort-gz-casa.png  used on input line 569.
 (pdftex.def)             Requested size: 286.65222pt x 215.41975pt.
  [43 <./imagens/fig-iort-desempenho.pdf>] [44] [45] [46 <./imagens/iort-gz-mani
 pulacao.png (PNG copy)> <./imagens/iort-gz-casa.png (PNG copy)>]
-<imagens/iort-gz-trajeto.pdf, id=923, 476.98201pt x 332.44202pt>
+<imagens/iort-gz-trajeto.pdf, id=925, 476.98201pt x 332.44202pt>
 File: imagens/iort-gz-trajeto.pdf Graphic file (type pdf)
 <use imagens/iort-gz-trajeto.pdf>
 Package pdftex.def Info: imagens/iort-gz-trajeto.pdf  used on input line 577.
 (pdftex.def)             Requested size: 273.00278pt x 190.2751pt.
-<imagens/fig-granularidade.pdf, id=926, 391.07204pt x 182.7086pt>
+<imagens/fig-granularidade.pdf, id=928, 391.07204pt x 182.7086pt>
 File: imagens/fig-granularidade.pdf Graphic file (type pdf)
 <use imagens/fig-granularidade.pdf>
 Package pdftex.def Info: imagens/fig-granularidade.pdf  used on input line 594.
@@ -2317,10 +2317,10 @@ texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/share/texmf-dist/fonts/type
 /usr/share/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texmf-dist/
 fonts/type1/urw/times/utmr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/u
 tmri8a.pfb>
-Output written on main.pdf (62 pages, 923996 bytes).
+Output written on main.pdf (62 pages, 924060 bytes).
 PDF statistics:
- 1399 PDF objects out of 1440 (max. 8388607)
- 1173 compressed objects within 12 object streams
+ 1401 PDF objects out of 1440 (max. 8388607)
+ 1175 compressed objects within 12 object streams
  245 named destinations out of 1000 (max. 500000)
  130682 words of extra memory for PDF output out of 154059 (max. 10000000)
 
