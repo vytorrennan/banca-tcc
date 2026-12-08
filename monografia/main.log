@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.30)  8 DEC 2026 03:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.30)  8 DEC 2026 03:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2306,7 +2306,7 @@ Here is how much of TeX's memory you used:
  73574 multiletter control sequences out of 15000+600000
  758046 words of font info for 574 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
- 119i,15n,125p,2904b,939s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 119i,15n,125p,2930b,939s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fon
 ts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public
@@ -2317,7 +2317,7 @@ texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/share/texmf-dist/fonts/type
 /usr/share/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texmf-dist/
 fonts/type1/urw/times/utmr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/u
 tmri8a.pfb>
-Output written on main.pdf (62 pages, 923813 bytes).
+Output written on main.pdf (62 pages, 923996 bytes).
 PDF statistics:
  1399 PDF objects out of 1440 (max. 8388607)
  1173 compressed objects within 12 object streams
