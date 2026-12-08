@@ -1,6 +1,6 @@
 # Manual para a banca examinadora
 
-Material à parte da monografia, conforme orientação: os repositórios são privados e o link não vai no texto do TCC.
+Material à parte da monografia, conforme orientação: os repositórios da banca ficam públicos só até a defesa, sem divulgação, e o link não vai no texto do TCC.
 
 - `manual.pdf`: o manual para enviar aos avaliadores (fonte em `manual.tex`; compilar com `pdflatex manual.tex` três vezes).
 - `scripts/1-instalar.sh`: cria `.venv` (avaliador + v2 + IoRT + granularidade) e `.venv-v1` na pasta que contém os quatro clones.

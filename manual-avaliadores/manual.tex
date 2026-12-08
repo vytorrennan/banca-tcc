@@ -59,8 +59,8 @@ Contato:    & \href{mailto:imvytorcarvalho@gmail.com}{\texttt{imvytorcarvalho@gm
 Este manual acompanha o Trabalho de Conclusão de Curso \emph{Comunicação Semântica Aplicada a Canais
 Degradados e Ambientes da Internet das Coisas Robóticas}, orientado pelo Prof.\ MSc.\ Felipe Augusto
 Oliveira Mota. Ele explica como a banca examinadora pode acessar o código-fonte, instalá-lo, executar
-os testes e conferir os resultados apresentados na monografia. O material está em repositórios privados
-porque os resultados ainda serão publicados; pede-se que não seja compartilhado.
+os testes e conferir os resultados apresentados na monografia. Os repositórios ficam abertos apenas até a defesa,
+porque os resultados ainda serão publicados; pede-se que os links não sejam divulgados.
 \end{abstract}
 
 \section{Visão geral}
@@ -89,7 +89,15 @@ Os comandos foram testados no Linux (Ubuntu 24.04). No Windows, use o WSL, que r
 % ======================================================================
 \section{Baixar o código}\label{sec:baixar}
 
-Cada avaliador receberá por e-mail um convite do GitHub para cada um dos quatro repositórios da Tabela~\ref{tab:repos}, que devem ser aceitos.
+O código está em quatro repositórios no GitHub (Tabela~\ref{tab:repos}). Eles podem ser abertos no navegador
+pelos endereços abaixo, sem precisar de conta no GitHub:
+
+\begin{itemize}
+  \item \url{https://github.com/vytorrennan/banca-semantic-communication}
+  \item \url{https://github.com/vytorrennan/banca-semantic-communication-v2}
+  \item \url{https://github.com/vytorrennan/banca-semantic-communication-evaluation}
+  \item \url{https://github.com/vytorrennan/banca-tcc}
+\end{itemize}
 
 \begin{table}[ht]
 \centering\small
@@ -107,19 +115,16 @@ Cada avaliador receberá por e-mail um convite do GitHub para cada um dos quatro
 \end{tabularx}
 \end{table}
 
-Depois, abra o terminal e rode os comandos abaixo. Eles instalam o que é necessário, fazem o login no
-GitHub e baixam os quatro repositórios para uma pasta chamada \arq{avaliacao-tcc}:
+Para executar o código, abra o terminal e rode os comandos abaixo. Eles instalam o que é necessário e
+baixam os quatro repositórios para uma pasta chamada \arq{avaliacao-tcc}:
 
 \begin{cmd}
-sudo apt install -y gh git python3-venv ffmpeg
-gh auth login
+sudo apt install -y git python3-venv ffmpeg
 mkdir avaliacao-tcc && cd avaliacao-tcc
 for r in semantic-communication semantic-communication-v2 semantic-communication-evaluation tcc; do
-  gh repo clone vytorrennan/banca-$r $r
+  git clone https://github.com/vytorrennan/banca-$r.git $r
 done
 \end{cmd}
-
-No \arq{gh auth login}, escolha \emph{GitHub.com}, depois \emph{HTTPS} e por fim \emph{Login with a web browser}.
 
 Todos os comandos das seções seguintes devem ser executados dentro da pasta \arq{avaliacao-tcc}.
 
@@ -235,7 +240,6 @@ Cada repositório tem um \arq{README.md} com mais detalhes. Para repetir uma cam
 \begin{cmd}
 curl -LsSf https://astral.sh/uv/install.sh | sh
 \end{cmd}
-  \item \textbf{O convite expirou}: o convite do GitHub vale por 7 dias. Basta pedir outro ao autor pelo e-mail abaixo.
 \end{itemize}
 
 Qualquer dúvida, fale com o autor, Vytor Rennan Carvalho: \href{mailto:imvytorcarvalho@gmail.com}{\texttt{imvytorcarvalho@gmail.com}}.

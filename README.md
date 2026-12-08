@@ -1,6 +1,6 @@
 # TCC: Comunicação Semântica Aplicada a Canais Degradados e Ambientes da Internet das Coisas Robóticas
 
-Repositório privado para a banca examinadora. **Comece pelo [manual](manual-avaliadores/manual.pdf).**
+Repositório para a banca examinadora, aberto só até a defesa. **Comece pelo [manual](manual-avaliadores/manual.pdf).**
 
 | Pasta | Conteúdo |
 |---|---|
@@ -11,4 +11,4 @@ Repositório privado para a banca examinadora. **Comece pelo [manual](manual-ava
 
 Os outros três repositórios da banca (`banca-semantic-communication`, `banca-semantic-communication-v2`, `banca-semantic-communication-evaluation`) contêm a v1, a v2 e o avaliador independente.
 
-Material confidencial: não redistribuir.
+Por favor, não divulgue este link.
