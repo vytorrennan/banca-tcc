@@ -16,11 +16,11 @@
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
 \contentsline {chapter}{\chapternumberline {2}\MakeTextUppercase []{REFERENCIAL TEÓRICO}}{16}{chapter.2}%
 \contentsline {section}{\numberline {2.1}Separação Fonte-Canal e Regime de Blocos Finitos}{16}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Codificação Convencional de Fonte e de Canal}{16}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Comunicação Semântica e Mistura de Contextos}{17}{section.2.3}%
+\contentsline {section}{\numberline {2.2}Codificação Convencional de Fonte e de Canal}{17}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Comunicação Semântica e Mistura de Contextos}{18}{section.2.3}%
 \contentsline {section}{\numberline {2.4}Modelagem de Canais Sem Fio e Rigor Estatístico}{19}{section.2.4}%
 \contentsline {section}{\numberline {2.5}Internet das Coisas Robóticas e Agentes Heterogêneos}{20}{section.2.5}%
-\contentsline {section}{\numberline {2.6}Trabalhos Relacionados e Posicionamento da Pesquisa}{20}{section.2.6}%
+\contentsline {section}{\numberline {2.6}Trabalhos Relacionados e Posicionamento da Pesquisa}{21}{section.2.6}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
 \contentsline {chapter}{\chapternumberline {3}\MakeTextUppercase []{METODOLOGIA}}{23}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Evolução Arquitetural: da Linha de Base à Segunda Geração}{23}{section.3.1}%
@@ -28,29 +28,29 @@
 \contentsline {subsection}{\numberline {3.1.2}Primeira Geração (v1): Regras Determinísticas e \textit {Codebook} Estatístico}{24}{subsection.3.1.2}%
 \contentsline {subsection}{\numberline {3.1.3}Segunda Geração (v2): Mistura de Contextos e Camada Física Polar}{24}{subsection.3.1.3}%
 \contentsline {section}{\numberline {3.2}Protocolo Padronizado de Avaliação}{26}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Conjuntos de Dados, Hipóteses Estatísticas e Governança}{27}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.1}Métricas e Critérios de Aprovação}{27}{subsection.3.2.1}%
 \contentsline {subsection}{\numberline {3.2.2}Integração da Primeira Geração (v1) ao Avaliador Padronizado}{28}{subsection.3.2.2}%
 \contentsline {section}{\numberline {3.3}Ambiente Complexo IoRT em Casa Simulada}{29}{section.3.3}%
 \contentsline {subsection}{\numberline {3.3.1}Agentes Heterogêneos, Atividades Compartilhadas e Métricas}{29}{subsection.3.3.1}%
 \contentsline {subsection}{\numberline {3.3.2}Dados Reais, Orquestração, Simulação e Protocolo Experimental}{30}{subsection.3.3.2}%
 \contentsline {section}{\numberline {3.4}Estudo do Grau de Granularidade da Redundância}{31}{section.3.4}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
-\contentsline {chapter}{\chapternumberline {4}\MakeTextUppercase []{RESULTADOS E DISCUSSÃO}}{33}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Evolução Experimental dos Métodos Próprios}{33}{section.4.1}%
-\contentsline {subsection}{\numberline {4.1.1}Primeira Geração (v1) e Caracterização dos Códigos de Canal}{33}{subsection.4.1.1}%
-\contentsline {subsection}{\numberline {4.1.2}Amadurecimento da Segunda Geração (v2)}{34}{subsection.4.1.2}%
-\contentsline {subsection}{\numberline {4.1.3}Comparação Direta entre v1 e v2 no Protocolo Padronizado}{35}{subsection.4.1.3}%
+\contentsline {chapter}{\chapternumberline {4}\MakeTextUppercase []{RESULTADOS E DISCUSSÃO}}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Evolução Experimental dos Métodos Próprios}{32}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Primeira Geração (v1) e Caracterização dos Códigos de Canal}{32}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Amadurecimento da Segunda Geração (v2)}{33}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Comparação Direta entre v1 e v2 no Protocolo Padronizado}{34}{subsection.4.1.3}%
 \contentsline {section}{\numberline {4.2}Comparação com Métodos Tradicionais em Canais Sintéticos e Realistas}{36}{section.4.2}%
-\contentsline {subsection}{\numberline {4.2.1}Modalidade de Texto (UCI SMS, Tentativa 4)}{37}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.1}Modalidade de Texto (UCI SMS, Tentativa 4)}{36}{subsection.4.2.1}%
 \contentsline {subsection}{\numberline {4.2.2}Modalidade de Dados Estruturados (Pequim e GHCN-Daily)}{37}{subsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.2.3}Modalidade de Áudio (Speech Commands v0.02)}{39}{subsection.4.2.3}%
-\contentsline {subsection}{\numberline {4.2.4}Modalidade de Imagem (COCO 2017) e Limite Computacional}{40}{subsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.2.3}Modalidade de Áudio (Speech Commands v0.02)}{38}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Modalidade de Imagem (COCO 2017) e Limite Computacional}{39}{subsection.4.2.4}%
 \contentsline {subsection}{\numberline {4.2.5}Síntese das Campanhas e Custo Computacional}{40}{subsection.4.2.5}%
 \contentsline {section}{\numberline {4.3}Avaliação no Ambiente Complexo IoRT}{41}{section.4.3}%
-\contentsline {subsection}{\numberline {4.3.1}Trilha Residencial Padronizada e Desempenho por Enlace}{42}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.1}Trilha Residencial Padronizada e Desempenho por Enlace}{41}{subsection.4.3.1}%
 \contentsline {subsection}{\numberline {4.3.2}Desfecho das Atividades, Segurança e Validação Física}{42}{subsection.4.3.2}%
-\contentsline {section}{\numberline {4.4}Análise do Grau de Granularidade da Redundância}{46}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Granularidade da Proteção na Camada de Codificação}{46}{subsection.4.4.1}%
+\contentsline {section}{\numberline {4.4}Análise do Grau de Granularidade da Redundância}{47}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Granularidade da Proteção na Camada de Codificação}{47}{subsection.4.4.1}%
 \contentsline {subsection}{\numberline {4.4.2}Redundância Entre Agentes no Ambiente IoRT}{48}{subsection.4.4.2}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
 \contentsline {chapter}{\chapternumberline {5}\MakeTextUppercase []{CONCLUSÃO}}{50}{chapter.5}%
@@ -74,3 +74,7 @@
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
 \cftinsert {A}
 \contentsline {appendix}{\chapternumberline {C}\MakeTextUppercase []{Configurações do estudo de granularidade}}{60}{appendix.C}%
+\setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
+\setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
+\cftinsert {A}
+\contentsline {appendix}{\chapternumberline {D}\MakeTextUppercase []{Parâmetros de implementação das arquiteturas e do ambiente experimental}}{61}{appendix.D}%

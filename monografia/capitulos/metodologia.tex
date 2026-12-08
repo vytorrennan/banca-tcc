@@ -3,14 +3,16 @@
 % ----------------------------------------------------------
 \chapter{METODOLOGIA} \label{cha:metodologia}
 
-Este trabalho adota uma abordagem experimental e quantitativa \cite{Gil2022-xg} voltada para testar duas versões de comunicação semântica em diferentes canais, taxas de código, modulações, tamanhos de sessão e granularidades de redundância. As medições acompanham a taxa de entrega dentro do contrato de fidelidade junto com os usos reais de canal, o estado compartilhado diluído na sessão, os intervalos de confiança pareados e o total de erros silenciosos que permitem verificar o ganho real de cada método. O texto deste capítulo mostra primeiro a evolução do esquema convencional até as versões v1 e v2, passa depois pelo protocolo independente usado em canais sintéticos e realistas junto com a casa simulada IoRT e fecha com o estudo da granularidade da redundância.
+A metodologia adotada neste trabalho tem natureza experimental e quantitativa \cite{Gil2022-xg}. O delineamento foi organizado em etapas sequenciais para avaliar duas gerações de comunicação semântica sob diferentes canais, modulações, tamanhos de sessão e granularidades de redundância.
+
+Inicialmente, descreve-se a evolução arquitetural da pilha convencional para a primeira geração (v1) e desta para a segunda geração (v2). Em seguida, detalham-se o protocolo padronizado de avaliação e a definição formal das métricas e dos critérios de aprovação. Por fim, apresentam-se a residência simulada de IoRT e o estudo sobre a granularidade da redundância.
 
 % ----------------------------------------------------------
 \section{Evolução Arquitetural: da Linha de Base à Segunda Geração}
 \label{sec:evolucao_metodos}
 % ----------------------------------------------------------
 
-A arquitetura final, chamada v2, evoluiu a partir dos testes feitos com a v1 e incorpora correções aplicadas depois de cada falha encontrada nas campanhas. A \autoref{fig:evolucao_arquiteturas} mostra a diferença entre o esquema convencional e as duas versões construídas nesta pesquisa.
+Com o objetivo de superar as limitações observadas nos experimentos iniciais, a arquitetura final (v2) foi construída de forma iterativa a partir das evidências obtidas com a v1. A \autoref{fig:evolucao_arquiteturas} ilustra as diferenças estruturais entre a pilha convencional e as duas gerações propostas.
 
 \begin{figure}[htb]
     \caption{\label{fig:evolucao_arquiteturas}Evolução arquitetural da pilha convencional para a primeira geração (v1) e a segunda geração (v2)}
@@ -56,40 +58,46 @@ A arquitetura final, chamada v2, evoluiu a partir dos testes feitos com a v1 e i
 \subsection{Linha de Base Convencional}
 % ----------------------------------------------------------
 
-A primeira referência convencional usada nos testes iniciais da v1 juntava JSON UTF-8 junto com o código Reed-Solomon $\text{RS}(255,191)$ sobre $GF(2^8)$ em BPSK com apagamentos suaves. Antes de montar a v2, o estudo mediu também sobre AWGN BPSK uma série de quatro códigos tradicionais, os quais serviram de base técnica: QC-LDPC $(576,290)$ com \textit{min-sum} de 20 iterações, Polar $(256,128+8\text{ CRC})$ com lista SCL, Convolucional $(2,1,7)$ com Viterbi suave e o próprio $\text{RS}(255,191)$.
+Com o objetivo de estabelecer uma referência justa frente a sistemas reais, a linha de base evoluiu de testes exploratórios para pilhas contemporâneas de produção. Nos ensaios iniciais da v1, comparou-se JSON em UTF-8 protegido por Reed-Solomon $\text{RS}(255,191)$ sobre BPSK. Antes do projeto da v2, caracterizaram-se também quatro famílias de códigos em canal AWGN: QC-LDPC, Polar com lista SCL, Convolucional com Viterbi suave e Reed-Solomon.
 
-A linha de base usada depois no protocolo padronizado foi atualizada com compressores e códigos de canal de produção. Essa etapa inclui JSON, CBOR e Zstandard nível~19 com e sem dicionário treinado em texto e dados estruturados, Opus 64~kbps junto com FLAC em áudio e JPEG, WebP, AVIF e JPEG XL em imagem. Os códigos de canal vieram da biblioteca Sionna~2.2.0 \cite{Hoydis2022} e incluem LDPC 5G NR ($k \in \{256, 1024\}$, taxas $1/3$, $1/2$ e $3/4$ e até 50 iterações), Polar 5G com CRC ($k \in \{256, 512\}$, taxas $1/2$ e $3/4$ e lista $L=8$), Convolucional com Viterbi e Reed-Solomon encurtado com paridade de 32, 64 ou 128~\textit{bytes}. Cada uma dessas pilhas rodou em BPSK com 1 ou 3 repetições e em QAM de Gray (16, 64 e 256-QAM), onde a calibração escolhe o melhor perfil por canal. Além disso, os códigos Turbo ficaram de fora porque a decodificação MAP em CPU levou cerca de 19~s por pacote curto, e o Polar 5G não entrou nas modalidades de áudio e imagem porque o padrão 5G NR restringe códigos polares a blocos curtos de controle e o decodificador de referência levou de 7 a 20~s por mensagem de mídia em CPU, o que deixou 3 famílias de canal e 9 blocos de robustez no áudio.
+No protocolo padronizado, optou-se pela utilização de compressores e códigos amplamente empregados em produção, considerando sua representatividade prática. Para texto e dados estruturados, empregaram-se JSON, CBOR e Zstandard, com e sem dicionário treinado. Em áudio, adotaram-se Opus e FLAC sem perdas; em imagem, avaliaram-se JPEG, WebP, AVIF e JPEG XL.
+
+Na camada física, as quatro famílias de referência foram instanciadas por meio da biblioteca Sionna \cite{Hoydis2022}: LDPC 5G NR, Polar 5G com CRC, Convolucional com Viterbi e Reed-Solomon encurtado. Esses códigos operam sobre BPSK ou QAM com mapeamento de Gray, selecionando-se na calibração o perfil de melhor desempenho para cada canal. Os parâmetros completos de blocos, taxas e ordens de modulação constam no \autoref{ape:parametros}.
+
+Os códigos Turbo foram excluídos após testes preliminares porque a decodificação MAP em CPU demandou cerca de 19~s por pacote curto, inviabilizando as campanhas no prazo disponível. Pelo mesmo motivo de custo computacional, somado à restrição normativa do 5G NR a blocos curtos de controle, o Polar 5G não foi incluído nas trilhas de áudio e imagem. Assim, a campanha de áudio comparou três famílias de canal ao longo de nove blocos de robustez.
 
 % ----------------------------------------------------------
 \subsection{Primeira Geração (v1): Regras Determinísticas e \textit{Codebook} Estatístico}
 \label{sec:metodo_v1}
 % ----------------------------------------------------------
 
-A primeira versão construída nesta pesquisa é o protótipo chamado \texttt{semlink} montado tendo como base regras sobre campos JSON, um \textit{codebook} estatístico e decodificação \textit{soft}-MAP sem redes neurais. Essa versão monta o \textit{codebook} no conjunto de treino com os caminhos dos campos e 32 cadeias frequentes separadas por distância de Hamming e guarda códigos de escape para entradas inéditas. Além disso, ela registra as faixas numéricas por campo, onde campos constantes custam zero bits, e aplica quantização dupla nos números contínuos com uma grade fina de 20 bits junto com um esboço de 8 bits que reconstrói o valor dentro de 0,5\% da amplitude mesmo sob ruído forte.
+A primeira geração, denominada \texttt{semlink}, teve como objetivo testar a viabilidade da comunicação semântica determinística sem redes neurais sobre registros JSON. Durante o treinamento, o sistema constrói um \textit{codebook} com os caminhos de campos e as cadeias mais frequentes do domínio, separadas por distância de Hamming, mantendo códigos de escape para símbolos inéditos.
 
-Cada registro da v1 recebe um CRC-4 local junto com um CRC-8 na mensagem completa e os bits passam por repetição simples conforme o canal ($R \in \{3, 5, 7\}$). O receptor junta essas repetições em LLRs (\textit{Chase combining}), aplica a decodificação \textit{soft}-MAP e recorre ao esboço de 8 bits ou ao valor mais provável quando algum CRC local falha.
+Para variáveis numéricas, o sistema registra as faixas observadas no treinamento. Valores constantes exigem zero bits, enquanto grandezas contínuas recebem quantização dupla: uma grade fina complementada por um esboço compacto capaz de reconstruir o valor dentro de 0,5\% da amplitude sob ruído severo. Na camada física, cada registro recebe verificadores CRC locais e globais e passa por repetição simples de bits. No receptor, as repetições são combinadas em LLRs e submetidas à decodificação \textit{soft}-MAP, recorrendo ao esboço compacto ou ao valor mais provável quando há falha de verificação.
 
-Os testes exploratórios feitos com a v1 cobriram 6 domínios JSON sintéticos em 14 canais (AWGN, BSC, rajada Gilbert-Elliott e apagamentos com 120 mensagens por cenário) em modo natural e no mesmo limite de símbolos BPSK tendo como referência o $\text{RS}(255,191)$. Esse conjunto de testes mostrou uma série de quatro limitações, as quais levaram ao desenvolvimento da v2, envolvendo perda de precisão em ponto flutuante, suporte restrito a JSON, custo alto da repetição simples frente aos códigos mais atuais e falta de contabilidade formal do tamanho do \textit{codebook}.
+A avaliação exploratória da v1 cobriu seis domínios JSON sintéticos em 14 condições de canal, tanto em modo natural quanto sob orçamento igualado frente ao Reed-Solomon. Essa etapa apontou quatro limitações estruturais que motivaram a v2: imprecisão em ponto flutuante, suporte restrito a JSON, custo elevado da repetição simples e ausência de amortização do \textit{codebook}.
 
 % ----------------------------------------------------------
 \subsection{Segunda Geração (v2): Mistura de Contextos e Camada Física Polar}
 \label{sec:metodo_v2}
 % ----------------------------------------------------------
 
-A segunda versão chamada \texttt{semcom} evoluiu com base nos testes feitos antes com a v1 e trabalha com \textit{bytes}, texto UTF-8, JSON, áudio PCM e imagens RGB para entregar reconstrução exata ou dentro do contrato de fidelidade da modalidade. Conforme discutido no \autoref{cha:referencial}, o papel semântico da v2 está em juntar o conhecimento compartilhado do domínio (esqueletos JSON, vocabulário e classes de campo) com a codificação orientada ao contrato da tarefa, convertendo os bits poupados na fonte diretamente em proteção polar na camada física.
+A segunda geração, denominada \texttt{semcom}, foi concebida com o objetivo de superar as limitações da v1 e atender múltiplas modalidades sob contabilidade completa de canal. O sistema opera sobre \textit{bytes}, texto UTF-8, JSON, áudio PCM e imagens RGB, respeitando reconstrução exata ou contratos de fidelidade específicos.
 
-O núcleo de mistura de contextos foi escrito na linguagem C sem bibliotecas externas e executa a estimação probabilística junto com a codificação aritmética binária de 32 bits apenas em aritmética inteira com tabelas logísticas de 12 bits para garantir a mesma saída em qualquer processador. Para cada bit, esse núcleo junta 15 estimativas (12 tabelas \textit{hash} de contextos de \textit{bytes}, palavras, campos e tipo de registro, 2 preditores de correspondência no histórico e 1 viés) que passam por dois estágios de mistura linear adaptativa e dois de SSE. Um registro de desfazimento (\textit{undo log}) reverte as atualizações no final de cada mensagem para que a perda de um pacote nunca tire o receptor de sincronia, e o estado compartilhado sai como um cabeçalho pequeno seguido do próprio treino codificado de modo adaptativo.
+Para garantir reprodutibilidade bit a bit em qualquer arquitetura de processador, optou-se pela implementação do núcleo de mistura de contextos em linguagem C, usando exclusivamente aritmética inteira. Para cada bit, o modelo combina preditores de contexto de \textit{bytes}, palavras, estrutura e histórico recente por meio de mistura linear adaptativa e estimativa secundária de probabilidade (SSE). Ao fim de cada mensagem, um registro de desfazimento (\textit{undo log}) reverte as atualizações internas, evitando que perdas de pacotes dessincronizem transmissor e receptor. O estado compartilhado é exportado como cabeçalho compacto seguido dos dados de treinamento codificados.
 
-Esse mesmo núcleo atende quatro fontes diferentes de acordo com o tipo de dado:
+O codificador de fonte adapta esse núcleo conforme a natureza de cada modalidade:
 
 \begin{itemize}
-    \item Em texto e \textit{bytes}, o codificador aplica a mistura de contextos direta sob quatro limites de estado prévio (0, 2~KB, 8~KB ou treino completo).
-    \item Em dados estruturados, o modelo guarda até 64 esqueletos JSON comuns no estado compartilhado e manda apenas o índice do esqueleto junto com os valores das folhas modelados por campo, usando JSON compacto em esquemas inéditos e quantização decimal exata nos campos com tolerância declarada.
-    \item Em áudio orientado a contrato, o sistema usa a transformada MDCT ortonormal (janela senoidal e passo de 256 amostras) junto com busca binária por clipe sobre 1.024 passos de quantização com zona morta (0,55) para escolher o passo mais grosso que cumpre a meta de SNR com margem de 0,03~dB antes da codificação aritmética adaptativa.
-    \item Em imagem orientada a contrato, o codificador faz busca monótona por fotografia sobre JPEG XL e AVIF limitada a 60\% do prazo e no máximo 18~s para encontrar o menor arquivo que cumpre ao mesmo tempo $\text{PSNR} \ge 30\text{ dB}$ e $\text{SSIM} \ge 0{,}95$, recorrendo ao JPEG XL sem perdas quando necessário.
+    \item Em texto e \textit{bytes}, aplica-se diretamente a mistura de contextos sob diferentes limites de estado prévio treinado.
+    \item Em dados estruturados, armazenam-se os esqueletos JSON recorrentes no estado compartilhado e transmitem-se apenas o índice do esqueleto e os valores das folhas, com retorno a JSON compacto para esquemas inéditos e quantização exata quando há tolerância declarada.
+    \item Em áudio, aplica-se a transformada MDCT e executa-se uma busca binária por clipe para encontrar o passo de quantização mais grosso que ainda cumpre a meta de SNR, com o objetivo de não gastar bits em detalhes além do contrato.
+    \item Em imagem, realiza-se uma busca monótona por fotografia sobre JPEG XL e AVIF para encontrar o menor arquivo que cumpre simultaneamente as metas de PSNR e SSIM, recorrendo ao modo sem perdas quando necessário.
 \end{itemize}
 
-A camada física da v2 substitui a repetição da v1 por códigos polares CA-SCL escritos em C ($O(L N \log N)$ com cópia sob escrita) e reúne uma série de melhorias no enquadramento e na proteção de canal. O casamento exato de taxa sem enchimento de bloco fixo constrói o conjunto de bits congelados por aproximação gaussiana \cite{Trifonov2012} e alterna entre encurtamento e puncionamento conforme a regra do 5G NR para atingir o tamanho exato $E$ (com segmentação automática acima de 16.384 bits) sem precisar de cabeçalho de tamanho. Além disso, a integridade passou a usar CRC32 com inicialização em bits~1 e inversão final no lugar do CRC16 inicial para zerar falsos positivos na lista. O entrelaçamento junto com a diversidade em $b \in \{1, 2, 4\}$ blocos físicos transforma perdas de bloco em apagamentos ($\text{LLR}=0$) recuperáveis pelo código polar sem cabeçalho de índice, porque o receptor testa as $\binom{b}{b_{\text{rec}}}$ posições possíveis e valida pelo CRC. Uma grade de perfis varia ainda o estado prévio, taxas de $1/20$ até $0{,}9$, modulações de BPSK até 256-QAM e $b \in \{1,2,4\}$, o que soma 140 perfis em texto ou dados estruturados e 35 em áudio. A \autoref{fig:arquitetura_v2} mostra o fluxo interno de transmissão e recepção da v2.
+Na camada física, optou-se pela substituição da repetição simples por códigos polares CA-SCL implementados em C, considerando seu desempenho superior em blocos curtos. Os bits congelados são selecionados por aproximação gaussiana \cite{Trifonov2012}, e o casamento exato de taxa segue a norma 5G NR \cite[seção~5.4.1]{3GPP38212}, eliminando enchimento fixo e cabeçalho de tamanho. Para integridade, substituiu-se o CRC16 inicial pelo CRC32 com inicialização em bits~1 e inversão final, reduzindo a probabilidade de falso positivo na decodificação em lista.
+
+Com o objetivo de resistir a perdas de pacotes, o transmissor entrelaça a palavra-código e a distribui em múltiplos blocos físicos ($b \in \{1, 2, 4\}$). Blocos perdidos entram no receptor como apagamentos ($\text{LLR}=0$), dispensando cabeçalho de índice porque o decodificador testa as combinações possíveis e valida a saída via CRC32. Embora o descarte por CRC32 preserve uma transição abrupta abaixo do limiar polar, o acoplamento de taxa desloca esse limiar para níveis mais severos de ruído. Os parâmetros internos da mistura de contextos, da busca em mídia e da grade de perfis encontram-se no \autoref{ape:parametros}. A \autoref{fig:arquitetura_v2} sintetiza esse fluxo de transmissão e recepção.
 
 \begin{figure}[htb]
     \caption{\label{fig:arquitetura_v2}Fluxo interno do transmissor e do receptor na arquitetura de segunda geração (v2)}
@@ -101,7 +109,6 @@ A camada física da v2 substitui a repetição da v1 por códigos polares CA-SCL
         shared/.style={rectangle, draw=black!85, dashed, rounded corners=2pt, fill=gray!6, minimum height=0.72cm, text width=7.2cm, align=center, font=\scriptsize\bfseries},
         arr/.style={-{Stealth[length=2.1mm]}, thick, black!80}
     ]
-        % Transmissor (linha superior)
         \node[txbox] (t1) {\textbf{Fonte por Modalidade}\\Mistura de contextos (C)\\ou busca por contrato};
         \node[txbox, right=0.45cm of t1] (t2) {\textbf{Integridade + Polar}\\CRC32 + CA-SCL\\casamento exato ($E$)};
         \node[txbox, right=0.45cm of t2] (t3) {\textbf{Diversidade Física}\\Entrelaçamento em\\$b \in \{1,2,4\}$ blocos};
@@ -111,14 +118,12 @@ A camada física da v2 substitui a repetição da v1 por códigos polares CA-SCL
         \draw[arr] (t2) -- (t3);
         \draw[arr] (t3) -- (t4);
 
-        % Estado compartilhado central
-        \node[shared, below=0.42cm of $(t1.south)!0.5!(t2.south)$] (st) {Estado Compartilhado Inteiro-Exato + \textit{Undo Log} (sem deriva entre pacotes)};
+        \node[shared, below=0.32cm of $(t1.south)!0.5!(t2.south)$] (st) {Estado Compartilhado Inteiro-Exato + \textit{Undo Log} (sem deriva entre pacotes)};
 
-        % Receptor (linha inferior)
-        \node[rxbox, below=1.95cm of t4] (r4) {\textbf{Demodulação Suave}\\Cálculo de LLRs\\($\text{LLR}=0$ em apag.)};
-        \node[rxbox, below=1.95cm of t3] (r3) {\textbf{Recombinação}\\Teste das $\binom{b}{b_{\text{rec}}}$\\posições + desentrel.};
-        \node[rxbox, below=1.95cm of t2] (r2) {\textbf{Decodif. CA-SCL}\\Lista ($L=32$) +\\validação CRC32};
-        \node[rxbox, below=1.95cm of t1] (r1) {\textbf{Reconstrução}\\Decodificador\\aritmético (C)\\$\to$ Saída no contrato};
+        \node[rxbox, below=1.68cm of t4] (r4) {\textbf{Demodulação Suave}\\Cálculo de LLRs\\($\text{LLR}=0$ em apag.)};
+        \node[rxbox, below=1.68cm of t3] (r3) {\textbf{Recombinação}\\Teste das $\binom{b}{b_{\text{rec}}}$\\posições + desentrel.};
+        \node[rxbox, below=1.68cm of t2] (r2) {\textbf{Decodif. CA-SCL}\\Lista ($L=32$) +\\validação CRC32};
+        \node[rxbox, below=1.68cm of t1] (r1) {\textbf{Reconstrução}\\Decodificador\\aritmético (C)\\$\to$ Saída no contrato};
 
         \draw[arr] (t4.south) -- (r4.north);
         \draw[arr] (r4) -- (r3);
@@ -136,18 +141,9 @@ A camada física da v2 substitui a repetição da v1 por códigos polares CA-SCL
 \label{sec:protocolo_sembench}
 % ----------------------------------------------------------
 
-As avaliações das duas versões tendo como referência as pilhas convencionais foram feitas em uma ferramenta independente chamada \texttt{sembench}, a qual roda separada do código dos candidatos e garante a mesma régua em todos os testes. Todos os sistemas treinam sobre os mesmos dados e recebem a mesma descrição do canal sem acesso à mensagem original nem às sementes de ruído, e na rodada final cada receptor é carregado apenas dos \textit{bytes} congelados do estado exportado antes.
+Com o objetivo de garantir imparcialidade na comparação, as duas gerações foram confrontadas com as pilhas convencionais em um avaliador independente chamado \texttt{sembench}. Todos os sistemas recebem o mesmo treinamento e a mesma especificação de canal, sem acesso às mensagens originais nem às sementes de ruído. Na rodada final, cada receptor carrega apenas os \textit{bytes} congelados do estado exportado antes do teste.
 
-A métrica principal soma todos os usos reais de canal por mensagem sob energia média unitária considerando carga útil, enquadramento protegido por FEC (12~\textit{bytes} por mensagem ou 21~\textit{bytes} por segmento), enchimento, paridade, bits de terminação, repetições, pilotos, prefixo cíclico e sobra do último símbolo OFDM. O envio inicial do estado compartilhado protegido por RS encurtado é diluído em sessões de $S \in \{1,\; 100,\; 10.000\}$ mensagens e define o custo efetivo por mensagem:
-
-\begin{equation}
-U_{\text{ef}}(S) = U_{\text{msg}} + \frac{U_{\text{est}}}{S},
-\label{eq:custo_amortizado}
-\end{equation}
-
-\noindent onde $U_{\text{msg}}$ representa os usos de canal gastos na transmissão da mensagem individual com toda a sobrecarga de enlace e $U_{\text{est}}$ corresponde aos usos de canal necessários para transferir o estado compartilhado no início da sessão. Todas as transmissões no avaliador rodam em tentativa única (\textit{one-shot}) para isolar o desempenho real da codificação.
-
-Os testes de texto e dados estruturados cobrem 35 canais divididos entre 17 canais sintéticos (limpo, BSC, AWGN, rajada, perda de pacotes e Rayleigh simplificado) e 18 perfis realistas montados tendo como base a norma 3GPP TR~38.901 \cite{3GPP38901} junto com a biblioteca Sionna (\autoref{tab:perfis_enlace} e relação completa no \autoref{ape:canais}). Além disso, a modalidade de áudio usa um subconjunto pré-registrado de 11 canais por conta do tempo de processamento em CPU.
+Os experimentos de texto e telemetria estruturada abrangem 35 condições de canal, divididas entre 17 canais sintéticos e 18 perfis realistas modelados segundo a norma 3GPP TR~38.901 \cite{3GPP38901} via Sionna (\autoref{tab:perfis_enlace} e especificação integral no \autoref{ape:canais}). Na modalidade de áudio, empregou-se um subconjunto pré-registrado de 11 canais devido ao custo computacional em CPU. As bases públicas utilizadas foram particionadas por entidades independentes e fixadas por \textit{hashes} SHA-256 (\autoref{tab:datasets}).
 
 \begin{table}[htb]
 \ABNTEXfontereduzida
@@ -170,10 +166,6 @@ IoT banda estreita & Rayleigh plano & 868~MHz, 1~m/s (quase estático: desvaneci
 \end{tabular}
 \legend{Fonte: elaborado pelo autor (2026).}
 \end{table}
-
-\subsection{Conjuntos de Dados, Hipóteses Estatísticas e Governança}
-
-As rodadas oficiais usaram bases públicas reais separadas por entidades independentes e fixadas por \textit{hashes} SHA-256 conforme resumido na \autoref{tab:datasets}.
 
 \begin{table}[htb]
 \ABNTEXfontereduzida
@@ -202,34 +194,56 @@ Imagem & COCO 2017 val \cite{Lin2014} (meia res.) & Fotografia individual & 3.50
 \legend{Fonte: elaborado pelo autor (2026).}
 \end{table}
 
-O avaliador verifica duas hipóteses pareadas definidas antes dos testes ($\alpha = 0{,}05$ e meta de 99\% de entrega):
+% ----------------------------------------------------------
+\subsection{Métricas e Critérios de Aprovação}
+\label{sec:metricas_avaliacao}
+% ----------------------------------------------------------
+
+O desempenho dos sistemas foi avaliado por meio de métricas de confiabilidade, custo de canal e integridade, adotadas de modo uniforme em todas as campanhas. A taxa de entrega mede a fração de mensagens recebidas e reconstruídas dentro do contrato de fidelidade em tentativa única, adotando-se 99\% como meta operacional. O erro silencioso registra toda mensagem aceita pelo receptor como válida que viola o contrato.
+
+A métrica de custo contabiliza todos os usos reais de canal por mensagem sob energia média unitária. Essa soma inclui carga útil, cabeçalhos, enchimento, paridade, repetições, pilotos, prefixo cíclico e fração ociosa do último símbolo OFDM. O custo inicial de envio do estado compartilhado, protegido por código Reed-Solomon, é dividido pelo tamanho da sessão $S \in \{1,\; 100,\; 10.000\}$, definindo o custo efetivo por mensagem:
+
+\begin{equation}
+U_{\text{ef}}(S) = U_{\text{msg}} + \frac{U_{\text{est}}}{S},
+\label{eq:custo_amortizado}
+\end{equation}
+
+\noindent onde $U_{\text{msg}}$ representa os usos consumidos pela mensagem individual e $U_{\text{est}}$ corresponde aos usos necessários para transmitir o estado compartilhado no início da sessão. Denomina-se sessão implantada o regime contínuo de 10.000 mensagens.
+
+Para organizar os testes estatísticos pareados ao nível $\alpha = 0{,}05$, o protocolo utiliza um conjunto fixo de termos operacionais:
 
 \begin{itemize}
-    \item Na declaração primária de robustez, cada bloco (competidor $\times$ sessão) usa o perfil casado por tamanho congelado durante a calibração. Pelo princípio da interseção-união \cite{Berger1982}, o bloco só passa quando em todos os canais ao mesmo tempo o candidato não fica abaixo em entrega (margem $\delta = 0{,}02$ por limites binomiais exatos), não gasta mais canal (limite inferior pareado $\ge 0$ por \textit{bootstrap} de 20.000 réplicas ou abaixo do teto do competidor quando este falha na meta), não aceita mais erros silenciosos e supera estritamente o competidor em entrega em ao menos um canal com correção de $\alpha$.
-    \item Na declaração secundária de custo, verifica-se célula por célula se o candidato chega a 99\% de entrega com queda estatisticamente significativa nos usos de canal.
+    \item Bloco: combinação entre um competidor convencional e um tamanho de sessão, totalizando 12 blocos nas campanhas com quatro competidores e nove blocos em áudio.
+    \item Célula: avaliação de um canal específico dentro de um bloco.
+    \item Critério primário de robustez: teste por interseção-união \cite{Berger1982} no qual o bloco é aprovado quando, em todos os canais, o candidato mantém não-inferioridade em entrega com margem de dois pontos percentuais, não excede o custo do competidor, não eleva erros silenciosos e supera o competidor em entrega em ao menos um canal.
+    \item Critério secundário de custo: teste célula a célula que verifica se o candidato atinge a meta de 99\% de entrega consumindo estatisticamente menos usos de canal que o competidor.
+    \item Guarda de calibração: folga de segurança aplicada na seleção do perfil casado por tamanho durante a calibração, com o objetivo de evitar que variações amostrais levem o custo final acima do teto do competidor.
+    \item Custódia externa: selamento prévio da partição final antes da calibração, acompanhado de registro de uso único para impedir a reutilização de conjuntos já abertos.
 \end{itemize}
 
-O protocolo mantém um registro de uso único que impede a reutilização de qualquer conjunto final depois de aberto, junto com a qualificação da máquina e a custódia externa do conjunto final antes da calibração (atendida em texto~4, áudio~v0.02, GHCN-Daily e imagem). Além disso, nenhuma campanha é declarada certificada para rádio físico porque todos os canais usados são simulados.
+Ressalta-se que a aprovação em não-inferioridade com margem de dois pontos percentuais não equivale a igualdade exata nem a vitória em cada canal isolado. Ela indica ausência de perda superior à margem em qualquer canal, acompanhada de ganho estatístico em ao menos um canal. Os intervalos de confiança pareados são calculados por \textit{bootstrap} não paramétrico, e nenhuma campanha é considerada certificada para rádio físico, pois todos os canais são simulados.
 
-Todo o código-fonte dos módulos da primeira geração (\texttt{semlink}), da segunda geração (\texttt{semcom}) e da ferramenta independente (\texttt{sembench}), junto com os planos congelados, os \textit{hashes} SHA-256 e as saídas brutas em JSON das campanhas padronizadas, do ambiente IoRT e do estudo de granularidade, fica arquivado em repositório privado e disponibilizado para conferência da banca examinadora.
+O código-fonte integral da primeira geração (\texttt{semlink}), da segunda geração (\texttt{semcom}) e do avaliador (\texttt{sembench}), junto aos planos congelados, \textit{hashes} SHA-256 e resultados brutos em JSON, permanece arquivado em repositório privado e disponível para auditoria pela banca.
 
 \subsection{Integração da Primeira Geração (v1) ao Avaliador Padronizado}
 \label{sec:metodologia_v1_sembench}
 
-O codificador e o decodificador \textit{soft}-MAP originais da v1 foram colocados em um adaptador externo para rodar no mesmo avaliador tendo como referência a v2 e as quatro pilhas convencionais. Esse adaptador acrescentou um campo explícito de comprimento de 16 bits, 61 perfis de repetição e modulação ($R$ de 1 a 64 em BPSK ou QAM de Gray) e aceitação condicionada ao CRC-8.
+Com o objetivo de comparar diretamente as duas gerações sob as mesmas regras, encapsulou-se o protótipo da v1 em um adaptador externo compatível com o avaliador. Esse adaptador acrescentou um cabeçalho de comprimento, uma grade de perfis de repetição e modulação e aceitação condicionada à verificação do CRC-8.
 
-Essa comparação direta rodou sobre o conjunto de desenvolvimento da GHCN-Daily com 758 células em 35 canais e contrato JSON exato, onde o \textit{codebook} da v1 ocupou 10.950~\textit{bytes} (120.112 bits cobrados após sobrecarga) e reconstruiu 300 de 300 registros sem erro em canal limpo. A base de Pequim ficou fora desse teste porque a v1 arredonda ponto flutuante em 20 bits e quebra chaves com ponto (como \texttt{PM2.5}), falhando nos 219 registros mesmo sem ruído. Além disso, esse comparativo vale como avaliação de desenvolvimento e não como rodada final congelada porque a seleção e a medição foram feitas no mesmo conjunto de desenvolvimento.
+A comparação foi conduzida no conjunto de desenvolvimento da base GHCN-Daily em 35 canais sob contrato JSON exato. A base de Pequim não pôde ser incluída nessa etapa porque a v1 quantiza números em ponto flutuante e não aceita chaves com ponto, falhando mesmo em canal limpo. Como a seleção e a medição ocorreram sobre o conjunto de desenvolvimento, esse comparativo tem caráter exploratório e não de campanha final congelada.
 
 % ----------------------------------------------------------
 \section{Ambiente Complexo IoRT em Casa Simulada}
 \label{sec:metodologia_iort}
 % ----------------------------------------------------------
 
-O trabalho inclui também uma casa simulada no Home Assistant \cite{HomeAssistant} sem modificações, montada com sensores domésticos reais e agentes robóticos simulados que permitem medir como falhas no canal de rádio atingem tarefas cooperativas.
+Com o objetivo de observar como perdas na camada física afetam tarefas cooperativas no mundo físico, construiu-se uma residência simulada no Home Assistant \cite{HomeAssistant} sem modificações. O ambiente combina registros reais de sensores domésticos com agentes robóticos simulados comunicando-se sobre enlaces degradados.
 
 \subsection{Agentes Heterogêneos, Atividades Compartilhadas e Métricas}
 
-Quatro grupos de agentes atuam no ambiente (\autoref{tab:agentes_iort} e \autoref{fig:fluxo_iort}) e executam seis atividades disparadas por rótulos reais de rotina doméstica. As tarefas de rotina envolvem buscar objeto (pedido no relógio, coleta pelo braço, entrega pelo robô móvel guiado pelos sensores de presença e confirmação), preparar café (pedidos reais em português do conjunto MASSIVE \cite{FitzGerald2023MASSIVE}, acionamento da chaleira e caneca pelo braço), atender visita (campainha, ida do robô ao hall, decisão no relógio e travamento da porta) e procurar objeto (varredura de cômodos até achar o item). As tarefas voltadas para cuidado do morador cobrem medicamento (entrega do porta-comprimidos e alerta ao cuidador caso não haja abertura em 240~s) e resposta a queda (aceleração real de pulso do conjunto BITS-2 \cite{Nandi2023BITS}, ida do robô até a pessoa e alerta ao cuidador sem cancelamento em 60~s). O horário, a residência, o cômodo e as leituras dos sensores vêm dos dados reais, enquanto o disparo da assistência e as escolhas binárias da pessoa seguem regras determinísticas do cenário.
+A residência integra quatro grupos de agentes heterogêneos (\autoref{tab:agentes_iort} e \autoref{fig:fluxo_iort}) que executam seis atividades cooperativas disparadas a partir de rotinas reais. Quatro atividades envolvem rotinas cotidianas: buscar objeto, preparar café a partir de pedidos reais em português da base MASSIVE \cite{FitzGerald2023MASSIVE}, atender visita na porta e procurar objeto entre cômodos.
+
+As outras duas atividades tratam de segurança e cuidado ao morador: administração de medicamento com alerta ao cuidador após prazo de abertura e resposta a queda disparada por leituras reais de aceleração de pulso da base BITS-2 \cite{Nandi2023BITS}. Os instantes de ocorrência, as residências, os cômodos e os sinais dos sensores provêm das bases reais, enquanto o disparo da assistência e as respostas binárias do morador seguem regras determinísticas do cenário.
 
 \begin{table}[htb]
 \ABNTEXfontereduzida
@@ -253,7 +267,7 @@ Sensores e dispositivos IoT & Informam o estado real da casa e executam comandos
 \legend{Fonte: elaborado pelo autor (2026). Nota: tanto o relógio quanto os sensores domésticos usam o perfil de enlace IoT sub-GHz (868~MHz) especificado na \autoref{tab:perfis_enlace}.}
 \end{table}
 
-O trabalho inclui também a medição de uma série de cinco indicadores operacionais no lugar do tempo físico de deslocamento dos robôs, os quais acompanham o desfecho final da tarefa no estado físico da casa (correta, errada ou incompleta), as situações inseguras (chaleira ligada, porta destrancada ou aberta sem autorização, queda ou medicamento sem alerta) junto com alarmes falsos, a acurácia das ações do Home Assistant, a entrega dentro do contrato com contagem de erros silenciosos e os usos médios de canal por mensagem e por tarefa. A acurácia das ações do Home Assistant mede a fidelidade da sequência de ações executadas sob rádio degradado ($\mathbf{a}_{\text{obs}}$) tendo como referência a sequência obtida sob rádio ideal ($\mathbf{a}_{\text{ref}}$) por meio da distância de edição de Levenshtein ($d_{\text{Lev}}$):
+Para medir o desempenho no nível da aplicação, optou-se por cinco indicadores operacionais: o desfecho final da tarefa no estado da casa, a incidência de situações inseguras e alarmes falsos, a acurácia das ações do Home Assistant, a entrega dentro do contrato com contagem de erros silenciosos e o custo médio de canal por tarefa. A acurácia das ações compara a sequência executada sob rádio degradado ($\mathbf{a}_{\text{obs}}$) com a referência ideal ($\mathbf{a}_{\text{ref}}$) pela distância de edição de Levenshtein ($d_{\text{Lev}}$):
 
 \begin{equation}
 A_{\text{HA}} = 1 - \frac{d_{\text{Lev}}(\mathbf{a}_{\text{obs}},\; \mathbf{a}_{\text{ref}})}{\max(|\mathbf{a}_{\text{obs}}|,\; |\mathbf{a}_{\text{ref}}|)}.
@@ -297,23 +311,23 @@ A_{\text{HA}} = 1 - \frac{d_{\text{Lev}}(\mathbf{a}_{\text{obs}},\; \mathbf{a}_{
 \subsection{Dados Reais, Orquestração, Simulação e Protocolo Experimental}
 \label{sec:metodologia_iort_impl}
 
-Os eventos residenciais vieram de um subconjunto filtrado de 81 das 189 residências da base pública WSU (\textit{Washington State University}) CASAS \textit{free-living} \cite{Cook2013CASAS,Cook2025CASASData}, o qual soma 5.690 dias-casa e 26,0 milhões de leituras convertidas para MQTT no formato Zigbee2MQTT \cite{Zigbee2MQTT}. Uma amostra inicial de 400 dias-casa serviu para montar uma trilha padronizada de desenvolvimento no avaliador sobre 35 canais com contrato exato. As 81 casas foram separadas depois por \textit{hash} sem repetição entre partições para os episódios com vários agentes e resultaram em 26 casas de treino (259 episódios), 15 de calibração (148 episódios), 8 de desenvolvimento (36 episódios) e 32 finais (337 episódios e 40.234 eventos reais).
+Os eventos residenciais provêm de um subconjunto filtrado de 81 residências da base pública WSU CASAS \textit{free-living} \cite{Cook2013CASAS,Cook2025CASASData}, convertidos para o formato Zigbee2MQTT \cite{Zigbee2MQTT}. Uma amostra inicial de 400 dias-casa compôs uma trilha de desenvolvimento no avaliador sobre 35 canais. Em seguida, as 81 residências foram particionadas de forma disjunta entre treinamento, calibração, desenvolvimento e teste final, reservando 32 residências inéditas e 337 tarefas para a rodada final.
 
-Cada residência usa uma planta sintética de cinco cômodos e o Home Assistant ligado ao \textit{broker} Mosquitto executa 41 automações em tempo simulado e infere o cômodo da pessoa apenas pelos sensores recebidos pelo rádio. Essas trocas usam 19 tipos JSON canônicos (\autoref{ape:esquemas_iort}) somando de 100 a 500 pacotes por tarefa e chegando a 98.048 mensagens e 21.069 ações do Home Assistant na referência ideal. A campanha principal roda os robôs em modo cinemático e inclui também uma amostra estratificada de 48 tarefas finais (8 por atividade) replicadas no simulador físico Gazebo Harmonic \cite{Koenig2004Gazebo} junto com ROS~2 Jazzy \cite{Macenski2022ROS2} com colisões reais e pega por atrito no manipulador UR5e sem teletransporte (os elos do braço não colidem entre si e a pessoa funciona como marcador visual).
+Cada residência usa uma planta sintética de cinco cômodos conectada ao \textit{broker} Mosquitto, no qual o Home Assistant executa 41 automações em tempo simulado e estima a posição do morador apenas pelas leituras recebidas pelo rádio (\autoref{ape:esquemas_iort}). A campanha principal executa os agentes em modo cinemático. Para verificar se a ordenação entre sistemas se mantém sob física real, replicou-se uma amostra estratificada de 48 tarefas no simulador Gazebo Harmonic \cite{Koenig2004Gazebo} com ROS~2 Jazzy \cite{Macenski2022ROS2}, incluindo colisões e pega por atrito no braço manipulador UR5e.
 
-Sensores e relógio operam no enlace IoT enquanto robô móvel e braço manipulador usam Wi-Fi interno. Os testes cobrem quatro cenários de rádio em dois regimes (tentativa única ou até três tentativas para coordenação, cobrando confirmação ideal em 192 usos): moderado (IoT 20~dB e Wi-Fi 10~dB), severo (IoT 10~dB e Wi-Fi 5~dB), extremo (IoT 5~dB e Wi-Fi 5~dB) e congestionado (IoT e Wi-Fi em 10~dB com perda adicional de 10\%).
+No modelo de rádio, sensores e relógio operam sobre o enlace IoT sub-GHz, enquanto o robô móvel e o braço manipulador usam Wi-Fi interno. Avaliaram-se quatro cenários de degradação (moderado, severo, extremo e congestionado) sob dois regimes: tentativa única e até três tentativas para mensagens de coordenação (\autoref{ape:parametros}).
 
-As avaliações compararam quatro sistemas calibrados nas 15 casas de calibração com estado amortizado em 10.000 mensagens tendo como referência o \textbf{convencional} (96 perfis da fronteira de Pareto sobre CBOR e Zstd), junto com a \textbf{v1} (adaptada ao limite de 127 caminhos), a \textbf{v2} (perfil mais econômico que atinge 99\% por mensagem) e o perfil \textbf{v2b} (configuração mais confiável da v2 dentro do mesmo custo do convencional naquele enlace e regime). O plano foi congelado por \textit{hash} antes da execução única da rodada final de 33 configurações sem custódia externa e usou intervalos de confiança de 95\% por \textit{bootstrap} de residências inteiras (10.000 réplicas) junto com diferenças pareadas por episódio.
+Foram confrontados quatro sistemas calibrados com estado amortizado na sessão implantada: o sistema convencional, a v1, a v2 voltada ao menor custo na meta de 99\% e o perfil v2b. Este último seleciona a configuração mais confiável da v2 que respeita o mesmo orçamento de canal do sistema convencional. O plano experimental foi congelado por \textit{hash} antes da execução final sem custódia externa, empregando intervalos de confiança de 95\% por \textit{bootstrap} sobre residências inteiras e diferenças pareadas por tarefa.
 
 % ----------------------------------------------------------
 \section{Estudo do Grau de Granularidade da Redundância}
 \label{sec:metodologia_granularidade}
 % ----------------------------------------------------------
 
-O estudo da granularidade da redundância reúne duas análises de desenvolvimento feitas tendo como base o mesmo núcleo estruturado da v2 com estado prévio total de 16.000~\textit{bytes}, CRC32 por palavra-código e lista $L=32$.
+Com o objetivo de identificar em qual nível estrutural a redundância oferece o melhor compromisso entre confiabilidade e custo, conduziram-se duas análises de desenvolvimento sobre o núcleo estruturado da v2.
 
-A primeira análise comparou uma série de cinco formas de proteger os dados na camada física para medir o efeito de dividir ou espalhar a mensagem. O modo de mensagem inteira (\texttt{msg}) manda o pacote completo em um único bloco ($b=1$) e serve como referência para o espalhamento (\texttt{spread}), o qual distribui essa mesma palavra-código entrelaçada em $b \in \{2,4\}$ blocos físicos para resistir a perdas parciais. A segmentação independente (\texttt{seg}) corta os bits gerados pela fonte em $k \in \{2,4\}$ palavras-código separadas, mas perder um único pedaço impede a decodificação aritmética sequencial. As outras duas formas dividem cada registro por classes semânticas de campo (\texttt{class}) e colocam os campos críticos e os campos tolerantes em duas palavras-código diferentes. A variação \texttt{class-eq} usa taxas iguais nos dois blocos para medir o custo puro dessa divisão, e a variação \texttt{class-uep} aplica proteção desigual contra erros (\textit{Unequal Error Protection}, UEP) com $r_c < r_t$ para manter o bloco crítico recuperável mesmo quando o bloco tolerante falha.
+A primeira análise comparou cinco estratégias de proteção na camada física. O modo de mensagem inteira (\texttt{msg}) transmite o pacote em um único bloco, servindo de referência ao espalhamento (\texttt{spread}), que distribui a mesma palavra-código entrelaçada em múltiplos blocos físicos contra perdas parciais. A segmentação independente (\texttt{seg}) divide os bits da fonte em palavras-código separadas, tornando a decodificação aritmética vulnerável à perda de qualquer fragmento.
 
-Essa grade experimental rodou 99 configurações em 12 canais sobre quatro bases de desenvolvimento detalhadas no \autoref{ape:granularidade}, as quais reúnem 400 registros da GHCN-Daily, 400 eventos curtos do CASAS, 200 relatórios longos em lote de 16 eventos e 372 mensagens de agentes IoRT. O avaliador escolheu em cada par conjunto--canal a opção mais econômica capaz de atingir 99\% de entrega tanto para a mensagem inteira quanto para os campos críticos.
+As duas estratégias restantes dividem o registro por classes semânticas (\texttt{class}), separando campos críticos e tolerantes em palavras-código distintas. A variante \texttt{class-eq} usa taxas idênticas para isolar a sobrecarga da divisão, enquanto a \texttt{class-uep} aplica proteção desigual contra erros (\textit{Unequal Error Protection}, UEP), preservando o bloco crítico mesmo quando o bloco tolerante é perdido. Essa grade avaliou 99 configurações em 12 canais sobre quatro bases de desenvolvimento, detalhadas no \autoref{ape:granularidade}.
 
-A segunda análise acompanhou as 372 mensagens de um dia de desenvolvimento de uma casa inicial no Home Assistant nos cenários severo e extremo da v2. O teste no nível de campo retirou atributos repetidos que já constavam no pedido ou no tópico MQTT, e o teste no nível de atividade cortou relatórios intermediários de navegação que não mudam o desfecho final da tarefa. Além disso, o experimento no nível de evento usou os sensores de movimento já enviados para acionar a iluminação com o objetivo de confirmar a presença da pessoa no lugar da câmera Wi-Fi ou junto com ela sob perdas independentes entre enlaces. Essa medição no nível de evento avalia apenas o ganho de enlace e de custo porque todos esses registros vêm da mesma simulação de referência.
+A segunda análise examinou um dia de desenvolvimento no Home Assistant sob os cenários severo e extremo da v2. No nível de campo, omitiram-se atributos já presentes no pedido ou no tópico MQTT; no nível de atividade, suprimiram-se relatórios intermediários de navegação sem efeito sobre o desfecho. No nível de evento, aproveitaram-se sensores de movimento já enviados à iluminação para confirmar presença em substituição ou complemento à câmera Wi-Fi, mensurando ganho de confiabilidade e economia sobre a mesma simulação.

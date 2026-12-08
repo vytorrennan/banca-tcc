@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.30)  7 DEC 2026 23:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.30)  8 DEC 2026 02:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2160,90 +2160,89 @@ Cap\'{\i }tulo 1.
 Cap\'{\i }tulo 2.
 [16
 
-]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 3
-2.
- (/usr/share/texmf-dist/tex/latex/psnfss/ts1ptm.fd
-File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-) [17] [18] [19] [20]
+] [17] [18] [19] [20]
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 98.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 103.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 98.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 103.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 98.
-
-[21]) (./capitulos/metodologia.tex [22]
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 103.
+ [21]) (./capitulos/metodologia.tex [22]
 Cap\'{\i }tulo 3.
 
-Underfull \hbox (badness 1043) in paragraph at lines 25--25
+Underfull \hbox (badness 1043) in paragraph at lines 27--27
  [][]\T1/ptm/b/n/9 (+20) Pilha
  []
 
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 37.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 39.
 [23
 
-] [24] [25] [26] [27] [28] [29] [30]) (./capitulos/resultados.tex [31]
-[32]
+] [24]
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 9
+2.
+ (/usr/share/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [25] [26] [27]
+[28] [29] [30]) (./capitulos/resultados.tex [31]
 Cap\'{\i }tulo 4.
-[33
+[32
 
 ]
-<imagens/fig-ber-bler.pdf, id=700, 520.34402pt x 220.42351pt>
+<imagens/fig-ber-bler.pdf, id=712, 520.34402pt x 220.42351pt>
 File: imagens/fig-ber-bler.pdf Graphic file (type pdf)
 <use imagens/fig-ber-bler.pdf>
 Package pdftex.def Info: imagens/fig-ber-bler.pdf  used on input line 54.
 (pdftex.def)             Requested size: 436.80305pt x 185.04347pt.
- [34 <./imagens/fig-ber-bler.pdf>]
-<imagens/fig-v1-v2-evolucao.pdf, id=761, 409.49689pt x 182.92943pt>
+ [33 <./imagens/fig-ber-bler.pdf>]
+<imagens/fig-v1-v2-evolucao.pdf, id=774, 409.49689pt x 182.92943pt>
 File: imagens/fig-v1-v2-evolucao.pdf Graphic file (type pdf)
 <use imagens/fig-v1-v2-evolucao.pdf>
-Package pdftex.def Info: imagens/fig-v1-v2-evolucao.pdf  used on input line 103
+Package pdftex.def Info: imagens/fig-v1-v2-evolucao.pdf  used on input line 107
 .
 (pdftex.def)             Requested size: 432.24861pt x 193.10316pt.
- [35] [36 <./imagens/fig-v1-v2-evolucao.pdf>] [37]
-<imagens/fig-v2-vs-ldpc.pdf, id=797, 401.72585pt x 194.08008pt>
+ [34] [35 <./imagens/fig-v1-v2-evolucao.pdf>] [36]
+<imagens/fig-v2-vs-ldpc.pdf, id=813, 401.72585pt x 194.08008pt>
 File: imagens/fig-v2-vs-ldpc.pdf Graphic file (type pdf)
 <use imagens/fig-v2-vs-ldpc.pdf>
-Package pdftex.def Info: imagens/fig-v2-vs-ldpc.pdf  used on input line 200.
+Package pdftex.def Info: imagens/fig-v2-vs-ldpc.pdf  used on input line 206.
 (pdftex.def)             Requested size: 436.80305pt x 211.02779pt.
- [38 <./imagens/fig-v2-vs-ldpc.pdf>] [39] [40] [41]
-<imagens/fig-iort-desempenho.pdf, id=850, 402.84705pt x 282.40106pt>
+ [37] [38 <./imagens/fig-v2-vs-ldpc.pdf>] [39] [40] [41]
+<imagens/fig-iort-desempenho.pdf, id=871, 402.84705pt x 282.40106pt>
 File: imagens/fig-iort-desempenho.pdf Graphic file (type pdf)
 <use imagens/fig-iort-desempenho.pdf>
-Package pdftex.def Info: imagens/fig-iort-desempenho.pdf  used on input line 40
-4.
+Package pdftex.def Info: imagens/fig-iort-desempenho.pdf  used on input line 41
+8.
 (pdftex.def)             Requested size: 436.80305pt x 306.20375pt.
- [42] [43 <./imagens/fig-iort-desempenho.pdf>] [44]
-<imagens/iort-gz-manipulacao.png, id=884, 1616.0375pt x 1214.5375pt>
+ [42]
+<imagens/iort-gz-manipulacao.png, id=886, 1616.0375pt x 1214.5375pt>
 File: imagens/iort-gz-manipulacao.png Graphic file (type png)
 <use imagens/iort-gz-manipulacao.png>
-Package pdftex.def Info: imagens/iort-gz-manipulacao.png  used on input line 54
-6.
+Package pdftex.def Info: imagens/iort-gz-manipulacao.png  used on input line 56
+2.
 (pdftex.def)             Requested size: 286.65222pt x 215.41975pt.
-<imagens/iort-gz-casa.png, id=885, 1616.0375pt x 1214.5375pt>
+<imagens/iort-gz-casa.png, id=887, 1616.0375pt x 1214.5375pt>
 File: imagens/iort-gz-casa.png Graphic file (type png)
 <use imagens/iort-gz-casa.png>
-Package pdftex.def Info: imagens/iort-gz-casa.png  used on input line 553.
+Package pdftex.def Info: imagens/iort-gz-casa.png  used on input line 569.
 (pdftex.def)             Requested size: 286.65222pt x 215.41975pt.
- [45]
-<imagens/iort-gz-trajeto.pdf, id=894, 476.98201pt x 332.44202pt>
+ [43 <./imagens/fig-iort-desempenho.pdf>] [44] [45] [46 <./imagens/iort-gz-mani
+pulacao.png (PNG copy)> <./imagens/iort-gz-casa.png (PNG copy)>]
+<imagens/iort-gz-trajeto.pdf, id=923, 476.98201pt x 332.44202pt>
 File: imagens/iort-gz-trajeto.pdf Graphic file (type pdf)
 <use imagens/iort-gz-trajeto.pdf>
-Package pdftex.def Info: imagens/iort-gz-trajeto.pdf  used on input line 561.
+Package pdftex.def Info: imagens/iort-gz-trajeto.pdf  used on input line 577.
 (pdftex.def)             Requested size: 273.00278pt x 190.2751pt.
- [46 <./imagens/iort-gz-manipulacao.png (PNG copy)> <./imagens/iort-gz-casa.png
- (PNG copy)>]
-<imagens/fig-granularidade.pdf, id=901, 391.07204pt x 182.7086pt>
+<imagens/fig-granularidade.pdf, id=926, 391.07204pt x 182.7086pt>
 File: imagens/fig-granularidade.pdf Graphic file (type pdf)
 <use imagens/fig-granularidade.pdf>
-Package pdftex.def Info: imagens/fig-granularidade.pdf  used on input line 578.
+Package pdftex.def Info: imagens/fig-granularidade.pdf  used on input line 594.
 
 (pdftex.def)             Requested size: 336.7025pt x 157.31032pt.
- [47 <./imagens/iort-gz-trajeto.pdf> <./imagens/fig-granularidade.pdf>] [48]) (
-./capitulos/conclusao.tex
-[49]
+ [47
+
+ <./imagens/iort-gz-trajeto.pdf> <./imagens/fig-granularidade.pdf>] [48])
+(./capitulos/conclusao.tex [49]
 Cap\'{\i }tulo 5.
 [50
 
@@ -2275,7 +2274,11 @@ AP\^ENDICE B.
 
 ] [59]
 AP\^ENDICE C.
-) (./pos-textual/anexos.tex) (./pos-textual/indices.tex)) [60
+[60
+
+]
+AP\^ENDICE D.
+) (./pos-textual/anexos.tex) (./pos-textual/indices.tex)) [61
 
 ]
 \tf@lof=\write5
@@ -2297,13 +2300,13 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 46647 strings out of 469495
- 922338 string characters out of 5470097
- 1578811 words of memory out of 5000000
- 73554 multiletter control sequences out of 15000+600000
- 758572 words of font info for 584 fonts, out of 8000000 for 9000
+ 46653 strings out of 469495
+ 922628 string characters out of 5470097
+ 1579762 words of memory out of 5000000
+ 73574 multiletter control sequences out of 15000+600000
+ 758046 words of font info for 574 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
- 119i,15n,125p,2891b,939s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 119i,15n,125p,2904b,939s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fon
 ts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public
@@ -2314,10 +2317,10 @@ texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/share/texmf-dist/fonts/type
 /usr/share/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texmf-dist/
 fonts/type1/urw/times/utmr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/u
 tmri8a.pfb>
-Output written on main.pdf (61 pages, 918634 bytes).
+Output written on main.pdf (62 pages, 923813 bytes).
 PDF statistics:
- 1366 PDF objects out of 1440 (max. 8388607)
- 1141 compressed objects within 12 object streams
- 242 named destinations out of 1000 (max. 500000)
- 132722 words of extra memory for PDF output out of 154059 (max. 10000000)
+ 1399 PDF objects out of 1440 (max. 8388607)
+ 1173 compressed objects within 12 object streams
+ 245 named destinations out of 1000 (max. 500000)
+ 130682 words of extra memory for PDF output out of 154059 (max. 10000000)
 

@@ -10,7 +10,7 @@
 \chapter{Especificação dos 35 cenários de canal do protocolo de avaliação}
 \label{ape:canais}
 
-A \autoref{tab:ape_canais} reúne as 35 condições de canal usadas nas campanhas padronizadas de texto e dados estruturados divididas entre 17 canais sintéticos e 18 perfis realistas de enlace.
+A \autoref{tab:ape_canais} especifica as 35 condições de canal empregadas nas campanhas padronizadas de texto e dados estruturados, distribuídas em 17 canais sintéticos e 18 perfis realistas de enlace.
 
 \begin{table}[htbp]
 \ABNTEXfontereduzida
@@ -46,7 +46,7 @@ Realista (IoT banda estr.) & IoT (6) & Desvanecimento Rayleigh plano (868~MHz, 1
 \chapter{Esquemas de mensagens e automações do ambiente IoRT}
 \label{ape:esquemas_iort}
 
-As mensagens usadas no ambiente IoRT (\autoref{sec:metodologia_iort}) são objetos JSON enviados sobre MQTT. Os sensores da casa seguem o formato Zigbee2MQTT e os agentes usam um cabeçalho padrão (\texttt{hdr} contendo origem, número de sequência, carimbo de tempo em milissegundos e destino nas ordens do orquestrador) junto com um corpo tipado. Os trechos abaixo mostram exemplos das três classes de enlace com vetores longos abreviados:
+As mensagens trocadas no ambiente IoRT (\autoref{sec:metodologia_iort}) correspondem a objetos JSON transmitidos sobre MQTT. Os sensores residenciais seguem o formato Zigbee2MQTT, ao passo que os agentes adotam um cabeçalho padronizado (\texttt{hdr}, contendo origem, número de sequência, carimbo de tempo em milissegundos e destino nas ordens oriundas do orquestrador) acompanhado de um corpo tipado. Os trechos a seguir exemplificam as três classes de enlace, com vetores extensos abreviados:
 
 \smallskip\noindent\textbf{Sensores e dispositivos (enlace IoT):}
 {\scriptsize
@@ -87,9 +87,9 @@ iort/up/arm-1/grip
 \end{verbatim}
 }
 
-As 41 automações carregadas no Home Assistant sem modificações coordenam as etapas das seis atividades compartilhadas verificando o identificador da tarefa, a atividade e o passo atual com temporizadores simulados de 240~s para medicamento e 60~s para queda. Elas também atualizam o cômodo estimado da pessoa com base nos sensores de presença recebidos e acionam a iluminação da casa. Os dados reais vêm de três bases públicas sob licença CC~BY~4.0: WSU CASAS \textit{free-living} \cite{Cook2013CASAS,Cook2025CASASData} para sensores domésticos e rótulos de atividade, BITS-2 \cite{Nandi2023BITS} para aceleração de queda no pulso e MASSIVE~1.1 na variante pt-PT \cite{FitzGerald2023MASSIVE} para os pedidos de café.
+As 41 automações implantadas no Home Assistant sem modificações coordenam as etapas das seis atividades compartilhadas por meio da verificação do identificador da tarefa, da atividade e do passo corrente, empregando temporizadores simulados de 240~s para medicamento e 60~s para resposta a queda. Adicionalmente, atualizam a estimativa do cômodo ocupado pelo morador com base nos sensores de presença recebidos e controlam o acionamento da iluminação residencial. Os registros reais originam-se de três bases públicas licenciadas sob CC~BY~4.0: WSU CASAS \textit{free-living} \cite{Cook2013CASAS,Cook2025CASASData} para sensores domésticos e rótulos de atividade, BITS-2 \cite{Nandi2023BITS} para aceleração de queda no pulso e MASSIVE~1.1 na variante pt-PT \cite{FitzGerald2023MASSIVE} para os pedidos de preparo de café.
 
-A \autoref{tab:iort_enlaces} apresenta a entrega dentro do contrato e os usos médios de canal em cada classe de enlace no regime de tentativa única das 337 tarefas finais (\autoref{sec:res_iort_agentes}).
+A \autoref{tab:iort_enlaces} detalha a taxa de entrega dentro do contrato e os usos médios de canal em cada classe de enlace no regime de tentativa única das 337 tarefas finais (\autoref{sec:res_iort_agentes}).
 
 \begin{table}[htb]
 \ABNTEXfontereduzida
@@ -136,7 +136,7 @@ Congestionado & Convencional & \centering 88,7 / 9.602 & \centering 88,6 / 9.855
 \chapter{Configurações do estudo de granularidade}
 \label{ape:granularidade}
 
-A \autoref{tab:ape_gran_grade} especifica as 99 configurações avaliadas em cada par conjunto--canal do estudo de granularidade (\autoref{sec:metodologia_granularidade}). Todas empregam a fonte estruturada da v2 com estado prévio total de 16.000~\textit{bytes} (8.000 por classe em \texttt{class}), CRC32 por palavra-código e decodificação em lista ($L=32$ até 1.024 bits de informação).
+A \autoref{tab:ape_gran_grade} especifica as 99 configurações avaliadas em cada par conjunto--canal no estudo de granularidade (\autoref{sec:metodologia_granularidade}). Todas empregam o codificador estruturado da v2 com estado prévio total de 16.000~\textit{bytes} (8.000 por classe em \texttt{class}), verificação CRC32 por palavra-código e decodificação em lista ($L=32$ até 1.024 bits de informação).
 
 \begin{table}[htbp]
 \ABNTEXfontereduzida
@@ -163,10 +163,43 @@ A \autoref{tab:ape_gran_grade} especifica as 99 configurações avaliadas em cad
 \legend{Fonte: elaborado pelo autor (2026).}
 \end{table}
 
-Os 12 canais avaliados incluem limpo, AWGN a 4~dB, rajadas de Gilbert-Elliott (entrada 0,01, saída 0,1, $p_{\text{ruim}}=0{,}4$ e $p_{\text{bom}}=0{,}001$), AWGN a 8~dB com perda de pacotes de 2\% e de 10\%, Rayleigh a 8~dB com 32 pilotos, enlaces IoT a 10, 5 e 0~dB, Wi-Fi a 10 e 5~dB e celular em alta mobilidade (120~km/h) a 10~dB.
+Os 12 canais avaliados compreendem canal limpo, AWGN a 4~dB, rajadas de Gilbert-Elliott (probabilidade de entrada 0,01, saída 0,1, $p_{\text{ruim}}=0{,}4$ e $p_{\text{bom}}=0{,}001$), AWGN a 8~dB com perda independente de pacotes de 2\% e 10\%, Rayleigh a 8~dB com 32 pilotos, enlaces IoT a 10, 5 e 0~dB, Wi-Fi a 10 e 5~dB e enlace celular em alta mobilidade (120~km/h) a 10~dB.
 
-Na separação por classes, ficaram como campos tolerantes os carimbos de tempo, coordenadas de posição, bateria, abertura da garra, confiança de detecção, temperatura, qualidade de enlace e as variáveis meteorológicas contínuas da GHCN-Daily: \texttt{TAVG} (temperatura média), \texttt{TMAX} (temperatura máxima), \texttt{TMIN} (temperatura mínima) e \texttt{SNWD} (profundidade de neve). Todos os outros campos foram tratados como críticos.
+No particionamento por classes semânticas, classificaram-se como tolerantes os carimbos de tempo, coordenadas de posição, nível de bateria, abertura da garra, confiança de detecção, temperatura, qualidade de enlace e as variáveis meteorológicas contínuas da GHCN-Daily: \texttt{TAVG} (temperatura média), \texttt{TMAX} (temperatura máxima), \texttt{TMIN} (temperatura mínima) e \texttt{SNWD} (profundidade de neve). Todos os demais atributos foram tratados como campos críticos.
 
-As amostras usadas foram 400 mensagens de desenvolvimento da GHCN-Daily, 400 eventos de desenvolvimento do CASAS, 200 janelas em lote de 16 eventos seguidos (uma por casa-dia de desenvolvimento com treino em 3.000 casas-dia) e 372 mensagens de agentes IoRT em duas realizações de canal usando sementes determinísticas compartilhadas entre configurações (números aleatórios comuns). A grade somou 2.071.872 transmissões sem registrar nenhum erro silencioso.
+As amostras avaliadas totalizaram 400 mensagens de desenvolvimento da GHCN-Daily, 400 eventos de desenvolvimento do CASAS, 200 janelas em lote de 16 eventos consecutivos (uma por casa-dia de desenvolvimento, com treinamento em 3.000 casas-dia) e 372 mensagens de agentes IoRT em duas realizações de canal, empregando sementes determinísticas compartilhadas entre configurações (números aleatórios comuns). A grade experimental acumulou 2.071.872 transmissões sem registro de nenhum erro silencioso.
+
+% =========================================================
+% APÊNDICE D — Parâmetros de implementação e execução
+% =========================================================
+\chapter{Parâmetros de implementação das arquiteturas e do ambiente experimental}
+\label{ape:parametros}
+
+A \autoref{tab:ape_parametros} reúne os parâmetros finos de implementação das linhas de base convencionais, da primeira geração (v1), da segunda geração (v2), do protocolo de avaliação e dos cenários da residência IoRT descritos no \autoref{cha:metodologia}.
+
+\begin{table}[htbp]
+\ABNTEXfontereduzida
+\caption{Parâmetros técnicos de implementação das arquiteturas e dos experimentos}
+\label{tab:ape_parametros}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.4cm} >{\raggedright\arraybackslash}m{11.1cm}}
+\toprule
+\centering \textbf{Componente} &
+\centering \textbf{Parâmetros de configuração} \tabularnewline
+\midrule
+Caracterização AWGN & QC-LDPC $(576,290)$ com \textit{min-sum} (20 iterações), Polar $(256,128+8\text{ CRC})$ com lista SCL, Convolucional $(2,1,7)$ com Viterbi suave e $\text{RS}(255,191)$ sobre $GF(2^8)$. \tabularnewline
+Pilhas convencionais (Sionna~2.2.0) & Zstandard nível~19 (com/sem dicionário); Opus a 64~kbps e FLAC; LDPC 5G NR ($k \in \{256, 1024\}$, taxas $1/3$, $1/2$ e $3/4$, até 50 iterações); Polar 5G ($k \in \{256, 512\}$, taxas $1/2$ e $3/4$, $L=8$); Convolucional com Viterbi; RS encurtado (paridade de 32, 64 ou 128~\textit{bytes}); BPSK (1 ou 3 repetições) e 16/64/256-QAM com mapeamento de Gray. \tabularnewline
+Primeira geração (v1) & 32 cadeias frequentes separadas por distância de Hamming; quantização fina de 20 bits + esboço de 8 bits; CRC-4 local e CRC-8 global; repetição $R \in \{3, 5, 7\}$ (no adaptador \texttt{sembench}: cabeçalho de 16 bits, 61 perfis com $R$ de 1 a 64, \textit{codebook} de 10.950~\textit{bytes} ou 120.112 bits na GHCN-Daily; 127 caminhos na IoRT). \tabularnewline
+Mistura de contextos (v2, C) & Codificação aritmética binária de 32 bits com tabelas logísticas de 12 bits; 15 estimativas (12 tabelas \textit{hash}, 2 preditores de correspondência e 1 viés), 2 estágios de mistura linear e 2 estágios SSE; \texttt{table\_bits=20} e \texttt{match\_bits=18} (65,8~MiB de RAM padrão; 195,6~MiB com cópia de segurança e \textit{undo log}). \tabularnewline
+Codificação por modalidade (v2) & Texto/\textit{bytes}: limites de estado prévio de 0, 2~KB, 8~KB ou completo; JSON: até 64 esqueletos recorrentes; Áudio: MDCT ortonormal (janela senoidal, passo de 256 amostras), busca binária em 1.024 passos com zona morta 0,55 e margem de 0,03~dB; Imagem: busca monótona sobre JPEG XL e AVIF limitada a 60\% do prazo e teto de 18~s. \tabularnewline
+Camada física (v2) & Polar CA-SCL em C ($O(L N \log N)$, $L=32$, cópia sob escrita); casamento exato de taxa (segmentação acima de 16.384 bits); CRC32 com inicialização em bits~1 e inversão final; $b \in \{1, 2, 4\}$ blocos físicos; taxas de $1/20$ a $0{,}9$; BPSK a 256-QAM (140 perfis em texto/JSON e 35 em áudio). \tabularnewline
+Avaliador \texttt{sembench} & Enquadramento FEC de 12~\textit{bytes}/mensagem ou 21~\textit{bytes}/segmento; sessões $S \in \{1,\; 100,\; 10.000\}$; $\alpha = 0{,}05$; margem de entrega $\delta = 0{,}02$; \textit{bootstrap} pareado de 20.000 réplicas. \tabularnewline
+Residência IoRT & 81 casas CASAS (5.690 dias-casa, 26,0~M leituras): 26 treino (259 ep.), 15 calibração (148 ep.), 8 dev. (36 ep.), 32 finais (337 ep., 40.234 eventos); 19 tipos JSON canônicos (98.048 msgs e 21.069 ações ideais); prazos de 240~s (medicamento) e 60~s (queda); cenários moderado (IoT 20 / Wi-Fi 10~dB), severo (10 / 5~dB), extremo (5 / 5~dB) e congestionado (10 / 10~dB + 10\% perda); confirmação ideal em 192 usos; convencional com 96 perfis Pareto; 33 configurações finais; \textit{bootstrap} de 10.000 réplicas por residência. \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
 
 \end{apendicesenv}

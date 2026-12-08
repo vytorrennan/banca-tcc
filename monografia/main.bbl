@@ -11,6 +11,12 @@
   Sophia Antipolis: 3rd Generation Partnership Project, 2020.
 Technical Report (TR) 38.901, V16.1.0, Release 16.}
 
+\bibitem[3GPP 2025]{3GPP38212}
+\abntrefinfo{3GPP}{3GPP}{2025}
+{3GPP. \textbf{5{G}; {NR}; Multiplexing and channel coding}. Sophia Antipolis:
+  3rd Generation Partnership Project, 2025.
+Technical Specification (TS) 38.212, V18.7.0, Release 18.}
+
 \bibitem[Afanasyev \textit{et al.} 2019]{Afanasyev2019-px}
 \abntrefinfo{Afanasyev \textit{et al.}}{AFANASYEV \textit{et al.}}{2019}
 {AFANASYEV, I. \textit{et al.} Towards the internet of robotic things:
@@ -81,6 +87,11 @@ Technical Report (TR) 38.901, V16.1.0, Release 16.}
   middleware for heterogeneous multi-robot systems.
 \textbf{Journal of Sensor and Actuator Networks}, v.~13, n.~6, p.~87, 2024.}
 
+\bibitem[Efron e Tibshirani 1993]{Efron1993Bootstrap}
+\abntrefinfo{Efron e Tibshirani}{EFRON; TIBSHIRANI}{1993}
+{EFRON, B.; TIBSHIRANI, R.~J. \textbf{An Introduction to the Bootstrap}. Boca
+  Raton: Chapman \& Hall/CRC, 1993.}
+
 \bibitem[FitzGerald \textit{et al.} 2023]{FitzGerald2023MASSIVE}
 \abntrefinfo{FitzGerald \textit{et al.}}{FITZGERALD \textit{et al.}}{2023}
 {FITZGERALD, J. \textit{et al.} {MASSIVE}: A 1{M}-example multilingual natural
@@ -96,6 +107,14 @@ Technical Report (TR) 38.901, V16.1.0, Release 16.}
   simulators for industry 4.0 and industry 5.0: A systematic review of trends
   and technologies.
 \textbf{Applied Sciences}, v.~15, n.~15, p.~8637, 2025.}
+
+\bibitem[Fukushima \textit{et al.} 2025]{Fukushima2025}
+\abntrefinfo{Fukushima \textit{et al.}}{FUKUSHIMA \textit{et al.}}{2025}
+{FUKUSHIMA, N. \textit{et al.} Benchmarking {JPEG}, {MozJPEG}, {Jpegli},
+  {JPEG2000}, {JPEG XR}, {JPEG XL}, {WebP}, {HEIC}, and {AVIF-AOM/SVT}: An
+  objective quality and coding time evaluation across encoder configurations.
+  In:  \textbf{Proceedings of the IEEE Picture Coding Symposium (PCS)}. Aachen:
+  IEEE, 2025. p.~1--5.}
 
 \bibitem[Gallager 1962]{Gallager1962}
 \abntrefinfo{Gallager}{GALLAGER}{1962}
@@ -291,6 +310,13 @@ Dispon{\'\i}vel em: \url{https://arxiv.org/abs/2101.06256}. Acesso em: 1 dez.
   optimum decoding algorithm.
 \textbf{IEEE Transactions on Information Theory}, v.~13, n.~2, p. 260--269,
   1967.}
+
+\bibitem[Wang \textit{et al.} 2004]{Wang2004SSIM}
+\abntrefinfo{Wang \textit{et al.}}{WANG \textit{et al.}}{2004}
+{WANG, Z. \textit{et al.} Image quality assessment: from error visibility to
+  structural similarity.
+\textbf{IEEE Transactions on Image Processing}, v.~13, n.~4, p. 600--612,
+  2004.}
 
 \bibitem[Warden 2018]{Warden2018}
 \abntrefinfo{Warden}{WARDEN}{2018}
