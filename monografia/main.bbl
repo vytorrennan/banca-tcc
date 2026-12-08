@@ -1,0 +1,326 @@
+\providecommand{\abntreprintinfo}[1]{%
+ \citeonline{#1}}
+\setlength{\labelsep}{0pt}\begin{thebibliography}{}
+\providecommand{\abntrefinfo}[3]{}
+\providecommand{\abntbstabout}[1]{}
+\abntbstabout{v-1.9.7 }
+
+\bibitem[3GPP 2020]{3GPP38901}
+\abntrefinfo{3GPP}{3GPP}{2020}
+{3GPP. \textbf{Study on channel model for frequencies from 0.5 to 100 {GHz}}.
+  Sophia Antipolis: 3rd Generation Partnership Project, 2020.
+Technical Report (TR) 38.901, V16.1.0, Release 16.}
+
+\bibitem[Afanasyev \textit{et al.} 2019]{Afanasyev2019-px}
+\abntrefinfo{Afanasyev \textit{et al.}}{AFANASYEV \textit{et al.}}{2019}
+{AFANASYEV, I. \textit{et al.} Towards the internet of robotic things:
+  Analysis, architecture, components and challenges. In:  \textbf{2019 12th
+  International Conference on Developments in eSystems Engineering (DeSE)}.
+  Kazan: IEEE, 2019. p.~3--8.}
+
+\bibitem[Almeida, G{\'o}mez~Hidalgo e Yamakami 2011]{Almeida2011}
+\abntrefinfo{Almeida, G{\'o}mez~Hidalgo e Yamakami}{ALMEIDA; G{\'O}MEZ~HIDALGO;
+  YAMAKAMI}{2011}
+{ALMEIDA, T.~A.; G{\'O}MEZ~HIDALGO, J.~M.; YAMAKAMI, A. Contributions to the
+  study of {SMS} spam filtering: New collection and results. In:
+  \textbf{Proceedings of the 11th ACM Symposium on Document Engineering
+  (DocEng)}. Mountain View: ACM, 2011. p. 259--262.}
+
+\bibitem[Ar{\i}kan 2009]{Arikan2009}
+\abntrefinfo{Ar{\i}kan}{AR{I}KAN}{2009}
+{AR{I}KAN, E. Channel polarization: A method for constructing
+  capacity-achieving codes for symmetric binary-input memoryless channels.
+\textbf{IEEE Transactions on Information Theory}, v.~55, n.~7, p. 3051--3073,
+  2009.}
+
+\bibitem[Batth, Nayyar e Nagpal 2018]{Batth2018-oj}
+\abntrefinfo{Batth, Nayyar e Nagpal}{BATTH; NAYYAR; NAGPAL}{2018}
+{BATTH, R.~S.; NAYYAR, A.; NAGPAL, A. Internet of robotic things: Driving
+  intelligent robotics of future -- concept, architecture, applications and
+  technologies. In:  \textbf{2018 4th International Conference on Computing
+  Sciences (ICCS)}. Jalandhar: IEEE, 2018. p. 151--160.}
+
+\bibitem[Berger 1982]{Berger1982}
+\abntrefinfo{Berger}{BERGER}{1982}
+{BERGER, R.~L. Multiparameter hypothesis testing and acceptance sampling.
+\textbf{Technometrics}, v.~24, n.~4, p. 295--300, 1982.}
+
+\bibitem[Bormann e Hoffman 2020]{RFC8949}
+\abntrefinfo{Bormann e Hoffman}{BORMANN; HOFFMAN}{2020}
+{BORMANN, C.; HOFFMAN, P. \textbf{Concise Binary Object Representation
+  ({CBOR})}. 2020. RFC 8949. Internet Engineering Task Force (IETF).}
+
+\bibitem[Bourtsoulatze, Burth~Kurka e G{\"u}nd{\"u}z 2019]{Bourtsoulatze2019}
+\abntrefinfo{Bourtsoulatze, Burth~Kurka e G{\"u}nd{\"u}z}{BOURTSOULATZE;
+  BURTH~KURKA; G{\"U}ND{\"U}Z}{2019}
+{BOURTSOULATZE, E.; BURTH~KURKA, D.; G{\"U}ND{\"U}Z, D. Deep joint
+  source-channel coding for wireless image transmission.
+\textbf{IEEE Transactions on Cognitive Communications and Networking}, v.~5,
+  n.~3, p. 567--579, 2019.}
+
+\bibitem[Collet e Kucherawy 2021]{RFC8878}
+\abntrefinfo{Collet e Kucherawy}{COLLET; KUCHERAWY}{2021}
+{COLLET, Y.; KUCHERAWY, M. \textbf{Zstandard Compression and the
+  `application/zstd' Media Type}. 2021. RFC 8878. Internet Engineering Task
+  Force (IETF).}
+
+\bibitem[Cook 2025]{Cook2025CASASData}
+\abntrefinfo{Cook}{COOK}{2025}
+{COOK, D.~J. \textbf{{CASAS} Smart Home dataset -- free living, motion, door,
+  activity labels}. 2025. Zenodo, DOI: 10.5281/zenodo.15708568.}
+
+\bibitem[Cook \textit{et al.} 2013]{Cook2013CASAS}
+\abntrefinfo{Cook \textit{et al.}}{COOK \textit{et al.}}{2013}
+{COOK, D.~J. \textit{et al.} {CASAS}: A smart home in a box.
+\textbf{Computer}, v.~46, n.~7, p. 62--69, 2013.}
+
+\bibitem[Cuadros~Zegarra, Barrios~Aranibar e Cardinale 2024]{Zegarra}
+\abntrefinfo{Cuadros~Zegarra, Barrios~Aranibar e Cardinale}{CUADROS~ZEGARRA;
+  BARRIOS~ARANIBAR; CARDINALE}{2024}
+{CUADROS~ZEGARRA, E.; BARRIOS~ARANIBAR, D.; CARDINALE, Y. {IoRT}-based
+  middleware for heterogeneous multi-robot systems.
+\textbf{Journal of Sensor and Actuator Networks}, v.~13, n.~6, p.~87, 2024.}
+
+\bibitem[FitzGerald \textit{et al.} 2023]{FitzGerald2023MASSIVE}
+\abntrefinfo{FitzGerald \textit{et al.}}{FITZGERALD \textit{et al.}}{2023}
+{FITZGERALD, J. \textit{et al.} {MASSIVE}: A 1{M}-example multilingual natural
+  language understanding dataset with 51 typologically-diverse languages. In:
+  \textbf{Proceedings of the 61st Annual Meeting of the Association for
+  Computational Linguistics (Volume 1: Long Papers)}. Toronto: Association for
+  Computational Linguistics, 2023. p. 4277--4302.}
+
+\bibitem[Flores~Gonzalez, Coronado e Yamanobe 2025]{Flores_Gonzalez2025-lo}
+\abntrefinfo{Flores~Gonzalez, Coronado e Yamanobe}{FLORES~GONZALEZ; CORONADO;
+  YAMANOBE}{2025}
+{FLORES~GONZALEZ, J.~M.; CORONADO, E.; YAMANOBE, N. {ROS}-compatible robotics
+  simulators for industry 4.0 and industry 5.0: A systematic review of trends
+  and technologies.
+\textbf{Applied Sciences}, v.~15, n.~15, p.~8637, 2025.}
+
+\bibitem[Gallager 1962]{Gallager1962}
+\abntrefinfo{Gallager}{GALLAGER}{1962}
+{GALLAGER, R.~G. Low-density parity-check codes.
+\textbf{IRE Transactions on Information Theory}, v.~8, n.~1, p. 21--28, 1962.}
+
+\bibitem[Gil 2022]{Gil2022-xg}
+\abntrefinfo{Gil}{GIL}{2022}
+{GIL, A.~C. \textbf{Como Elaborar Projetos de Pesquisa}. 7. ed. Barueri: Atlas,
+  2022.}
+
+\bibitem[G{\"u}nd{\"u}z \textit{et al.} 2023]{Gunduz2023}
+\abntrefinfo{G{\"u}nd{\"u}z \textit{et al.}}{G{\"U}ND{\"U}Z \textit{et
+  al.}}{2023}
+{G{\"U}ND{\"U}Z, D. \textit{et al.} Beyond transmitting bits: Context,
+  semantics, and task-oriented communications.
+\textbf{IEEE Journal on Selected Areas in Communications}, v.~41, n.~1, p.
+  5--41, 2023.}
+
+\bibitem[Guo \textit{et al.} 2026]{Guo2026-wg}
+\abntrefinfo{Guo \textit{et al.}}{GUO \textit{et al.}}{2026}
+{GUO, Q. \textit{et al.} Enabling modular and intelligent {IoRT} systems:
+  Integrating the model context protocol for semantic decoupling at the edge.
+\textbf{IEEE Internet of Things Magazine}, v.~9, n.~1, p. 39--46, 2026.}
+
+\bibitem[Hebrail e Berard 2006]{Hebrail2012}
+\abntrefinfo{Hebrail e Berard}{HEBRAIL; BERARD}{2006}
+{HEBRAIL, G.; BERARD, A. \textbf{Individual Household Electric Power
+  Consumption}. 2006. UCI Machine Learning Repository, DOI: 10.24432/C58K54.}
+
+\bibitem[Home Assistant 2026]{HomeAssistant}
+\abntrefinfo{Home Assistant}{HOME ASSISTANT}{2026}
+{HOME ASSISTANT. \textbf{Home Assistant: Open source home automation}. 2026.
+Dispon{\'\i}vel em: \url{https://www.home-assistant.io}. Acesso em: 1 dez.
+  2026.}
+
+\bibitem[Hoydis \textit{et al.} 2022]{Hoydis2022}
+\abntrefinfo{Hoydis \textit{et al.}}{HOYDIS \textit{et al.}}{2022}
+{HOYDIS, J. \textit{et al.} \textbf{Sionna: An Open-Source Library for
+  Next-Generation Physical Layer Research}. 2022.
+Preprint arXiv:2203.11854.
+Dispon{\'\i}vel em: \url{https://arxiv.org/abs/2203.11854}. Acesso em: 1 dez.
+  2026.}
+
+\bibitem[Kabir, Tham e Chang 2023]{Kabir2023-ni}
+\abntrefinfo{Kabir, Tham e Chang}{KABIR; THAM; CHANG}{2023}
+{KABIR, H.; THAM, M.-L.; CHANG, Y.~C. Internet of robotic things for mobile
+  robots: Concepts, technologies, challenges, applications, and future
+  directions.
+\textbf{Digital Communications and Networks}, v.~9, n.~6, p. 1265--1290, 2023.}
+
+\bibitem[Koenig e Howard 2004]{Koenig2004Gazebo}
+\abntrefinfo{Koenig e Howard}{KOENIG; HOWARD}{2004}
+{KOENIG, N.; HOWARD, A. Design and use paradigms for {Gazebo}, an open-source
+  multi-robot simulator. In:  \textbf{IEEE/RSJ International Conference on
+  Intelligent Robots and Systems (IROS)}. Sendai: IEEE, 2004. p. 2149--2154.}
+
+\bibitem[Krej{\v{c}}{\'\i} \textit{et al.} 2025]{Krejci2025-ot}
+\abntrefinfo{Krej{\v{c}}{\'\i} \textit{et al.}}{KREJ{\v{C}}{\'I} \textit{et
+  al.}}{2025}
+{KREJ{\v{C}}{\'I}, J. \textit{et al.} Internet of robotic things: Current
+  technologies, challenges, applications, and future research topics.
+\textbf{Sensors}, v.~25, n.~3, p.~765, 2025.}
+
+\bibitem[Lin \textit{et al.} 2014]{Lin2014}
+\abntrefinfo{Lin \textit{et al.}}{LIN \textit{et al.}}{2014}
+{LIN, T.-Y. \textit{et al.} Microsoft {COCO}: Common objects in context. In:
+  \textbf{Computer Vision -- ECCV 2014}. Cham: Springer, 2014. p. 740--755.}
+
+\bibitem[Macenski \textit{et al.} 2022]{Macenski2022ROS2}
+\abntrefinfo{Macenski \textit{et al.}}{MACENSKI \textit{et al.}}{2022}
+{MACENSKI, S. \textit{et al.} Robot operating system 2: Design, architecture,
+  and uses in the wild.
+\textbf{Science Robotics}, v.~7, n.~66, p. eabm6074, 2022.}
+
+\bibitem[Mahoney 2005]{Mahoney2005}
+\abntrefinfo{Mahoney}{MAHONEY}{2005}
+{MAHONEY, M.~V. \textbf{Adaptive Weighing of Context Models for Lossless Data
+  Compression}. Melbourne: Florida Institute of Technology, 2005.
+Technical Report CS-2005-16, Computer Science Department.}
+
+\bibitem[Menne \textit{et al.} 2012]{Menne2012}
+\abntrefinfo{Menne \textit{et al.}}{MENNE \textit{et al.}}{2012}
+{MENNE, M.~J. \textit{et al.} An overview of the global historical climatology
+  network-daily database.
+\textbf{Journal of Atmospheric and Oceanic Technology}, v.~29, n.~7, p.
+  897--910, 2012.}
+
+\bibitem[Nandi \textit{et al.} 2024]{Nandi2023BITS}
+\abntrefinfo{Nandi \textit{et al.}}{NANDI \textit{et al.}}{2024}
+{NANDI, P. \textit{et al.} Inertial measurement and heart-rate sensor-based
+  dataset for geriatric fall detection using custom built wrist-worn device.
+\textbf{Data in Brief}, v.~52, p. 109812, 2024.}
+
+\bibitem[Polyanskiy, Poor e Verd{\'u} 2010]{Polyanskiy2010}
+\abntrefinfo{Polyanskiy, Poor e Verd{\'u}}{POLYANSKIY; POOR; VERD{\'U}}{2010}
+{POLYANSKIY, Y.; POOR, H.~V.; VERD{\'U}, S. Channel coding rate in the finite
+  blocklength regime.
+\textbf{IEEE Transactions on Information Theory}, v.~56, n.~5, p. 2307--2359,
+  2010.}
+
+\bibitem[Qin \textit{et al.} 2022]{Qin2022}
+\abntrefinfo{Qin \textit{et al.}}{QIN \textit{et al.}}{2022}
+{QIN, Z. \textit{et al.} \textbf{Semantic Communications: Principles and
+  Challenges}. 2022.
+Preprint arXiv:2201.01389.
+Dispon{\'\i}vel em: \url{https://arxiv.org/abs/2201.01389}. Acesso em: 1 dez.
+  2026.}
+
+\bibitem[Rahman e Hussain 2020]{Rahman2020-op}
+\abntrefinfo{Rahman e Hussain}{RAHMAN; HUSSAIN}{2020}
+{RAHMAN, H.; HUSSAIN, M.~I. A comprehensive survey on semantic interoperability
+  for internet of things: State-of-the-art and research challenges.
+\textbf{Transactions on Emerging Telecommunications Technologies}, v.~31,
+  n.~12, p. e3902, 2020.}
+
+\bibitem[Ray 2016]{Ray2016-qt}
+\abntrefinfo{Ray}{RAY}{2016}
+{RAY, P.~P. Internet of robotic things: Concept, technologies, and challenges.
+\textbf{IEEE Access}, v.~4, p. 9489--9500, 2016.}
+
+\bibitem[Reed e Solomon 1960]{ReedSolomon1960}
+\abntrefinfo{Reed e Solomon}{REED; SOLOMON}{1960}
+{REED, I.~S.; SOLOMON, G. Polynomial codes over certain finite fields.
+\textbf{Journal of the Society for Industrial and Applied Mathematics}, v.~8,
+  n.~2, p. 300--304, 1960.}
+
+\bibitem[Romeo \textit{et al.} 2020]{Romeo2020-sj}
+\abntrefinfo{Romeo \textit{et al.}}{ROMEO \textit{et al.}}{2020}
+{ROMEO, L. \textit{et al.} Internet of robotic things in smart domains:
+  Applications and challenges.
+\textbf{Sensors}, v.~20, n.~12, p.~3355, 2020.}
+
+\bibitem[Shannon 1948]{Shannon1948}
+\abntrefinfo{Shannon}{SHANNON}{1948}
+{SHANNON, C.~E. A mathematical theory of communication.
+\textbf{Bell System Technical Journal}, v.~27, n.~3--4, p. 379--423, 623--656,
+  1948.}
+
+\bibitem[Shannon e Weaver 1949]{ShannonWeaver1949}
+\abntrefinfo{Shannon e Weaver}{SHANNON; WEAVER}{1949}
+{SHANNON, C.~E.; WEAVER, W. \textbf{The Mathematical Theory of Communication}.
+  Urbana: University of Illinois Press, 1949.}
+
+\bibitem[Sorri, Mustafee e Sepp{\"a}nen 2022]{Sorri2022-hx}
+\abntrefinfo{Sorri, Mustafee e Sepp{\"a}nen}{SORRI; MUSTAFEE;
+  SEPP{\"A}NEN}{2022}
+{SORRI, K.; MUSTAFEE, N.; SEPP{\"A}NEN, M. Revisiting {IoT} definitions: A
+  framework towards comprehensive use.
+\textbf{Technological Forecasting and Social Change}, v.~179, p. 121623, 2022.}
+
+\bibitem[Takaya \textit{et al.} 2016]{Takaya2016-da}
+\abntrefinfo{Takaya \textit{et al.}}{TAKAYA \textit{et al.}}{2016}
+{TAKAYA, K. \textit{et al.} Simulation environment for mobile robots testing
+  using {ROS} and {Gazebo}. In:  \textbf{2016 20th International Conference on
+  System Theory, Control and Computing (ICSTCC)}. Sinaia: IEEE, 2016. p.
+  96--101.}
+
+\bibitem[Tal e Vardy 2015]{TalVardy2015}
+\abntrefinfo{Tal e Vardy}{TAL; VARDY}{2015}
+{TAL, I.; VARDY, A. List decoding of polar codes.
+\textbf{IEEE Transactions on Information Theory}, v.~61, n.~5, p. 2213--2226,
+  2015.}
+
+\bibitem[Trifonov 2012]{Trifonov2012}
+\abntrefinfo{Trifonov}{TRIFONOV}{2012}
+{TRIFONOV, P. Efficient design and decoding of polar codes.
+\textbf{IEEE Transactions on Communications}, v.~60, n.~11, p. 3221--3227,
+  2012.}
+
+\bibitem[Valin, Vos e Terriberry 2012]{RFC6716}
+\abntrefinfo{Valin, Vos e Terriberry}{VALIN; VOS; TERRIBERRY}{2012}
+{VALIN, J.-M.; VOS, K.; TERRIBERRY, T.~B. \textbf{Definition of the Opus Audio
+  Codec}. 2012. RFC 6716. Internet Engineering Task Force (IETF).}
+
+\bibitem[Vermesan \textit{et al.} 2020]{Vermesan2020-ra}
+\abntrefinfo{Vermesan \textit{et al.}}{VERMESAN \textit{et al.}}{2020}
+{VERMESAN, O. \textit{et al.} Internet of robotic things intelligent
+  connectivity and platforms.
+\textbf{Frontiers in Robotics and AI}, v.~7, p.~104, 2020.}
+
+\bibitem[Villa \textit{et al.} 2021]{Villa2021-fz}
+\abntrefinfo{Villa \textit{et al.}}{VILLA \textit{et al.}}{2021}
+{VILLA, D. \textit{et al.} \textbf{Internet of Robotic Things: Current
+  technologies, applications, challenges and future directions}. 2021.
+Preprint arXiv:2101.06256.
+Dispon{\'\i}vel em: \url{https://arxiv.org/abs/2101.06256}. Acesso em: 1 dez.
+  2026.}
+
+\bibitem[Viterbi 1967]{Viterbi1967}
+\abntrefinfo{Viterbi}{VITERBI}{1967}
+{VITERBI, A.~J. Error bounds for convolutional codes and an asymptotically
+  optimum decoding algorithm.
+\textbf{IEEE Transactions on Information Theory}, v.~13, n.~2, p. 260--269,
+  1967.}
+
+\bibitem[Warden 2018]{Warden2018}
+\abntrefinfo{Warden}{WARDEN}{2018}
+{WARDEN, P. \textbf{Speech Commands: A Dataset for Limited-Vocabulary Speech
+  Recognition}. 2018.
+Preprint arXiv:1804.03209.
+Dispon{\'\i}vel em: \url{https://arxiv.org/abs/1804.03209}. Acesso em: 1 dez.
+  2026.}
+
+\bibitem[Xie \textit{et al.} 2021]{Xie2021}
+\abntrefinfo{Xie \textit{et al.}}{XIE \textit{et al.}}{2021}
+{XIE, H. \textit{et al.} Deep learning enabled semantic communication systems.
+\textbf{IEEE Transactions on Signal Processing}, v.~69, p. 2663--2675, 2021.}
+
+\bibitem[Yao \textit{et al.} 2024]{Yao2024-wu}
+\abntrefinfo{Yao \textit{et al.}}{YAO \textit{et al.}}{2024}
+{YAO, S. \textit{et al.} Semantic information processing for interoperability
+  in the industrial internet of things.
+\textbf{Fundamental Research}, v.~4, n.~1, p. 8--12, 2024.}
+
+\bibitem[Zhang \textit{et al.} 2017]{Zhang2017}
+\abntrefinfo{Zhang \textit{et al.}}{ZHANG \textit{et al.}}{2017}
+{ZHANG, S. \textit{et al.} Cautionary tales on air-quality improvement in
+  {Beijing}.
+\textbf{Proceedings of the Royal Society A: Mathematical, Physical and
+  Engineering Sciences}, v.~473, n.~2205, p. 20170457, 2017.}
+
+\bibitem[Zigbee2MQTT 2026]{Zigbee2MQTT}
+\abntrefinfo{Zigbee2MQTT}{ZIGBEE2MQTT}{2026}
+{ZIGBEE2MQTT. \textbf{Zigbee2MQTT: Zigbee to MQTT bridge}. 2026.
+Dispon{\'\i}vel em: \url{https://www.zigbee2mqtt.io}. Acesso em: 1 dez. 2026.}
+
+\end{thebibliography}

@@ -1,0 +1,427 @@
+{
+ "source": "https://zenodo.org/records/15708568",
+ "license": "CC-BY-4.0",
+ "homes": 81,
+ "home_days": 5690,
+ "events": 26038593,
+ "kinds": {
+  "occupancy": 25825981,
+  "contact": 153302,
+  "temperature": 59310
+ },
+ "dropped": {
+  "ambiguous_numeric": 308694,
+  "short_row": 23,
+  "unknown_message": 319,
+  "bad_temperature": 1021
+ },
+ "manifest_records": 221331,
+ "per_group": 40,
+ "per_home": {
+  "hh101": {
+   "events": 222858,
+   "days": 60,
+   "devices": 6
+  },
+  "hh102": {
+   "events": 281434,
+   "days": 62,
+   "devices": 7
+  },
+  "hh103": {
+   "events": 112474,
+   "days": 58,
+   "devices": 7
+  },
+  "hh104": {
+   "events": 344700,
+   "days": 61,
+   "devices": 7
+  },
+  "hh105": {
+   "events": 147074,
+   "days": 46,
+   "devices": 7
+  },
+  "hh106": {
+   "events": 202546,
+   "days": 62,
+   "devices": 8
+  },
+  "hh107": {
+   "events": 203300,
+   "days": 32,
+   "devices": 7
+  },
+  "hh108": {
+   "events": 285795,
+   "days": 61,
+   "devices": 7
+  },
+  "hh109": {
+   "events": 399153,
+   "days": 61,
+   "devices": 7
+  },
+  "hh110": {
+   "events": 98660,
+   "days": 27,
+   "devices": 7
+  },
+  "hh111": {
+   "events": 221284,
+   "days": 61,
+   "devices": 6
+  },
+  "hh112": {
+   "events": 468522,
+   "days": 106,
+   "devices": 8
+  },
+  "hh113": {
+   "events": 2282244,
+   "days": 496,
+   "devices": 7
+  },
+  "hh114": {
+   "events": 135101,
+   "days": 31,
+   "devices": 6
+  },
+  "hh115": {
+   "events": 1600110,
+   "days": 314,
+   "devices": 7
+  },
+  "hh116": {
+   "events": 388627,
+   "days": 62,
+   "devices": 8
+  },
+  "hh117": {
+   "events": 770189,
+   "days": 292,
+   "devices": 5
+  },
+  "hh118": {
+   "events": 179534,
+   "days": 31,
+   "devices": 7
+  },
+  "hh119": {
+   "events": 92740,
+   "days": 31,
+   "devices": 6
+  },
+  "hh120": {
+   "events": 219381,
+   "days": 64,
+   "devices": 7
+  },
+  "hh121": {
+   "events": 122648,
+   "days": 11,
+   "devices": 7
+  },
+  "hh122": {
+   "events": 129936,
+   "days": 30,
+   "devices": 8
+  },
+  "hh123": {
+   "events": 106836,
+   "days": 31,
+   "devices": 6
+  },
+  "hh124": {
+   "events": 13374,
+   "days": 61,
+   "devices": 8
+  },
+  "hh125": {
+   "events": 216228,
+   "days": 61,
+   "devices": 6
+  },
+  "hh126": {
+   "events": 111801,
+   "days": 37,
+   "devices": 5
+  },
+  "hh127": {
+   "events": 50843,
+   "days": 27,
+   "devices": 6
+  },
+  "hh128": {
+   "events": 402570,
+   "days": 61,
+   "devices": 7
+  },
+  "hh129": {
+   "events": 160678,
+   "days": 31,
+   "devices": 5
+  },
+  "hh130": {
+   "events": 121598,
+   "days": 30,
+   "devices": 5
+  },
+  "ihs06": {
+   "events": 308543,
+   "days": 63,
+   "devices": 26
+  },
+  "ihs07": {
+   "events": 448617,
+   "days": 71,
+   "devices": 32
+  },
+  "ihs08": {
+   "events": 454801,
+   "days": 61,
+   "devices": 30
+  },
+  "ihs09": {
+   "events": 753189,
+   "days": 68,
+   "devices": 22
+  },
+  "ihs11": {
+   "events": 435820,
+   "days": 44,
+   "devices": 18
+  },
+  "mn50": {
+   "events": 99928,
+   "days": 16,
+   "devices": 8
+  },
+  "mn51": {
+   "events": 175521,
+   "days": 30,
+   "devices": 7
+  },
+  "mn57": {
+   "events": 256360,
+   "days": 27,
+   "devices": 6
+  },
+  "mn61": {
+   "events": 172817,
+   "days": 32,
+   "devices": 35
+  },
+  "mn71": {
+   "events": 132698,
+   "days": 30,
+   "devices": 20
+  },
+  "mn77": {
+   "events": 232102,
+   "days": 32,
+   "devices": 35
+  },
+  "mn82": {
+   "events": 62859,
+   "days": 15,
+   "devices": 29
+  },
+  "mn83": {
+   "events": 383651,
+   "days": 65,
+   "devices": 25
+  },
+  "mv001": {
+   "events": 3368850,
+   "days": 1139,
+   "devices": 7
+  },
+  "mva001": {
+   "events": 195155,
+   "days": 31,
+   "devices": 8
+  },
+  "mva002": {
+   "events": 284592,
+   "days": 62,
+   "devices": 24
+  },
+  "mva003": {
+   "events": 419378,
+   "days": 61,
+   "devices": 21
+  },
+  "mva004": {
+   "events": 138763,
+   "days": 61,
+   "devices": 21
+  },
+  "rw101": {
+   "events": 68432,
+   "days": 30,
+   "devices": 15
+  },
+  "rw103": {
+   "events": 110001,
+   "days": 30,
+   "devices": 20
+  },
+  "rw104": {
+   "events": 171583,
+   "days": 22,
+   "devices": 19
+  },
+  "rw105": {
+   "events": 97736,
+   "days": 31,
+   "devices": 17
+  },
+  "rw106": {
+   "events": 114146,
+   "days": 26,
+   "devices": 22
+  },
+  "rw107": {
+   "events": 88122,
+   "days": 31,
+   "devices": 18
+  },
+  "rw110": {
+   "events": 130627,
+   "days": 31,
+   "devices": 24
+  },
+  "tm001": {
+   "events": 248180,
+   "days": 61,
+   "devices": 17
+  },
+  "tm002": {
+   "events": 806980,
+   "days": 152,
+   "devices": 8
+  },
+  "tm003": {
+   "events": 209095,
+   "days": 71,
+   "devices": 15
+  },
+  "tm004": {
+   "events": 796744,
+   "days": 62,
+   "devices": 30
+  },
+  "tm005": {
+   "events": 272834,
+   "days": 31,
+   "devices": 19
+  },
+  "tm006": {
+   "events": 222154,
+   "days": 30,
+   "devices": 8
+  },
+  "tm007": {
+   "events": 84429,
+   "days": 30,
+   "devices": 7
+  },
+  "tm008": {
+   "events": 156884,
+   "days": 30,
+   "devices": 8
+  },
+  "tm009": {
+   "events": 207550,
+   "days": 61,
+   "devices": 7
+  },
+  "tm010": {
+   "events": 391352,
+   "days": 61,
+   "devices": 22
+  },
+  "tm011": {
+   "events": 571037,
+   "days": 61,
+   "devices": 29
+  },
+  "tm013": {
+   "events": 295910,
+   "days": 61,
+   "devices": 13
+  },
+  "tm014": {
+   "events": 164267,
+   "days": 62,
+   "devices": 20
+  },
+  "tm015": {
+   "events": 160436,
+   "days": 31,
+   "devices": 14
+  },
+  "tm016": {
+   "events": 75269,
+   "days": 32,
+   "devices": 22
+  },
+  "tm017": {
+   "events": 92602,
+   "days": 32,
+   "devices": 25
+  },
+  "tm018": {
+   "events": 141430,
+   "days": 32,
+   "devices": 16
+  },
+  "tm019": {
+   "events": 106584,
+   "days": 31,
+   "devices": 18
+  },
+  "tm020": {
+   "events": 163419,
+   "days": 29,
+   "devices": 27
+  },
+  "tm021": {
+   "events": 188075,
+   "days": 32,
+   "devices": 21
+  },
+  "tm022": {
+   "events": 303729,
+   "days": 32,
+   "devices": 19
+  },
+  "tm026": {
+   "events": 270594,
+   "days": 32,
+   "devices": 26
+  },
+  "tm029": {
+   "events": 168977,
+   "days": 32,
+   "devices": 27
+  },
+  "tm035": {
+   "events": 173499,
+   "days": 31,
+   "devices": 29
+  },
+  "tm037": {
+   "events": 144420,
+   "days": 32,
+   "devices": 18
+  },
+  "tm038": {
+   "events": 425614,
+   "days": 32,
+   "devices": 19
+  }
+ }
+}

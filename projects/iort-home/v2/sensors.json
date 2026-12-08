@@ -1,0 +1,194 @@
+{
+"bathroom": [
+"contact",
+"occupancy"
+],
+"bathroom_a_area": [
+"occupancy"
+],
+"bathroom_a_sink": [
+"occupancy"
+],
+"bathroom_a_temperature": [
+"temperature"
+],
+"bathroom_a_toilet": [
+"occupancy"
+],
+"bathroom_b_area": [
+"occupancy"
+],
+"bathroom_b_sink": [
+"occupancy"
+],
+"bathroom_b_temperature": [
+"temperature"
+],
+"bathroom_b_toilet": [
+"occupancy"
+],
+"bedroom": [
+"occupancy"
+],
+"bedroom_a_area": [
+"occupancy"
+],
+"bedroom_a_bed": [
+"occupancy"
+],
+"bedroom_a_bed_b": [
+"occupancy"
+],
+"bedroom_a_door": [
+"occupancy"
+],
+"bedroom_b_area": [
+"occupancy"
+],
+"bedroom_b_bed": [
+"occupancy"
+],
+"bedroom_b_door": [
+"occupancy"
+],
+"dining_room": [
+"occupancy"
+],
+"dining_room_a_area": [
+"occupancy"
+],
+"dining_room_area": [
+"occupancy"
+],
+"diningroom_a_area": [
+"occupancy"
+],
+"entryway_b": [
+"occupancy"
+],
+"entryway_c": [
+"occupancy"
+],
+"entryway_d": [
+"occupancy"
+],
+"entryway_e": [
+"occupancy"
+],
+"hall": [
+"occupancy"
+],
+"hallway_a": [
+"occupancy"
+],
+"hallway_b": [
+"occupancy"
+],
+"hallway_c": [
+"occupancy"
+],
+"kitchen": [
+"contact",
+"occupancy"
+],
+"kitchen_a_area": [
+"occupancy"
+],
+"kitchen_a_dining_chair": [
+"occupancy"
+],
+"kitchen_a_refrigerator": [
+"occupancy"
+],
+"kitchen_a_sink": [
+"occupancy"
+],
+"kitchen_a_stove": [
+"occupancy"
+],
+"kitchen_a_temperature": [
+"temperature"
+],
+"kitchen_area": [
+"occupancy"
+],
+"kitchen_dining_chair": [
+"occupancy"
+],
+"kitchen_refrigerator": [
+"occupancy"
+],
+"kitchen_sink": [
+"occupancy"
+],
+"kitchen_stove": [
+"occupancy"
+],
+"kitchen_temperature": [
+"temperature"
+],
+"laundry_room_a": [
+"occupancy"
+],
+"laundry_room_a_door": [
+"occupancy"
+],
+"living_room": [
+"occupancy"
+],
+"living_room_a_area": [
+"occupancy"
+],
+"living_room_a_chair": [
+"occupancy"
+],
+"living_room_area": [
+"occupancy"
+],
+"living_room_b_area": [
+"occupancy"
+],
+"living_room_b_chair": [
+"occupancy"
+],
+"living_room_chair": [
+"occupancy"
+],
+"livingroom_a_area": [
+"occupancy"
+],
+"livingroom_a_chair": [
+"occupancy"
+],
+"lounge_chair": [
+"occupancy"
+],
+"main_door": [
+"contact"
+],
+"main_entryway": [
+"occupancy"
+],
+"office": [
+"occupancy"
+],
+"office_a_area": [
+"occupancy"
+],
+"office_a_chair": [
+"occupancy"
+],
+"office_b_area": [
+"occupancy"
+],
+"outside_door": [
+"contact",
+"occupancy"
+],
+"sewing_room_a_area": [
+"occupancy"
+],
+"work_area": [
+"occupancy"
+]
+}

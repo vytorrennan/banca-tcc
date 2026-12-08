@@ -1,0 +1,20 @@
+>> agentes packet-loss-10
+  trained agentes in 2s
+  agentes packet-loss-10: 59 variants
+>> agentes wifi-5
+  agentes wifi-5: 99 variants
+>> ghcnd packet-loss-10
+  trained ghcnd in 1s
+  ghcnd packet-loss-10: 99 variants
+>> ghcnd wifi-5
+  ghcnd wifi-5: 99 variants
+>> casas packet-loss-10
+  trained casas in 15s
+  casas packet-loss-10: 99 variants
+>> casas wifi-5
+  casas wifi-5: 99 variants
+>> lote packet-loss-10
+  trained lote in 5s
+  lote packet-loss-10: 99 variants
+>> lote wifi-5
+  lote wifi-5: 99 variants

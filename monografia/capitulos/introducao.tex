@@ -1,0 +1,55 @@
+% ----------------------------------------------------------
+% Introdução
+% ----------------------------------------------------------
+\chapter{INTRODUÇÃO} \label{cha:introducao}
+
+Este trabalho trata do uso de comunicação sem fio em ambientes com sensores distribuídos ligados em rede \cite{Sorri2022-hx}, robôs móveis e dispositivos vestíveis (\textit{wearables}) \cite{Vermesan2020-ra}. Essa área faz parte da Internet das Coisas Robóticas (\textit{Internet of Robotic Things}, IoRT) e envolve uma série de mensagens curtas de controle e de estado, as quais trafegam em enlaces de rádio com ruído e perda de pacotes \cite{Ray2016-qt,Krejci2025-ot}. A perda de uma dessas mensagens curtas durante uma atividade feita em conjunto pode parar o robô no meio do processo e até gerar risco dentro da residência.
+
+Os sistemas usuais de comunicação digital foram montados tendo como base o teorema da separação fonte-canal de \citeonline{Shannon1948}, que separa a compressão dos dados da correção de erros no canal. Essa divisão considera blocos muito longos e perde rendimento nas mensagens curtas usadas em IoT e IoRT \cite{Polyanskiy2010}. Além disso, os códigos feitos para recuperar cada bit sofrem com o efeito penhasco (\textit{cliff effect}), o qual faz o decodificador descartar o quadro inteiro assim que a relação sinal-ruído ($E_s/N_0$) cai abaixo do patamar suportado pelo código \cite{Bourtsoulatze2019,Gunduz2023}.
+
+A comunicação semântica retoma os níveis de comunicação definidos por \citeonline{ShannonWeaver1949} e muda o foco do projeto para manter o sentido e o efeito esperado da mensagem no receptor. Um modelo estatístico do domínio mantido no transmissor e no receptor faz a mesma mensagem ocupar menos bits na fonte. Esses bits economizados abrem espaço para colocar mais redundância na camada física dentro do mesmo limite de símbolos transmitidos e aumentam a resistência do canal contra ruído e perdas \cite{Qin2022,Gunduz2023}.
+
+As soluções mais conhecidas nessa linha empregam redes neurais como o DeepSC \cite{Xie2021} e o DeepJSCC \cite{Bourtsoulatze2019}. Esses modelos diminuem o efeito penhasco, mas trazem uma série de obstáculos práticos que dificultam auditar o sistema de forma determinística e obter saída igual em processadores diferentes. Além disso, poucos trabalhos comparam essas redes tendo como base códigos usados em produção hoje, como LDPC e Polar do 5G NR, junto com compressores atuais e com o custo do estado compartilhado na conta. Quase todos os estudos avaliam também apenas uma modalidade isolada sem medir o que acontece com robôs operando em conjunto na mesma tarefa física.
+
+A questão central desta pesquisa verifica se um sistema determinístico de comunicação semântica sem redes neurais consegue superar os códigos usados em produção em uma avaliação justa com contabilidade completa de custos e aumentar a confiabilidade e a segurança das tarefas cooperativas na IoRT. O trabalho inclui quatro etapas ligadas entre si:
+
+\begin{enumerate}
+    \item A primeira versão chamada \texttt{semlink} (v1) partiu da pilha convencional e foi montada tendo como base regras sobre campos JSON, um \textit{codebook} estatístico e decodificação \textit{soft}-MAP. As limitações vistas nos testes feitos antes com a v1 levaram à segunda versão chamada \texttt{semcom} (v2), a qual junta mistura de contextos em aritmética inteira exata com códigos polares CA-SCL, verificação CRC32, casamento exato de taxa e envio em múltiplos blocos físicos.
+    \item Os dois sistemas foram avaliados depois em uma ferramenta independente chamada \texttt{sembench} tendo como referência os códigos LDPC 5G, Polar 5G, Convolucional/Viterbi e Reed-Solomon junto com Zstandard, CBOR, Opus e FLAC em 35 canais sintéticos e realistas de 5G NR, Wi-Fi e IoT.
+    \item O trabalho inclui também uma casa simulada no Home Assistant sem modificações com dados reais de sensores e agentes robóticos cinemáticos e físicos que permitem medir o desfecho das atividades, a segurança na casa e o uso de canal de cada sistema.
+    \item Por fim, um estudo sobre a granularidade da redundância compara proteger a mensagem inteira, espalhar a palavra-código em vários blocos, segmentar a mensagem, separar classes semânticas de campo e explorar a correlação entre agentes.
+\end{enumerate}
+
+% ----------------------------------------------------------
+\section{Objetivos}
+% ----------------------------------------------------------
+
+\subsection{Objetivo Geral}
+
+Desenvolver e testar sistemas determinísticos de comunicação semântica sem redes neurais voltados para enlaces sem fio degradados e residências IoRT com agentes heterogêneos, comparando esses sistemas frente a códigos convencionais de produção e verificando o efeito da granularidade da redundância.
+
+\subsection{Objetivos Específicos}
+
+\begin{enumerate}
+    \item Registrar a passagem do esquema convencional para a primeira versão baseada em regras (v1) e desta para a segunda versão feita com mistura de contextos e códigos polares de casamento exato de taxa (v2), medindo essa evolução no mesmo protocolo de testes;
+    \item Comparar a v2 frente a sistemas convencionais atuais sobre dados reais de texto, telemetria estruturada e áudio em canais sintéticos e perfis realistas de enlace, além de medir a compressão e o tempo de processamento em imagem;
+    \item Identificar e corrigir as falhas encontradas ao longo das campanhas experimentais, em especial os erros silenciosos na decodificação em lista e as regras de calibração casadas por tamanho;
+    \item Testar a comunicação semântica em uma residência IoRT simulada com morador usando \textit{wearable}, robô móvel, braço manipulador e sensores domésticos, medindo a conclusão das tarefas, a segurança da casa e o uso de canal;
+    \item Analisar como a granularidade da redundância na camada física (mensagem, espalhamento, segmentação e classes de campo) junto com a correlação entre agentes mudam os resultados no ambiente IoRT.
+\end{enumerate}
+
+% ----------------------------------------------------------
+\section{Justificativa}
+% ----------------------------------------------------------
+
+Os sistemas IoRT precisam manter comunicação confiável e baixa latência mesmo quando o canal de rádio sofre degradação severa \cite{Afanasyev2019-px,Romeo2020-sj}. Modelos estatísticos determinísticos rodam sem GPU, podem ser auditados de forma exata e permitem trocar a economia de bits na fonte por mais proteção na camada física.
+
+O trabalho procura também melhorar a forma de testar esse tipo de sistema. Boa parte dos artigos de comunicação semântica roda apenas em canais AWGN, compara com códigos antigos ou deixa de fora os custos de sinalização. A ferramenta independente usada nesta pesquisa emprega códigos atuais de produção e coloca na conta os cabeçalhos, pilotos, prefixo cíclico e estado compartilhado amortizado. Além disso, as partições de desenvolvimento e de teste final ficam separadas e todas as falhas encontradas durante as rodadas são registradas para permitir conferir até onde o método realmente chega.
+
+O ambiente montado com robôs móveis, manipuladores, sensores domésticos e usuários nas mesmas atividades permite ver na prática como uma perda no canal de rádio afeta o estado físico da casa e a segurança do morador. Esse tipo de teste aproxima a comunicação semântica das condições reais encontradas em aplicações de IoRT.
+
+% ----------------------------------------------------------
+\section{Organização do Trabalho}
+% ----------------------------------------------------------
+
+O \autoref{cha:referencial} traz a base teórica sobre blocos finitos, codificação convencional, comunicação semântica, modelos de canal sem fio, IoRT e trabalhos relacionados. O \autoref{cha:metodologia} mostra a evolução da arquitetura, o protocolo padronizado de avaliação, a casa simulada IoRT e o estudo de granularidade. O \autoref{cha:resultados} reúne os resultados obtidos em cada etapa e o \autoref{cha:conclusao} fecha o texto com as conclusões, as limitações atuais e os trabalhos futuros.

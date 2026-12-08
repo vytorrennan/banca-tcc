@@ -1,0 +1,20 @@
+>> agentes clean
+  trained agentes in 1s
+  agentes clean: 24 variants
+>> agentes iot-10
+  agentes iot-10: 99 variants
+>> ghcnd clean
+  trained ghcnd in 1s
+  ghcnd clean: 99 variants
+>> ghcnd iot-10
+  ghcnd iot-10: 99 variants
+>> casas clean
+  trained casas in 11s
+  casas clean: 99 variants
+>> casas iot-10
+  casas iot-10: 99 variants
+>> lote clean
+  trained lote in 4s
+  lote clean: 99 variants
+>> lote iot-10
+  lote iot-10: 99 variants

@@ -1,0 +1,172 @@
+%% Apêndices
+
+\begin{apendicesenv}
+
+\partapendices
+
+% =========================================================
+% APÊNDICE A — Especificação dos 35 canais do avaliador
+% =========================================================
+\chapter{Especificação dos 35 cenários de canal do protocolo de avaliação}
+\label{ape:canais}
+
+A \autoref{tab:ape_canais} reúne as 35 condições de canal usadas nas campanhas padronizadas de texto e dados estruturados divididas entre 17 canais sintéticos e 18 perfis realistas de enlace.
+
+\begin{table}[htbp]
+\ABNTEXfontereduzida
+\caption{Relação completa das 35 condições de canal avaliadas no protocolo padronizado}
+\label{tab:ape_canais}
+\centering
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.3cm} >{\raggedright\arraybackslash}m{3.4cm} >{\raggedright\arraybackslash}m{7.8cm}}
+\toprule
+\centering \textbf{Categoria} &
+\centering \textbf{Condições} &
+\centering \textbf{Parâmetros físicos e modelo} \tabularnewline
+\midrule
+Sintético (limpo) & Limpo (1) & Canal ideal sem ruído ou apagamentos. \tabularnewline
+Sintético (BSC) & BSC (4) & Canal binário simétrico com $p \in \{0{,}005;\; 0{,}02;\; 0{,}05;\; 0{,}10\}$. \tabularnewline
+Sintético (AWGN) & AWGN (7) & Ruído gaussiano branco aditivo com $E_s/N_0 \in \{16,\; 12,\; 8,\; 4,\; 0,\; -3,\; -6\}\text{ dB}$. \tabularnewline
+Sintético (rajada) & Rajada (1) & Cadeia de Markov de dois estados ocultos (Gilbert-Elliott). \tabularnewline
+Sintético (perda) & Perda (2) & Perda independente de quadros físicos de 2\% e 10\%. \tabularnewline
+Sintético (desvanec.) & Rayleigh (2) & Desvanecimento Rayleigh simplificado por pacote em 8~dB e 16~dB com pilotos cobrados. \tabularnewline
+Realista (Celular 5G NR) & Celular (5) & OFDM sobre TDL-C urbano NLoS (300~ns, 30~km/h, 3,5~GHz, 72 subportadoras de 30~kHz, 7\% CP), $E_s/N_0 \in \{20,\; 15,\; 10,\; 5,\; 0\}\text{ dB}$. \tabularnewline
+Realista (Celular rápido) & Celular 120~km/h (2) & Mesmo perfil TDL-C com velocidade de 120~km/h ($33{,}3\text{ m/s}$) em 20~dB e 10~dB. \tabularnewline
+Realista (Wi-Fi interno) & Wi-Fi (5) & OFDM sobre TDL-D interno LoS (50~ns, 1~m/s, 5,5~GHz, FFT de 64 pontos, 312,5~kHz, 25\% guarda), $E_s/N_0 \in \{25,\; 20,\; 15,\; 10,\; 5\}\text{ dB}$. \tabularnewline
+Realista (IoT banda estr.) & IoT (6) & Desvanecimento Rayleigh plano (868~MHz, 1~m/s, 125~ksymb/s, piloto a cada 24 símbolos), $E_s/N_0 \in \{20,\; 10,\; 5,\; 0,\; -5,\; -10\}\text{ dB}$. \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
+
+% =========================================================
+% APÊNDICE B — Esquemas de mensagens e automações do ambiente IoRT
+% =========================================================
+\chapter{Esquemas de mensagens e automações do ambiente IoRT}
+\label{ape:esquemas_iort}
+
+As mensagens usadas no ambiente IoRT (\autoref{sec:metodologia_iort}) são objetos JSON enviados sobre MQTT. Os sensores da casa seguem o formato Zigbee2MQTT e os agentes usam um cabeçalho padrão (\texttt{hdr} contendo origem, número de sequência, carimbo de tempo em milissegundos e destino nas ordens do orquestrador) junto com um corpo tipado. Os trechos abaixo mostram exemplos das três classes de enlace com vetores longos abreviados:
+
+\smallskip\noindent\textbf{Sensores e dispositivos (enlace IoT):}
+{\scriptsize
+\begin{verbatim}
+zigbee2mqtt/kitchen
+  {"occupancy": false, "last_seen": "2012-01-22T19:59:25.255Z"}
+iort/down/lock-front
+  {"hdr": {"src": "hub", "seq": 1, "t": 1367170863886, "dst": "lock-front"},
+   "task": {"id": "t2148", "act": "visitor", "step": 2, "cmd": "unlock"}}
+\end{verbatim}
+}
+\noindent\textbf{Relógio inteligente (enlace IoT):}
+{\scriptsize
+\begin{verbatim}
+iort/up/watch-1/intent
+  {"hdr": {"src": "watch-1", "seq": 27288, "t": 1327263446280},
+   "intent": {"utter": "podes trazer a caneca por favor",
+              "cmd": "fetch", "obj": "mug", "conf": 0.89}}
+iort/up/watch-1/fall
+  {"hdr": {...}, "fall": {"acc": [[-0.662, -0.527, -1.029], ...], "conf": ...}}
+iort/up/watch-1/ack
+  {"hdr": {...}, "ack": {"task": "t3460", "ok": true, "via": "tap"}}
+\end{verbatim}
+}
+\noindent\textbf{Robô móvel e braço manipulador (enlace Wi-Fi):}
+{\scriptsize
+\begin{verbatim}
+iort/down/tb-1
+  {"hdr": {"src": "hub", "seq": 1, "t": 1327263446280, "dst": "tb-1"},
+   "task": {"id": "t3460", "act": "fetch", "step": 1, "cmd": "goto", ...}}
+iort/up/tb-1/odom
+  {"hdr": {...}, "odom": {"pose": {"x": 1.952, "y": 3.118, "th": 0.2803},
+   "twist": {"v": 0.003, "w": -1.032}}}
+iort/up/arm-1/joints
+  {"hdr": {...}, "joints": {"q": [0.003, -1.570, ...], "tau": [0.12, -22.61, ...]}}
+iort/up/arm-1/grip
+  {"hdr": {...}, "grip": {"pos": 0.083, "force": 25.0, "obj": true}}
+\end{verbatim}
+}
+
+As 41 automações carregadas no Home Assistant sem modificações coordenam as etapas das seis atividades compartilhadas verificando o identificador da tarefa, a atividade e o passo atual com temporizadores simulados de 240~s para medicamento e 60~s para queda. Elas também atualizam o cômodo estimado da pessoa com base nos sensores de presença recebidos e acionam a iluminação da casa. Os dados reais vêm de três bases públicas sob licença CC~BY~4.0: WSU CASAS \textit{free-living} \cite{Cook2013CASAS,Cook2025CASASData} para sensores domésticos e rótulos de atividade, BITS-2 \cite{Nandi2023BITS} para aceleração de queda no pulso e MASSIVE~1.1 na variante pt-PT \cite{FitzGerald2023MASSIVE} para os pedidos de café.
+
+A \autoref{tab:iort_enlaces} apresenta a entrega dentro do contrato e os usos médios de canal em cada classe de enlace no regime de tentativa única das 337 tarefas finais (\autoref{sec:res_iort_agentes}).
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Entrega dentro do contrato (\%) / usos médios de canal por classe de enlace na rodada final IoRT (tentativa única)}
+\label{tab:iort_enlaces}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.3cm} >{\raggedright\arraybackslash}m{2.3cm} m{3.2cm} m{3.2cm} m{3.2cm}}
+\toprule
+\centering \textbf{Cenário} &
+\centering \textbf{Sistema} &
+\centering \textbf{Sensores e disp. (IoT)} &
+\centering \textbf{Relógio (IoT)} &
+\centering \textbf{Robô e braço (Wi-Fi)} \tabularnewline
+\midrule
+Moderado & Convencional & \centering 98,7 / 1.337 & \centering 98,5 / 2.034 & \centering 99,2 / 2.231 \tabularnewline
+ & v1 & \centering 86,3 / 5.729 & \centering 0,0 / 3.010 & \centering 0,0 / 1.485 \tabularnewline
+ & v2 & \centering 98,8 / 146 & \centering 98,8 / 244 & \centering 99,8 / 550 \tabularnewline
+ & v2b & \centering 99,8 / 1.001 & \centering 99,9 / 1.736 & \centering 100,0 / 982 \tabularnewline
+\midrule
+Severo & Convencional & \centering 98,4 / 9.602 & \centering 98,4 / 9.885 & \centering 99,2 / 3.904 \tabularnewline
+ & v1 & \centering 86,2 / 22.915 & \centering 0,0 / 18.045 & \centering 0,0 / 3.848 \tabularnewline
+ & v2 & \centering 98,8 / 1.999 & \centering 98,7 / 2.892 & \centering 99,6 / 834 \tabularnewline
+ & v2b & \centering 99,3 / 7.402 & \centering 98,5 / 2.889 & \centering 100,0 / 2.280 \tabularnewline
+\midrule
+Extremo & Convencional & \centering 92,0 / 9.602 & \centering 92,1 / 9.874 & \centering 99,2 / 3.903 \tabularnewline
+ & v1 & \centering 85,8 / 30.569 & \centering 0,0 / 24.070 & \centering 0,0 / 3.871 \tabularnewline
+ & v2 & \centering 96,5 / 11.412 & \centering 98,5 / 18.642 & \centering 99,6 / 833 \tabularnewline
+ & v2b & \centering 96,5 / 7.400 & \centering 95,7 / 4.233 & \centering 100,0 / 2.280 \tabularnewline
+\midrule
+Congestionado & Convencional & \centering 88,7 / 9.602 & \centering 88,6 / 9.855 & \centering 90,0 / 4.511 \tabularnewline
+ & v1 & \centering 78,3 / 22.985 & \centering 0,0 / 24.062 & \centering 0,0 / 1.011 \tabularnewline
+ & v2 & \centering 96,0 / 2.964 & \centering 97,5 / 7.221 & \centering 99,0 / 1.179 \tabularnewline
+ & v2b & \centering 97,4 / 5.715 & \centering 97,8 / 7.220 & \centering 100,0 / 2.923 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: usos médios com estado amortizado em 10.000 mensagens.}
+\end{table}
+
+% =========================================================
+% APÊNDICE C — Configurações do estudo de granularidade
+% =========================================================
+\chapter{Configurações do estudo de granularidade}
+\label{ape:granularidade}
+
+A \autoref{tab:ape_gran_grade} especifica as 99 configurações avaliadas em cada par conjunto--canal do estudo de granularidade (\autoref{sec:metodologia_granularidade}). Todas empregam a fonte estruturada da v2 com estado prévio total de 16.000~\textit{bytes} (8.000 por classe em \texttt{class}), CRC32 por palavra-código e decodificação em lista ($L=32$ até 1.024 bits de informação).
+
+\begin{table}[htbp]
+\ABNTEXfontereduzida
+\caption{Grade completa de configurações do estudo de granularidade (99 por conjunto e canal)}
+\label{tab:ape_gran_grade}
+\centering
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.5cm} >{\raggedright\arraybackslash}m{8.6cm} m{2.6cm}}
+\toprule
+\centering \textbf{Granularidade} &
+\centering \textbf{Parâmetros avaliados} &
+\centering \textbf{Configurações} \tabularnewline
+\midrule
+\texttt{msg} & $r \in \{0{,}1;\,0{,}17;\,0{,}25;\,0{,}33;\,0{,}5;\,0{,}67;\,0{,}8\}$, $m \in \{1,4\}$, $b=1$ & \centering 14 \tabularnewline
+\texttt{spread} & Mesmas taxas e $m$, $b \in \{2, 4\}$ blocos físicos & \centering 28 \tabularnewline
+\texttt{seg} & Mesmas taxas e $m$, $k \in \{2, 4\}$ segmentos independentes, cabeçalho de 16 bits & \centering 28 \tabularnewline
+\texttt{class-eq} & Mesmas taxas e $m$, $r_c = r_t$ & \centering 14 \tabularnewline
+\texttt{class-uep} & $m=1$, $r_t \in \{0{,}5;\,0{,}67;\,0{,}8\}$, $r_c < r_t$ na mesma escala & \centering 15 \tabularnewline
+\midrule
+\multicolumn{2}{l}{\textbf{Total por conjunto e canal}} & \centering \textbf{99} \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
+
+Os 12 canais avaliados incluem limpo, AWGN a 4~dB, rajadas de Gilbert-Elliott (entrada 0,01, saída 0,1, $p_{\text{ruim}}=0{,}4$ e $p_{\text{bom}}=0{,}001$), AWGN a 8~dB com perda de pacotes de 2\% e de 10\%, Rayleigh a 8~dB com 32 pilotos, enlaces IoT a 10, 5 e 0~dB, Wi-Fi a 10 e 5~dB e celular em alta mobilidade (120~km/h) a 10~dB.
+
+Na separação por classes, ficaram como campos tolerantes os carimbos de tempo, coordenadas de posição, bateria, abertura da garra, confiança de detecção, temperatura, qualidade de enlace e as variáveis meteorológicas contínuas da GHCN-Daily: \texttt{TAVG} (temperatura média), \texttt{TMAX} (temperatura máxima), \texttt{TMIN} (temperatura mínima) e \texttt{SNWD} (profundidade de neve). Todos os outros campos foram tratados como críticos.
+
+As amostras usadas foram 400 mensagens de desenvolvimento da GHCN-Daily, 400 eventos de desenvolvimento do CASAS, 200 janelas em lote de 16 eventos seguidos (uma por casa-dia de desenvolvimento com treino em 3.000 casas-dia) e 372 mensagens de agentes IoRT em duas realizações de canal usando sementes determinísticas compartilhadas entre configurações (números aleatórios comuns). A grade somou 2.071.872 transmissões sem registrar nenhum erro silencioso.
+
+\end{apendicesenv}

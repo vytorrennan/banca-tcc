@@ -1,0 +1,20 @@
+>> agentes awgn-4
+  trained agentes in 1s
+  agentes awgn-4: 32 variants
+>> agentes iot-5
+  agentes iot-5: 99 variants
+>> ghcnd awgn-4
+  trained ghcnd in 1s
+  ghcnd awgn-4: 99 variants
+>> ghcnd iot-5
+  ghcnd iot-5: 99 variants
+>> casas awgn-4
+  trained casas in 10s
+  casas awgn-4: 99 variants
+>> casas iot-5
+  casas iot-5: 99 variants
+>> lote awgn-4
+  trained lote in 2s
+  lote awgn-4: 99 variants
+>> lote iot-5
+  lote iot-5: 99 variants

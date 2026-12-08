@@ -1,0 +1,41 @@
+%% Definição do documento
+\documentclass[
+	%article,			% Define que este será um artigo (e não uma tese/monografia/relatório)
+	12pt,				% Fonte: 12pt
+	oneside,			% Impressão: oneside = 1 face, twoside = 2 faces (frente-e-verso)
+    %openright,			% capítulos começam em página ímpar (use apenas se usar "twoside")
+	a4paper,			% Tamanho do Papel: A4
+    chapter=TITLE,		% Todos os capítulos devem ficam em caixa alta
+    section=TITLE,		% Todas as seções devem ficar em caixa alta
+	english,			% Adiciona Idioma para Hifenização: Inglês
+	brazilian			% Adiciona Idioma para Hifenização: Português do Brasil (o último idioma se torna o principal do documento)
+    %brazil,			% (deprecated pelo babel) mantido comentado para evitar aviso caso alguém reative
+]{abntex2}				% Utilizar ABNTeX2
+\let\cleardoublepage\clearpage % evita página em branco entre capítulos (aproveita o espaço na folha anterior)
+
+
+%% Preâmbulo (configurações, pacotes e tudo mais)
+\input{estrutura/preambulo}
+
+%% Início do Documento
+\begin{document}
+
+%% Documento será escrito em Português do Brasil
+\selectlanguage{brazilian}
+
+%% Elementos pré-textuais: capa, folha de rosto, dedicatória, listas, sumário, etc.
+\input{estrutura/pre-textual.tex}
+
+%% Indica que a partir daqui ficarão os elementos textuais (TCC em si)
+\textual
+
+%% Inclui os capítulos do TCC (parte textual)
+\input{estrutura/textual}
+
+%% Finalizações para o PDF
+\bookmarksetup{startatroot}
+
+%% Elementos pós-textuais: Referências, Anexos, etc.
+\include{estrutura/pos-textual}
+
+\end{document}

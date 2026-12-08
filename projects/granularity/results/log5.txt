@@ -1,0 +1,20 @@
+>> agentes fading
+  trained agentes in 2s
+  agentes fading: 60 variants
+>> agentes cellular-fast-10
+  agentes cellular-fast-10: 99 variants
+>> ghcnd fading
+  trained ghcnd in 1s
+  ghcnd fading: 99 variants
+>> ghcnd cellular-fast-10
+  ghcnd cellular-fast-10: 99 variants
+>> casas fading
+  trained casas in 15s
+  casas fading: 99 variants
+>> casas cellular-fast-10
+  casas cellular-fast-10: 99 variants
+>> lote fading
+  trained lote in 4s
+  lote fading: 99 variants
+>> lote cellular-fast-10
+  lote cellular-fast-10: 99 variants

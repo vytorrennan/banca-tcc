@@ -1,0 +1,4878 @@
+{
+ "cells": {
+  "agentes": {
+   "awgn-4": {
+    "msg": {
+     "full": {
+      "cost": 139.66701075268816,
+      "uses": 138.54301075268816,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 139.66701075268816,
+      "uses": 138.54301075268816,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 113.13475268817204,
+      "uses": 112.01075268817205,
+      "config": "r=0.5 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "crit": {
+      "cost": 113.13475268817204,
+      "uses": 112.01075268817205,
+      "config": "r=0.5 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 141.15625806451612,
+      "uses": 140.03225806451613,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 141.15625806451612,
+      "uses": 140.03225806451613,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 200.04335483870966,
+      "uses": 198.91935483870967,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 200.04335483870966,
+      "uses": 198.91935483870967,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 280.7799139784946,
+      "uses": 279.6559139784946,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 280.7799139784946,
+      "uses": 279.6559139784946,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": {
+      "cost": 135.94910107526883,
+      "uses": 134.70430107526883,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 135.94910107526883,
+      "uses": 134.70430107526883,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9973118279569892
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": {
+      "cost": 186.40877849462365,
+      "uses": 185.16397849462365,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 186.40877849462365,
+      "uses": 185.16397849462365,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "burst": {
+    "msg": {
+     "full": {
+      "cost": 336.46539784946236,
+      "uses": 335.34139784946234,
+      "config": "r=0.33 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "crit": {
+      "cost": 336.46539784946236,
+      "uses": 335.34139784946234,
+      "config": "r=0.33 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 336.97346236559144,
+      "uses": 335.8494623655914,
+      "config": "r=0.33 m=1",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 336.97346236559144,
+      "uses": 335.8494623655914,
+      "config": "r=0.33 m=1",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 337.93045161290325,
+      "uses": 336.80645161290323,
+      "config": "r=0.33 m=1",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "crit": {
+      "cost": 337.93045161290325,
+      "uses": 336.80645161290323,
+      "config": "r=0.33 m=1",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 482.42776344086025,
+      "uses": 481.3037634408602,
+      "config": "r=0.33 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "crit": {
+      "cost": 482.42776344086025,
+      "uses": 481.3037634408602,
+      "config": "r=0.33 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 677.602494623656,
+      "uses": 676.4784946236559,
+      "config": "r=0.33 m=1",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "crit": {
+      "cost": 677.602494623656,
+      "uses": 676.4784946236559,
+      "config": "r=0.33 m=1",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": {
+      "cost": 407.7152301075269,
+      "uses": 406.4704301075269,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "crit": {
+      "cost": 407.7152301075269,
+      "uses": 406.4704301075269,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 293.63727311827955,
+      "uses": 292.39247311827955,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.8104838709677419,
+      "crit": 0.9986559139784946
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "cellular-fast-10": {
+    "msg": {
+     "full": {
+      "cost": 507.68270967741927,
+      "uses": 506.55870967741924,
+      "config": "r=0.17 m=4",
+      "full": 0.9946236559139785,
+      "crit": 0.9946236559139785
+     },
+     "crit": {
+      "cost": 507.68270967741927,
+      "uses": 506.55870967741924,
+      "config": "r=0.17 m=4",
+      "full": 0.9946236559139785,
+      "crit": 0.9946236559139785
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 661.3485161290132,
+      "uses": 660.2245161290132,
+      "config": "r=0.17 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "crit": {
+      "cost": 661.3485161290132,
+      "uses": 660.2245161290132,
+      "config": "r=0.17 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1006.7859354838639,
+      "uses": 1005.6619354838639,
+      "config": "r=0.17 m=4",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "crit": {
+      "cost": 1006.7859354838639,
+      "uses": 1005.6619354838639,
+      "config": "r=0.17 m=4",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 817.0852903225697,
+      "uses": 815.9612903225697,
+      "config": "r=0.17 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "crit": {
+      "cost": 817.0852903225697,
+      "uses": 815.9612903225697,
+      "config": "r=0.17 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1281.8104516129315,
+      "uses": 1280.6864516129315,
+      "config": "r=0.17 m=4",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "crit": {
+      "cost": 1281.8104516129315,
+      "uses": 1280.6864516129315,
+      "config": "r=0.17 m=4",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": {
+      "cost": 645.3157677419237,
+      "uses": 644.0709677419236,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9932795698924731
+     },
+     "crit": {
+      "cost": 645.3157677419237,
+      "uses": 644.0709677419236,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9932795698924731
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 550.8796387096671,
+      "uses": 549.6348387096671,
+      "config": "rc=0.33 rt=0.67 m=1",
+      "full": 0.9381720430107527,
+      "crit": 0.9973118279569892
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "clean": {
+    "msg": {
+     "full": {
+      "cost": 71.14012903225806,
+      "uses": 70.01612903225806,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 71.14012903225806,
+      "uses": 70.01612903225806,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 72.08098924731182,
+      "uses": 70.95698924731182,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 72.08098924731182,
+      "uses": 70.95698924731182,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 74.11324731182795,
+      "uses": 72.98924731182795,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 74.11324731182795,
+      "uses": 72.98924731182795,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 102.08098924731182,
+      "uses": 100.95698924731182,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 102.08098924731182,
+      "uses": 100.95698924731182,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 143.77991397849462,
+      "uses": 142.65591397849462,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 143.77991397849462,
+      "uses": 142.65591397849462,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": {
+      "cost": 86.53512258064517,
+      "uses": 85.29032258064517,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 86.53512258064517,
+      "uses": 85.29032258064517,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": {
+      "cost": 186.40877849462365,
+      "uses": 185.16397849462365,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 186.40877849462365,
+      "uses": 185.16397849462365,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "fading": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 392.1885161290323,
+      "uses": 391.06451612903226,
+      "config": "r=0.17 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 392.1885161290323,
+      "uses": 391.06451612903226,
+      "config": "r=0.17 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 300.47883870967746,
+      "uses": 299.35483870967744,
+      "config": "r=0.33 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "crit": {
+      "cost": 300.47883870967746,
+      "uses": 299.35483870967744,
+      "config": "r=0.33 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": null,
+     "crit": {
+      "cost": 1392.2232946236559,
+      "uses": 1390.978494623656,
+      "config": "rc=0.1 rt=0.1 m=1",
+      "full": 0.9852150537634409,
+      "crit": 0.9905913978494624
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 832.3630795698925,
+      "uses": 831.1182795698925,
+      "config": "rc=0.1 rt=0.8 m=1",
+      "full": 0.8870967741935484,
+      "crit": 0.9905913978494624
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "iot-0": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "iot-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "iot-5": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "packet-loss-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 170.55410752688172,
+      "uses": 169.43010752688173,
+      "config": "r=0.33 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "crit": {
+      "cost": 170.55410752688172,
+      "uses": 169.43010752688173,
+      "config": "r=0.33 m=4",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 172.4788387096774,
+      "uses": 171.3548387096774,
+      "config": "r=0.33 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 172.4788387096774,
+      "uses": 171.3548387096774,
+      "config": "r=0.33 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "packet-loss": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 170.55410752688172,
+      "uses": 169.43010752688173,
+      "config": "r=0.33 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 170.55410752688172,
+      "uses": 169.43010752688173,
+      "config": "r=0.33 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 115.10249462365591,
+      "uses": 113.97849462365592,
+      "config": "r=0.5 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "crit": {
+      "cost": 115.10249462365591,
+      "uses": 113.97849462365592,
+      "config": "r=0.5 m=4",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "wifi-10": {
+    "msg": {
+     "full": {
+      "cost": 377.8981935483871,
+      "uses": 376.7741935483871,
+      "config": "r=0.5 m=4",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "crit": {
+      "cost": 377.8981935483871,
+      "uses": 376.7741935483871,
+      "config": "r=0.5 m=4",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 644.5648602150538,
+      "uses": 643.4408602150538,
+      "config": "r=0.8 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "crit": {
+      "cost": 644.5648602150538,
+      "uses": 643.4408602150538,
+      "config": "r=0.8 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1281.124,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "crit": {
+      "cost": 1281.124,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 0.9986559139784946,
+      "crit": 0.9986559139784946
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 683.2745376344086,
+      "uses": 682.1505376344086,
+      "config": "r=0.8 m=1",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "crit": {
+      "cost": 683.2745376344086,
+      "uses": 682.1505376344086,
+      "config": "r=0.8 m=1",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1281.124,
+      "uses": 1280.0,
+      "config": "r=0.8 m=1",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "crit": {
+      "cost": 1281.124,
+      "uses": 1280.0,
+      "config": "r=0.8 m=1",
+      "full": 0.9959677419354839,
+      "crit": 0.9959677419354839
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": {
+      "cost": 523.3953376344086,
+      "uses": 522.1505376344086,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9919354838709677,
+      "crit": 0.9946236559139785
+     },
+     "crit": {
+      "cost": 523.3953376344086,
+      "uses": 522.1505376344086,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9919354838709677,
+      "crit": 0.9946236559139785
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": {
+      "cost": 625.7609290322581,
+      "uses": 624.516129032258,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 0.9973118279569892,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 625.7609290322581,
+      "uses": 624.516129032258,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 0.9973118279569892,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   },
+   "wifi-5": {
+    "msg": {
+     "full": {
+      "cost": 502.62937634408604,
+      "uses": 501.505376344086,
+      "config": "r=0.5 m=1",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "crit": {
+      "cost": 502.62937634408604,
+      "uses": 501.505376344086,
+      "config": "r=0.5 m=1",
+      "full": 0.9905913978494624,
+      "crit": 0.9905913978494624
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 754.6723870967742,
+      "uses": 753.5483870967741,
+      "config": "r=0.5 m=1",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "crit": {
+      "cost": 754.6723870967742,
+      "uses": 753.5483870967741,
+      "config": "r=0.5 m=1",
+      "full": 0.9932795698924731,
+      "crit": 0.9932795698924731
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1332.7369032258064,
+      "uses": 1331.6129032258063,
+      "config": "r=0.17 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 1332.7369032258064,
+      "uses": 1331.6129032258063,
+      "config": "r=0.17 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 866.9304516129032,
+      "uses": 865.8064516129032,
+      "config": "r=0.5 m=1",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "crit": {
+      "cost": 866.9304516129032,
+      "uses": 865.8064516129032,
+      "config": "r=0.5 m=1",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1440.6938924731182,
+      "uses": 1439.5698924731182,
+      "config": "r=0.5 m=1",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "crit": {
+      "cost": 1440.6938924731182,
+      "uses": 1439.5698924731182,
+      "config": "r=0.5 m=1",
+      "full": 0.9919354838709677,
+      "crit": 0.9919354838709677
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-eq": {
+     "full": {
+      "cost": 895.8684559139786,
+      "uses": 894.6236559139785,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.9973118279569892,
+      "crit": 0.9973118279569892
+     },
+     "crit": {
+      "cost": 679.5243698924731,
+      "uses": 678.2795698924731,
+      "config": "rc=0.5 rt=0.5 m=1",
+      "full": 0.9879032258064516,
+      "crit": 0.9946236559139785
+     },
+     "configs": 14,
+     "trials": 10416
+    },
+    "class-uep": {
+     "full": {
+      "cost": 824.9007139784947,
+      "uses": 823.6559139784946,
+      "config": "rc=0.33 rt=0.5 m=1",
+      "full": 0.9946236559139785,
+      "crit": 0.9986559139784946
+     },
+     "crit": {
+      "cost": 646.4060903225807,
+      "uses": 645.1612903225806,
+      "config": "rc=0.5 rt=0.8 m=1",
+      "full": 0.8709677419354839,
+      "crit": 0.9946236559139785
+     },
+     "configs": 15,
+     "trials": 11160
+    }
+   }
+  },
+  "casas": {
+   "awgn-4": {
+    "msg": {
+     "full": {
+      "cost": 92.2514,
+      "uses": 90.885,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 92.2514,
+      "uses": 90.885,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 93.2764,
+      "uses": 91.91,
+      "config": "r=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 93.2764,
+      "uses": 91.91,
+      "config": "r=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 95.2264,
+      "uses": 93.86,
+      "config": "r=0.5 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 95.2264,
+      "uses": 93.86,
+      "config": "r=0.5 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 140.7764,
+      "uses": 139.41,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 140.7764,
+      "uses": 139.41,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 255.94389999999999,
+      "uses": 254.5775,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 255.94389999999999,
+      "uses": 254.5775,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 155.4298,
+      "uses": 154.065,
+      "config": "rc=0.8 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 125.13980000000001,
+      "uses": 123.775,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9825,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 165.34980000000002,
+      "uses": 163.985,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 165.34980000000002,
+      "uses": 163.985,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "burst": {
+    "msg": {
+     "full": {
+      "cost": 275.7064,
+      "uses": 274.34,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 275.7064,
+      "uses": 274.34,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 276.2014,
+      "uses": 274.835,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 276.2014,
+      "uses": 274.835,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 277.1964,
+      "uses": 275.83,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 277.1964,
+      "uses": 275.83,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 421.6739,
+      "uses": 420.3075,
+      "config": "r=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 421.6739,
+      "uses": 420.3075,
+      "config": "r=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 810.9964,
+      "uses": 809.63,
+      "config": "r=0.25 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 810.9964,
+      "uses": 809.63,
+      "config": "r=0.25 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 374.1248,
+      "uses": 372.76,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 374.1248,
+      "uses": 372.76,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 227.1523,
+      "uses": 225.7875,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.68,
+      "crit": 0.9975
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "cellular-fast-10": {
+    "msg": {
+     "full": {
+      "cost": 466.30279999999897,
+      "uses": 464.93639999999897,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 466.30279999999897,
+      "uses": 464.93639999999897,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 619.997600000006,
+      "uses": 618.631200000006,
+      "config": "r=0.33 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 619.997600000006,
+      "uses": 618.631200000006,
+      "config": "r=0.33 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 713.2159999999884,
+      "uses": 711.8495999999884,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 713.2159999999884,
+      "uses": 711.8495999999884,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 751.7359999999956,
+      "uses": 750.3695999999956,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 751.7359999999956,
+      "uses": 750.3695999999956,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1235.1619999999584,
+      "uses": 1233.7955999999583,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1235.1619999999584,
+      "uses": 1233.7955999999583,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 764.8311999999947,
+      "uses": 763.4663999999948,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 566.068000000003,
+      "uses": 564.7032000000031,
+      "config": "rc=0.5 rt=0.5 m=1",
+      "full": 0.9775,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 565.682800000003,
+      "uses": 564.318000000003,
+      "config": "rc=0.5 rt=0.67 m=1",
+      "full": 0.9275,
+      "crit": 0.9925
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "clean": {
+    "msg": {
+     "full": {
+      "cost": 58.8314,
+      "uses": 57.465,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 58.8314,
+      "uses": 57.465,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 59.8064,
+      "uses": 58.44,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 59.8064,
+      "uses": 58.44,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 61.846399999999996,
+      "uses": 60.48,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 61.846399999999996,
+      "uses": 60.48,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 89.9114,
+      "uses": 88.545,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 89.9114,
+      "uses": 88.545,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 131.9164,
+      "uses": 130.55,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 131.9164,
+      "uses": 130.55,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 79.8398,
+      "uses": 78.475,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 79.8398,
+      "uses": 78.475,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 165.34980000000002,
+      "uses": 163.985,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 165.34980000000002,
+      "uses": 163.985,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "fading": {
+    "msg": {
+     "full": {
+      "cost": 937.4414,
+      "uses": 936.075,
+      "config": "r=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 937.4414,
+      "uses": 936.075,
+      "config": "r=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 333.2164,
+      "uses": 331.85,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 333.2164,
+      "uses": 331.85,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 270.4264,
+      "uses": 269.06,
+      "config": "r=0.33 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 270.4264,
+      "uses": 269.06,
+      "config": "r=0.33 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": {
+      "cost": 1291.4398,
+      "uses": 1290.075,
+      "config": "rc=0.1 rt=0.1 m=1",
+      "full": 0.9825,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 570.0748,
+      "uses": 568.71,
+      "config": "rc=0.1 rt=0.8 m=1",
+      "full": 0.8325,
+      "crit": 0.99
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "iot-0": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "iot-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "iot-5": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "packet-loss-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 140.3764,
+      "uses": 139.01,
+      "config": "r=0.33 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 140.3764,
+      "uses": 139.01,
+      "config": "r=0.33 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 142.4264,
+      "uses": 141.06,
+      "config": "r=0.33 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 142.4264,
+      "uses": 141.06,
+      "config": "r=0.33 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "packet-loss": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 140.3764,
+      "uses": 139.01,
+      "config": "r=0.33 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 140.3764,
+      "uses": 139.01,
+      "config": "r=0.33 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 95.2264,
+      "uses": 93.86,
+      "config": "r=0.5 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 95.2264,
+      "uses": 93.86,
+      "config": "r=0.5 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "wifi-10": {
+    "msg": {
+     "full": {
+      "cost": 322.5664,
+      "uses": 321.2,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 322.5664,
+      "uses": 321.2,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 641.3664,
+      "uses": 640.0,
+      "config": "r=0.67 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 641.3664,
+      "uses": 640.0,
+      "config": "r=0.67 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1281.3664,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1281.3664,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 642.5664,
+      "uses": 641.2,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 642.5664,
+      "uses": 641.2,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1281.3664,
+      "uses": 1280.0,
+      "config": "r=0.67 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1281.3664,
+      "uses": 1280.0,
+      "config": "r=0.67 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 641.3648,
+      "uses": 640.0,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9925,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 641.3648,
+      "uses": 640.0,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.9925,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 642.9648,
+      "uses": 641.6,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 642.9648,
+      "uses": 641.6,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "wifi-5": {
+    "msg": {
+     "full": {
+      "cost": 576.5664,
+      "uses": 575.2,
+      "config": "r=0.17 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 576.5664,
+      "uses": 575.2,
+      "config": "r=0.17 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 643.7664,
+      "uses": 642.4,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 643.7664,
+      "uses": 642.4,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1281.3664,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1281.3664,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 826.1664,
+      "uses": 824.8,
+      "config": "r=0.5 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 826.1664,
+      "uses": 824.8,
+      "config": "r=0.5 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1310.9664,
+      "uses": 1309.6,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1310.9664,
+      "uses": 1309.6,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 803.7647999999999,
+      "uses": 802.4,
+      "config": "rc=0.5 rt=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 803.7647999999999,
+      "uses": 802.4,
+      "config": "rc=0.5 rt=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 836.1647999999999,
+      "uses": 834.8,
+      "config": "rc=0.33 rt=0.5 m=1",
+      "full": 0.99,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 644.1647999999999,
+      "uses": 642.8,
+      "config": "rc=0.5 rt=0.8 m=1",
+      "full": 0.8275,
+      "crit": 0.9975
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   }
+  },
+  "ghcnd": {
+   "awgn-4": {
+    "msg": {
+     "full": {
+      "cost": 107.5882,
+      "uses": 103.465,
+      "config": "r=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 107.5882,
+      "uses": 103.465,
+      "config": "r=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 108.5432,
+      "uses": 104.42,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 108.5432,
+      "uses": 104.42,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 134.5832,
+      "uses": 130.46,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 134.5832,
+      "uses": 130.46,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 193.6232,
+      "uses": 189.5,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 193.6232,
+      "uses": 189.5,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 274.3307,
+      "uses": 270.2075,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 274.3307,
+      "uses": 270.2075,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 138.13139999999999,
+      "uses": 134.165,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 138.13139999999999,
+      "uses": 134.165,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 189.4389,
+      "uses": 185.4725,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 189.4389,
+      "uses": 185.4725,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "burst": {
+    "msg": {
+     "full": {
+      "cost": 316.6032,
+      "uses": 312.48,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 316.6032,
+      "uses": 312.48,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 317.1082,
+      "uses": 312.985,
+      "config": "r=0.33 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 317.1082,
+      "uses": 312.985,
+      "config": "r=0.33 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 318.0632,
+      "uses": 313.94,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 318.0632,
+      "uses": 313.94,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 462.5407,
+      "uses": 458.4175,
+      "config": "r=0.33 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 462.5407,
+      "uses": 458.4175,
+      "config": "r=0.33 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 657.4457,
+      "uses": 653.3225,
+      "config": "r=0.33 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 657.4457,
+      "uses": 653.3225,
+      "config": "r=0.33 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 408.4164,
+      "uses": 404.45,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.9975,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 408.4164,
+      "uses": 404.45,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.9975,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 305.5989,
+      "uses": 301.6325,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.7025,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "cellular-fast-10": {
+    "msg": {
+     "full": {
+      "cost": 479.4599999999989,
+      "uses": 475.3367999999989,
+      "config": "r=0.17 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 479.4599999999989,
+      "uses": 475.3367999999989,
+      "config": "r=0.17 m=4",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 624.2952000000058,
+      "uses": 620.1720000000058,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 624.2952000000058,
+      "uses": 620.1720000000058,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1011.8063999999885,
+      "uses": 1007.6831999999885,
+      "config": "r=0.17 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1011.8063999999885,
+      "uses": 1007.6831999999885,
+      "config": "r=0.17 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 810.3467999999923,
+      "uses": 806.2235999999923,
+      "config": "r=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 810.3467999999923,
+      "uses": 806.2235999999923,
+      "config": "r=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1247.1635999999578,
+      "uses": 1243.0403999999578,
+      "config": "r=0.33 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 1247.1635999999578,
+      "uses": 1243.0403999999578,
+      "config": "r=0.33 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 711.5787999999986,
+      "uses": 707.6123999999986,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.995,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 711.5787999999986,
+      "uses": 707.6123999999986,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.995,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 628.760799999998,
+      "uses": 624.794399999998,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.8675,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "clean": {
+    "msg": {
+     "full": {
+      "cost": 69.3532,
+      "uses": 65.23,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 69.3532,
+      "uses": 65.23,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 70.3832,
+      "uses": 66.26,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 70.3832,
+      "uses": 66.26,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 72.4032,
+      "uses": 68.28,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 72.4032,
+      "uses": 68.28,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 100.3882,
+      "uses": 96.265,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 100.3882,
+      "uses": 96.265,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 141.8582,
+      "uses": 137.735,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 141.8582,
+      "uses": 137.735,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 88.9964,
+      "uses": 85.03,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 88.9964,
+      "uses": 85.03,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 189.4389,
+      "uses": 185.4725,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 189.4389,
+      "uses": 185.4725,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "fading": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 372.9532,
+      "uses": 368.83,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 372.9532,
+      "uses": 368.83,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 291.90319999999997,
+      "uses": 287.78,
+      "config": "r=0.33 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 291.90319999999997,
+      "uses": 287.78,
+      "config": "r=0.33 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "iot-0": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "iot-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "iot-5": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "packet-loss-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 163.9032,
+      "uses": 159.78,
+      "config": "r=0.33 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 163.9032,
+      "uses": 159.78,
+      "config": "r=0.33 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "packet-loss": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 162.0832,
+      "uses": 157.96,
+      "config": "r=0.33 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 162.0832,
+      "uses": 157.96,
+      "config": "r=0.33 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 110.8032,
+      "uses": 106.68,
+      "config": "r=0.5 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 110.8032,
+      "uses": 106.68,
+      "config": "r=0.5 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "wifi-10": {
+    "msg": {
+     "full": {
+      "cost": 333.3232,
+      "uses": 329.2,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 333.3232,
+      "uses": 329.2,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 644.1232,
+      "uses": 640.0,
+      "config": "r=0.8 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 644.1232,
+      "uses": 640.0,
+      "config": "r=0.8 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1284.1232,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1284.1232,
+      "uses": 1280.0,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 648.5232,
+      "uses": 644.4,
+      "config": "r=0.8 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 648.5232,
+      "uses": 644.4,
+      "config": "r=0.8 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1284.1232,
+      "uses": 1280.0,
+      "config": "r=0.67 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 1284.1232,
+      "uses": 1280.0,
+      "config": "r=0.67 m=1",
+      "full": 0.9975,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 644.3664,
+      "uses": 640.4,
+      "config": "rc=0.8 rt=0.8 m=1",
+      "full": 0.995,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 643.9664,
+      "uses": 640.0,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.985,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 666.3664,
+      "uses": 662.4,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 0.995,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 666.3664,
+      "uses": 662.4,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 0.995,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   },
+   "wifi-5": {
+    "msg": {
+     "full": {
+      "cost": 630.1232,
+      "uses": 626.0,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 630.1232,
+      "uses": 626.0,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 921.7232,
+      "uses": 917.6,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 921.7232,
+      "uses": 917.6,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1284.1232,
+      "uses": 1280.0,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 1284.1232,
+      "uses": 1280.0,
+      "config": "r=0.17 m=4",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 1008.5232,
+      "uses": 1004.4,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 1008.5232,
+      "uses": 1004.4,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 1922.9232,
+      "uses": 1918.8,
+      "config": "r=0.33 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "crit": {
+      "cost": 1922.9232,
+      "uses": 1918.8,
+      "config": "r=0.33 m=1",
+      "full": 0.9925,
+      "crit": 0.9925
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-eq": {
+     "full": {
+      "cost": 990.3664,
+      "uses": 986.4,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.9975
+     },
+     "crit": {
+      "cost": 990.3664,
+      "uses": 986.4,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.9975
+     },
+     "configs": 14,
+     "trials": 5600
+    },
+    "class-uep": {
+     "full": {
+      "cost": 1144.7664,
+      "uses": 1140.8,
+      "config": "rc=0.17 rt=0.5 m=1",
+      "full": 0.99,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 830.3664,
+      "uses": 826.4,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.855,
+      "crit": 0.9975
+     },
+     "configs": 15,
+     "trials": 6000
+    }
+   }
+  },
+  "lote": {
+   "awgn-4": {
+    "msg": {
+     "full": {
+      "cost": 631.1756,
+      "uses": 629.19,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 631.1756,
+      "uses": 629.19,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 788.6856,
+      "uses": 786.7,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 788.6856,
+      "uses": 786.7,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 633.9055999999999,
+      "uses": 631.92,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 633.9055999999999,
+      "uses": 631.92,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 848.4806,
+      "uses": 846.495,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 848.4806,
+      "uses": 846.495,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 929.2206,
+      "uses": 927.235,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 929.2206,
+      "uses": 927.235,
+      "config": "r=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 838.302,
+      "uses": 835.91,
+      "config": "rc=0.8 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 671.562,
+      "uses": 669.17,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.985,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": {
+      "cost": 877.667,
+      "uses": 875.275,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 877.667,
+      "uses": 875.275,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "burst": {
+    "msg": {
+     "full": {
+      "cost": 1259.2556,
+      "uses": 1257.27,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1259.2556,
+      "uses": 1257.27,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 1259.2556,
+      "uses": 1257.27,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1259.2556,
+      "uses": 1257.27,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1260.3656,
+      "uses": 1258.38,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1260.3656,
+      "uses": 1258.38,
+      "config": "r=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 1355.2556,
+      "uses": 1353.27,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1355.2556,
+      "uses": 1353.27,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 2248.2056,
+      "uses": 2246.22,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 2248.2056,
+      "uses": 2246.22,
+      "config": "r=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 2028.082,
+      "uses": 2025.69,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 2028.082,
+      "uses": 2025.69,
+      "config": "rc=0.33 rt=0.33 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": {
+      "cost": 1506.082,
+      "uses": 1503.69,
+      "config": "rc=0.33 rt=0.5 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1126.837,
+      "uses": 1124.445,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.36,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "cellular-fast-10": {
+    "msg": {
+     "full": {
+      "cost": 2236.9159999999997,
+      "uses": 2234.9303999999997,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 2236.9159999999997,
+      "uses": 2234.9303999999997,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 2311.644799999997,
+      "uses": 2309.659199999997,
+      "config": "r=0.17 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 2311.644799999997,
+      "uses": 2309.659199999997,
+      "config": "r=0.17 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 2649.0800000000163,
+      "uses": 2647.0944000000163,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 2649.0800000000163,
+      "uses": 2647.0944000000163,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 3374.0263999999956,
+      "uses": 3372.0407999999957,
+      "config": "r=0.25 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 3374.0263999999956,
+      "uses": 3372.0407999999957,
+      "config": "r=0.25 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 5467.203200000019,
+      "uses": 5465.217600000019,
+      "config": "r=0.17 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 5467.203200000019,
+      "uses": 5465.217600000019,
+      "config": "r=0.17 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 3304.3263999999995,
+      "uses": 3301.9343999999996,
+      "config": "rc=0.25 rt=0.25 m=1",
+      "full": 0.99,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 2510.814400000001,
+      "uses": 2508.4224000000013,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.98,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 1519.3095999999973,
+      "uses": 1516.9175999999973,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.64,
+      "crit": 0.995
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "clean": {
+    "msg": {
+     "full": {
+      "cost": 395.8456,
+      "uses": 393.86,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 395.8456,
+      "uses": 393.86,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 396.9056,
+      "uses": 394.92,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 396.9056,
+      "uses": 394.92,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 398.94559999999996,
+      "uses": 396.96,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 398.94559999999996,
+      "uses": 396.96,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 426.7256,
+      "uses": 424.74,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 426.7256,
+      "uses": 424.74,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 468.56559999999996,
+      "uses": 466.58,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 468.56559999999996,
+      "uses": 466.58,
+      "config": "r=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 421.852,
+      "uses": 419.46,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 421.852,
+      "uses": 419.46,
+      "config": "rc=0.8 rt=0.8 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": {
+      "cost": 877.667,
+      "uses": 875.275,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 877.667,
+      "uses": 875.275,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "fading": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 1916.8256,
+      "uses": 1914.84,
+      "config": "r=0.17 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1916.8256,
+      "uses": 1914.84,
+      "config": "r=0.17 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 1388.3656,
+      "uses": 1386.38,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1388.3656,
+      "uses": 1386.38,
+      "config": "r=0.5 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 6832.3356,
+      "uses": 6830.35,
+      "config": "r=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 6832.3356,
+      "uses": 6830.35,
+      "config": "r=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "iot-0": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "iot-10": {
+    "msg": {
+     "full": {
+      "cost": 3857.8456,
+      "uses": 3855.86,
+      "config": "r=0.17 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 3857.8456,
+      "uses": 3855.86,
+      "config": "r=0.17 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 3861.8456,
+      "uses": 3859.86,
+      "config": "r=0.17 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 3861.8456,
+      "uses": 3859.86,
+      "config": "r=0.17 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 3869.7456,
+      "uses": 3867.76,
+      "config": "r=0.17 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 3869.7456,
+      "uses": 3867.76,
+      "config": "r=0.17 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 7056.1656,
+      "uses": 7054.18,
+      "config": "r=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 7056.1656,
+      "uses": 7054.18,
+      "config": "r=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 6969.7119999999995,
+      "uses": 6967.32,
+      "config": "rc=0.1 rt=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 6969.7119999999995,
+      "uses": 6967.32,
+      "config": "rc=0.1 rt=0.1 m=1",
+      "full": 0.99,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 2355.792,
+      "uses": 2353.4,
+      "config": "rc=0.1 rt=0.8 m=1",
+      "full": 0.89,
+      "crit": 0.995
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "iot-5": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "packet-loss-10": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 958.6256,
+      "uses": 956.64,
+      "config": "r=0.33 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 958.6256,
+      "uses": 956.64,
+      "config": "r=0.33 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "packet-loss": {
+    "msg": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 956.4456,
+      "uses": 954.46,
+      "config": "r=0.33 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 956.4456,
+      "uses": 954.46,
+      "config": "r=0.33 m=4",
+      "full": 1.0,
+      "crit": 1.0
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 633.9055999999999,
+      "uses": 631.92,
+      "config": "r=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 633.9055999999999,
+      "uses": 631.92,
+      "config": "r=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": null,
+     "crit": null,
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": null,
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "wifi-10": {
+    "msg": {
+     "full": {
+      "cost": 1037.1856,
+      "uses": 1035.2,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1037.1856,
+      "uses": 1035.2,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 1456.3856,
+      "uses": 1454.4,
+      "config": "r=0.8 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 1456.3856,
+      "uses": 1454.4,
+      "config": "r=0.8 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 2021.1856,
+      "uses": 2019.2,
+      "config": "r=0.8 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 2021.1856,
+      "uses": 2019.2,
+      "config": "r=0.8 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 1352.3856,
+      "uses": 1350.4,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 1352.3856,
+      "uses": 1350.4,
+      "config": "r=0.5 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 2045.1856,
+      "uses": 2043.2,
+      "config": "r=0.8 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 2045.1856,
+      "uses": 2043.2,
+      "config": "r=0.8 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 1298.392,
+      "uses": 1296.0,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 1298.392,
+      "uses": 1296.0,
+      "config": "rc=0.5 rt=0.5 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": {
+      "cost": 1573.592,
+      "uses": 1571.2,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 0.99,
+      "crit": 1.0
+     },
+     "crit": {
+      "cost": 1573.592,
+      "uses": 1571.2,
+      "config": "rc=0.67 rt=0.8 m=1",
+      "full": 0.99,
+      "crit": 1.0
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   },
+   "wifi-5": {
+    "msg": {
+     "full": {
+      "cost": 2735.5856,
+      "uses": 2733.6,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 2735.5856,
+      "uses": 2733.6,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b2": {
+     "full": {
+      "cost": 2827.5856,
+      "uses": 2825.6,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 2827.5856,
+      "uses": 2825.6,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "spread-b4": {
+     "full": {
+      "cost": 3288.3856,
+      "uses": 3286.4,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 3288.3856,
+      "uses": 3286.4,
+      "config": "r=0.17 m=4",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k2": {
+     "full": {
+      "cost": 3009.1856,
+      "uses": 3007.2,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 3009.1856,
+      "uses": 3007.2,
+      "config": "r=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "seg-k4": {
+     "full": {
+      "cost": 3782.7856,
+      "uses": 3780.8,
+      "config": "r=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "crit": {
+      "cost": 3782.7856,
+      "uses": 3780.8,
+      "config": "r=0.33 m=1",
+      "full": 0.995,
+      "crit": 0.995
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-eq": {
+     "full": {
+      "cost": 3108.792,
+      "uses": 3106.4,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "crit": {
+      "cost": 3108.792,
+      "uses": 3106.4,
+      "config": "rc=0.17 rt=0.17 m=4",
+      "full": 0.99,
+      "crit": 0.99
+     },
+     "configs": 14,
+     "trials": 2800
+    },
+    "class-uep": {
+     "full": null,
+     "crit": {
+      "cost": 1892.7920000000001,
+      "uses": 1890.4,
+      "config": "rc=0.33 rt=0.8 m=1",
+      "full": 0.625,
+      "crit": 0.995
+     },
+     "configs": 15,
+     "trials": 3000
+    }
+   }
+  }
+ },
+ "silent_errors": {
+  "agentes": 0,
+  "casas": 0,
+  "ghcnd": 0,
+  "lote": 0
+ },
+ "aggregate": {
+  "agentes": {
+   "msg/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "msg/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "spread-b2/full": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.1579531227431434,
+    "best_ratio_vs_msg": 0.8100320331799938,
+    "worst_ratio_vs_msg": 1.7056574263103008
+   },
+   "spread-b2/crit": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.1579531227431434,
+    "best_ratio_vs_msg": 0.8100320331799938,
+    "worst_ratio_vs_msg": 1.7056574263103008
+   },
+   "spread-b4/full": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5124465594677359,
+    "best_ratio_vs_msg": 1.0043542479339773,
+    "worst_ratio_vs_msg": 3.3901299923413406
+   },
+   "spread-b4/crit": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5124465594677359,
+    "best_ratio_vs_msg": 1.0043542479339773,
+    "worst_ratio_vs_msg": 3.3901299923413406
+   },
+   "seg-k2/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5221846075213903,
+    "best_ratio_vs_msg": 1.4322877948102677,
+    "worst_ratio_vs_msg": 1.8080915688392152
+   },
+   "seg-k2/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5221846075213903,
+    "best_ratio_vs_msg": 1.4322877948102677,
+    "worst_ratio_vs_msg": 1.8080915688392152
+   },
+   "seg-k4/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 2.2729531018610936,
+    "best_ratio_vs_msg": 2.010352426570356,
+    "worst_ratio_vs_msg": 3.3901299923413406
+   },
+   "seg-k4/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 2.2729531018610936,
+    "best_ratio_vs_msg": 2.010352426570356,
+    "worst_ratio_vs_msg": 3.3901299923413406
+   },
+   "class-eq/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.2437521663354385,
+    "best_ratio_vs_msg": 0.9733801872225738,
+    "worst_ratio_vs_msg": 1.7823639008729406
+   },
+   "class-eq/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.2437521663354385,
+    "best_ratio_vs_msg": 0.9733801872225738,
+    "worst_ratio_vs_msg": 1.3850167758671534
+   },
+   "class-uep/full": {
+    "reach": 4,
+    "of": 12,
+    "median_ratio_vs_msg": 1.6485345454949725,
+    "best_ratio_vs_msg": 1.334665770320683,
+    "worst_ratio_vs_msg": 2.6203041944174394
+   },
+   "class-uep/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.3103574682281536,
+    "best_ratio_vs_msg": 0.8727116517629415,
+    "worst_ratio_vs_msg": 2.6203041944174394
+   }
+  },
+  "casas": {
+   "msg/full": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "msg/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "spread-b2/full": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0165727825616933,
+    "best_ratio_vs_msg": 0.35545304485165685,
+    "worst_ratio_vs_msg": 1.9883236443721355
+   },
+   "spread-b2/crit": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0165727825616933,
+    "best_ratio_vs_msg": 0.35545304485165685,
+    "worst_ratio_vs_msg": 1.9883236443721355
+   },
+   "spread-b4/full": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0512481429984666,
+    "best_ratio_vs_msg": 0.288472858143453,
+    "worst_ratio_vs_msg": 3.9724112616813163
+   },
+   "spread-b4/crit": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0512481429984666,
+    "best_ratio_vs_msg": 0.288472858143453,
+    "worst_ratio_vs_msg": 3.9724112616813163
+   },
+   "seg-k2/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5288601301360736,
+    "best_ratio_vs_msg": 1.4329076408198602,
+    "worst_ratio_vs_msg": 1.9920438086545904
+   },
+   "seg-k2/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5288601301360736,
+    "best_ratio_vs_msg": 1.4329076408198602,
+    "worst_ratio_vs_msg": 1.9920438086545904
+   },
+   "seg-k4/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 2.7116292845552836,
+    "best_ratio_vs_msg": 2.2422787830988216,
+    "worst_ratio_vs_msg": 3.9724112616813163
+   },
+   "seg-k4/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 2.7116292845552836,
+    "best_ratio_vs_msg": 2.2422787830988216,
+    "worst_ratio_vs_msg": 3.9724112616813163
+   },
+   "class-eq/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.5171285348403902,
+    "best_ratio_vs_msg": 1.3569681371197768,
+    "worst_ratio_vs_msg": 1.9883186841530922
+   },
+   "class-eq/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.357095020686232,
+    "best_ratio_vs_msg": 1.2139493908250267,
+    "worst_ratio_vs_msg": 1.9883186841530922
+   },
+   "class-uep/full": {
+    "reach": 4,
+    "of": 12,
+    "median_ratio_vs_msg": 1.892830728912131,
+    "best_ratio_vs_msg": 1.450248921893471,
+    "worst_ratio_vs_msg": 2.810570545660991
+   },
+   "class-uep/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.2131233181529346,
+    "best_ratio_vs_msg": 0.6081177980831655,
+    "worst_ratio_vs_msg": 2.810570545660991
+   }
+  },
+  "ghcnd": {
+   "msg/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "msg/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "spread-b2/full": {
+    "reach": 8,
+    "of": 12,
+    "median_ratio_vs_msg": 1.158465676760347,
+    "best_ratio_vs_msg": 1.001595056525013,
+    "worst_ratio_vs_msg": 1.932428345821713
+   },
+   "spread-b2/crit": {
+    "reach": 8,
+    "of": 12,
+    "median_ratio_vs_msg": 1.158465676760347,
+    "best_ratio_vs_msg": 1.001595056525013,
+    "worst_ratio_vs_msg": 1.932428345821713
+   },
+   "spread-b4/full": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.6444013441607772,
+    "best_ratio_vs_msg": 1.0046114505475623,
+    "worst_ratio_vs_msg": 3.852486715596154
+   },
+   "spread-b4/crit": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.6444013441607772,
+    "best_ratio_vs_msg": 1.0046114505475623,
+    "worst_ratio_vs_msg": 3.852486715596154
+   },
+   "seg-k2/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.64532068773992,
+    "best_ratio_vs_msg": 1.4474919686474452,
+    "worst_ratio_vs_msg": 1.9456287471139122
+   },
+   "seg-k2/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.64532068773992,
+    "best_ratio_vs_msg": 1.4474919686474452,
+    "worst_ratio_vs_msg": 1.9456287471139122
+   },
+   "seg-k4/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 2.5755026403156505,
+    "best_ratio_vs_msg": 2.0454456319246987,
+    "worst_ratio_vs_msg": 3.852486715596154
+   },
+   "seg-k4/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 2.5755026403156505,
+    "best_ratio_vs_msg": 2.0454456319246987,
+    "worst_ratio_vs_msg": 3.852486715596154
+   },
+   "class-eq/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.3870600082780733,
+    "best_ratio_vs_msg": 1.2832342271156918,
+    "worst_ratio_vs_msg": 1.9331579680022273
+   },
+   "class-eq/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.3870600082780733,
+    "best_ratio_vs_msg": 1.2832342271156918,
+    "worst_ratio_vs_msg": 1.9319579315211184
+   },
+   "class-uep/full": {
+    "reach": 4,
+    "of": 12,
+    "median_ratio_vs_msg": 1.9079471128984657,
+    "best_ratio_vs_msg": 1.7607776689265178,
+    "worst_ratio_vs_msg": 2.731509144495135
+   },
+   "class-uep/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.539280936833081,
+    "best_ratio_vs_msg": 0.9652426128352461,
+    "worst_ratio_vs_msg": 2.731509144495135
+   }
+  },
+  "lote": {
+   "msg/full": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "msg/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.0
+   },
+   "spread-b2/full": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0334070657995191,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.404170671093004
+   },
+   "spread-b2/crit": {
+    "reach": 9,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0334070657995191,
+    "best_ratio_vs_msg": 1.0,
+    "worst_ratio_vs_msg": 1.404170671093004
+   },
+   "spread-b4/full": {
+    "reach": 10,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0078313362583795,
+    "best_ratio_vs_msg": 1.0008814731496927,
+    "worst_ratio_vs_msg": 1.9487212317641125
+   },
+   "spread-b4/crit": {
+    "reach": 10,
+    "of": 12,
+    "median_ratio_vs_msg": 1.0078313362583795,
+    "best_ratio_vs_msg": 1.0008814731496927,
+    "worst_ratio_vs_msg": 1.9487212317641125
+   },
+   "seg-k2/full": {
+    "reach": 8,
+    "of": 12,
+    "median_ratio_vs_msg": 1.303899321394358,
+    "best_ratio_vs_msg": 1.0762355156490866,
+    "worst_ratio_vs_msg": 1.8290430285753272
+   },
+   "seg-k2/crit": {
+    "reach": 8,
+    "of": 12,
+    "median_ratio_vs_msg": 1.303899321394358,
+    "best_ratio_vs_msg": 1.0762355156490866,
+    "worst_ratio_vs_msg": 1.8290430285753272
+   },
+   "seg-k4/full": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.628775539549836,
+    "best_ratio_vs_msg": 1.1837079911965676,
+    "worst_ratio_vs_msg": 2.4440806896638136
+   },
+   "seg-k4/crit": {
+    "reach": 6,
+    "of": 12,
+    "median_ratio_vs_msg": 1.628775539549836,
+    "best_ratio_vs_msg": 1.1837079911965676,
+    "worst_ratio_vs_msg": 2.4440806896638136
+   },
+   "class-eq/full": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.3281597070609192,
+    "best_ratio_vs_msg": 1.065698342990297,
+    "worst_ratio_vs_msg": 1.8066332151810325
+   },
+   "class-eq/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 1.136426511383888,
+    "best_ratio_vs_msg": 1.0639859969238354,
+    "worst_ratio_vs_msg": 1.8066332151810325
+   },
+   "class-uep/full": {
+    "reach": 4,
+    "of": 12,
+    "median_ratio_vs_msg": 1.4538511967084196,
+    "best_ratio_vs_msg": 1.1960097695813305,
+    "worst_ratio_vs_msg": 2.217195290284899
+   },
+   "class-uep/crit": {
+    "reach": 7,
+    "of": 12,
+    "median_ratio_vs_msg": 0.8948437473694777,
+    "best_ratio_vs_msg": 0.6106496330490779,
+    "worst_ratio_vs_msg": 2.217195290284899
+   }
+  }
+ }
+}

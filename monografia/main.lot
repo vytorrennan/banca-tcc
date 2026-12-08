@@ -1,0 +1,24 @@
+\babel@toc {brazil}{}\relax 
+\babel@toc {brazilian}{}\relax 
+\contentsline {table}{\numberline {1}{\ignorespaces Comparação entre trabalhos relacionados em comunicação semântica e IoRT e este trabalho}}{22}{table.caption.16}%
+\contentsline {table}{\numberline {2}{\ignorespaces Parâmetros físicos dos três perfis de enlace realistas do protocolo de avaliação}}{27}{table.caption.19}%
+\contentsline {table}{\numberline {3}{\ignorespaces Conjuntos de dados reais, contratos de fidelidade e partições das campanhas da v2}}{28}{table.caption.20}%
+\contentsline {table}{\numberline {4}{\ignorespaces Agentes heterogêneos, mensagens e contratos de fidelidade do ambiente IoRT}}{29}{table.caption.21}%
+\contentsline {table}{\numberline {5}{\ignorespaces Acurácia semântica média (\%) da v1 frente ao RS(255,191) no modo natural (6 domínios JSON sintéticos)}}{33}{table.caption.23}%
+\contentsline {table}{\numberline {6}{\ignorespaces Evolução das quatro campanhas oficiais da v2 na trilha de texto SMS}}{34}{table.caption.25}%
+\contentsline {table}{\numberline {7}{\ignorespaces Comparação direta em canais representativos da GHCN-Daily (dev., sessão 10.000): entrega (\%) / usos médios}}{36}{table.caption.27}%
+\contentsline {table}{\numberline {8}{\ignorespaces Resultados em texto SMS (tent.~4, canais representativos, sessão 10.000): LDPC 5G versus v2}}{37}{table.caption.28}%
+\contentsline {table}{\numberline {9}{\ignorespaces Resultados em GHCN-Daily 1975--1999 (1.340 células, canais representativos, sessão 10.000): LDPC 5G versus v2}}{39}{table.caption.30}%
+\contentsline {table}{\numberline {10}{\ignorespaces Resultados em áudio Speech Commands v0.02 (764 locutores, sessão 10.000): LDPC 5G (Opus+FLAC) versus v2}}{40}{table.caption.31}%
+\contentsline {table}{\numberline {11}{\ignorespaces Síntese consolidada das campanhas oficiais da v2 no avaliador padronizado}}{41}{table.caption.32}%
+\contentsline {table}{\numberline {12}{\ignorespaces Latência mediana em CPU (ms/mensagem) e tamanho do estado serializado nas campanhas finais}}{41}{table.caption.33}%
+\contentsline {table}{\numberline {13}{\ignorespaces Trilha residencial CASAS (canais representativos, sessão 10.000): entrega (\%) / usos médios}}{42}{table.caption.34}%
+\contentsline {table}{\numberline {14}{\ignorespaces Tarefas corretas (\%, IC 95\%) e milhares de usos de canal por tarefa na rodada final IoRT (337 tarefas, 32 casas)}}{44}{table.caption.36}%
+\contentsline {table}{\numberline {15}{\ignorespaces Diferença pareada de tarefas corretas frente ao convencional (pontos percentuais, IC 95\%)}}{44}{table.caption.37}%
+\contentsline {table}{\numberline {16}{\ignorespaces Situações inseguras / alarmes falsos, acurácia do Home Assistant (\%) e erros silenciosos na rodada final IoRT}}{45}{table.caption.38}%
+\contentsline {table}{\numberline {17}{\ignorespaces Amostra de 48 tarefas finais com simulação física no Gazebo (cenário severo, tentativa única)}}{45}{table.caption.39}%
+\contentsline {table}{\numberline {18}{\ignorespaces Menor custo (usos de canal por mensagem) que atinge 99\% de entrega inteira em mensagens curtas (CASAS) e longas (Lote)}}{48}{table.caption.44}%
+\contentsline {table}{\numberline {19}{\ignorespaces Efeito da redundância entre agentes no ambiente IoRT por granularidade (v2)}}{49}{table.caption.45}%
+\contentsline {table}{\numberline {20}{\ignorespaces Relação completa das 35 condições de canal avaliadas no protocolo padronizado}}{57}{table.caption.51}%
+\contentsline {table}{\numberline {21}{\ignorespaces Entrega dentro do contrato (\%) / usos médios de canal por classe de enlace na rodada final IoRT (tentativa única)}}{59}{table.caption.52}%
+\contentsline {table}{\numberline {22}{\ignorespaces Grade completa de configurações do estudo de granularidade (99 por conjunto e canal)}}{60}{table.caption.53}%

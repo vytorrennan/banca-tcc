@@ -1,0 +1,117 @@
+% ----------------------------------------------------------
+% Fundamentação Teórica
+% ----------------------------------------------------------
+\chapter{REFERENCIAL TEÓRICO} \label{cha:referencial}
+
+Este capítulo trata da base teórica usada na montagem e nos testes dos sistemas desta pesquisa e reúne conceitos sobre blocos finitos, códigos convencionais tomados como referência, comunicação semântica feita com mistura de contextos, modelagem de canais sem fio e estudos relacionados na área de IoRT.
+
+% ----------------------------------------------------------
+\section{Separação Fonte-Canal e Regime de Blocos Finitos}
+% ----------------------------------------------------------
+
+Os sistemas usuais de comunicação digital foram montados tendo como base o trabalho de \citeonline{Shannon1948}, que definiu a entropia da fonte e a capacidade de canal $C$. O teorema da separação fonte-canal mostra que a compressão dos dados e a correção de erros no canal conseguem operar de forma separada sem perda de otimalidade, desde que a entropia fique abaixo de $C$ e os blocos sejam arbitrariamente longos \cite{Shannon1948}. Essa divisão virou o padrão nas redes atuais, mantendo os formatos da camada de aplicação separados da camada física.
+
+As aplicações com sensores, dispositivos vestíveis e robôs autônomos usam pacotes curtos sob restrição de atraso que fogem dessa hipótese assintótica. O estudo de \citeonline{Polyanskiy2010} mostrou que, em um bloco finito com $n$ usos de canal e taxa de erro de bloco $\epsilon$, a taxa máxima alcançável sofre uma perda ligada à dispersão do canal $V$ proporcional a $1/\sqrt{n}$:
+
+\begin{equation}
+R^*(n, \epsilon) \approx C - \sqrt{\frac{V}{n}}\, Q^{-1}(\epsilon) + \frac{\log_2 n}{2n},
+\label{eq:polyanskiy}
+\end{equation}
+
+\noindent onde $Q^{-1}(\cdot)$ representa a inversa da função complementar da distribuição normal padrão. A \autoref{eq:polyanskiy} mostra que operar abaixo da capacidade assintótica não assegura entrega confiável quando os pacotes são curtos e que reduzir o tamanho da mensagem na fonte usando um modelo do domínio abre margem no mesmo limite de símbolos para usar taxas de código mais baixas. Além disso, a separação clássica gera o efeito penhasco (\textit{cliff effect}), que faz a taxa de erro subir para perto de 100\% e derrubar o quadro inteiro quando o sinal cai abaixo do patamar suportado pelo código \cite{Bourtsoulatze2019,Gunduz2023}.
+
+% ----------------------------------------------------------
+\section{Codificação Convencional de Fonte e de Canal}
+% ----------------------------------------------------------
+
+Os testes feitos nesta pesquisa usaram como referência compressores e códigos de canal adotados hoje em produção. Os registros JSON podem passar para o formato binário CBOR (\textit{Concise Binary Object Representation}, RFC~8949) \cite{RFC8949}, retirando delimitadores de texto sem mudar o esquema original. Em texto e dados estruturados, o compressor Zstandard (\textit{Zstd}, RFC~8878) combina LZ77 junto com codificação de entropia por estados finitos e aceita dicionários treinados voltados para mensagens curtas \cite{RFC8878}. Na modalidade de áudio, o trabalho usa o Opus \cite{RFC6716} com baixa latência junto com o FLAC sem perdas para cumprir contratos estritos de SNR, e em imagens os formatos WebP, AVIF e JPEG XL geram arquivos menores do que o JPEG clássico.
+
+A camada física inclui ainda quatro famílias de correção antecipada de erros (\textit{Forward Error Correction}, FEC) que entraram como referência nos experimentos:
+
+\begin{itemize}
+    \item Os códigos Reed-Solomon (RS) funcionam sobre $GF(2^m)$ corrigindo erros ou apagamentos em nível de símbolo \cite{ReedSolomon1960} e lidam bem com rajadas curtas, mas falham de uma vez quando o erro passa do limite de correção.
+    \item Os códigos Convolucionais colocam memória contínua no fluxo de bits e usam o algoritmo de \citeonline{Viterbi1967} em decisão suave sobre razões de log-verossimilhança (LLR).
+    \item Os códigos LDPC (\textit{Low-Density Parity-Check}) criados por \citeonline{Gallager1962} e adotados no canal de dados do 5G NR trabalham com matrizes esparsas junto com decodificação iterativa por propagação de crenças, chegando perto da capacidade em blocos médios e longos.
+    \item Os códigos Polares criados por \citeonline{Arikan2009} concentram a informação nos canais sintéticos mais confiáveis e, junto com a decodificação em lista auxiliada por CRC (CA-SCL) \cite{TalVardy2015} montada por aproximação gaussiana \cite{Trifonov2012}, alcançam alto desempenho em blocos curtos nos canais de controle do 5G NR.
+\end{itemize}
+
+Esses bits codificados vão depois para símbolos físicos por BPSK ou QAM com mapeamento de Gray indo de QPSK até 256-QAM. A qualidade do enlace nessas transmissões é medida pela razão entre a energia de cada símbolo enviado e a densidade de ruído do canal ($E_s/N_0$, expressa em decibéis), onde valores menores indicam um canal mais ruidoso. Na recepção, em vez de decidir de imediato se cada bit recebido vale zero ou um, o demodulador calcula a razão de log-verossimilhança (LLR), um número real cujo sinal aponta o bit mais provável e cujo valor absoluto mede a confiança nessa estimativa, ficando igual a zero quando um bloco se perde e vira apagamento. A escolha conjunta do compressor, da taxa de código e da modulação conforme o estado do canal compõe a adaptação de enlace usada nas comparações, apoiada nos códigos 5G, na modulação OFDM e nos modelos de canal fornecidos pela biblioteca Sionna \cite{Hoydis2022}.
+
+% ----------------------------------------------------------
+\section{Comunicação Semântica e Mistura de Contextos}
+% ----------------------------------------------------------
+
+O trabalho de \citeonline{ShannonWeaver1949} separou a comunicação em três níveis onde o Nível~A trata da reprodução fiel dos símbolos, o Nível~B avalia se os símbolos carregam o significado esperado e o Nível~C verifica se esse significado gera a ação desejada no destino. Sobre esse ponto \citeonline{Gunduz2023} destaca:
+
+\begin{citacao}
+Os sistemas de próxima geração, contudo, podem ser potencialmente enriquecidos ao incorporar a semântica das mensagens e os objetivos da comunicação em seu projeto. Além disso, esses sistemas podem se tornar cientes do contexto em que a troca de comunicação ocorre, abrindo caminhos para novas perspectivas de projeto \cite[p.~5, tradução própria]{Gunduz2023}.
+\end{citacao}
+
+As pesquisas mais conhecidas nessa área seguem duas frentes diferentes. Uma frente usa redes neurais ponta a ponta de codificação conjunta fonte-canal (\textit{Joint Source-Channel Coding}, JSCC), tendo como exemplos o DeepJSCC em imagens \cite{Bourtsoulatze2019} e o DeepSC baseado em \textit{Transformers} para texto \cite{Xie2021}. Esses modelos diminuem a queda brusca em baixa SNR, mas não formam uma arquitetura única entre modalidades, exigem novo treinamento quando o domínio muda e sofrem com ruído semântico \cite{Xie2021,Qin2022}. Além disso, eles esbarram no uso de GPU, na dificuldade de obter saída bit a bit igual em processadores diferentes, na falta de checagem contra erros silenciosos e no custo de transmitir os pesos da rede pelo canal.
+
+A segunda frente, adotada neste trabalho, usa modelos estatísticos determinísticos como base de conhecimento compartilhado (\textit{shared prior}). A evolução construída aqui junta duas técnicas principais. A primeira usa \textit{codebooks} estatísticos junto com decodificação \textit{soft}-MAP, atribuindo palavras-código separadas por distância de Hamming aos campos e símbolos mais comuns do domínio e combinando no receptor as LLRs do canal com as probabilidades a priori para manter uma queda suave sob ruído forte. A segunda emprega mistura de contextos (\textit{context mixing}) baseada na família PAQ \cite{Mahoney2005}, que junta preditores de ordem $N$, palavras, estrutura e histórico recente usando pesos lineares e estimativa secundária de probabilidade (SSE). Como essa implementação roda toda em aritmética inteira, ela garante sincronia exata entre transmissor e receptor em qualquer CPU e converte a economia de bits na fonte diretamente em proteção polar CA-SCL.
+
+O funcionamento prático dessa proposta gira em torno do contrato de fidelidade definido para cada dado. Comandos de texto e telemetria estruturada pedem reconstrução exata ou tolerâncias numéricas fixadas antes, porque um único bit trocado em um identificador pode mudar a ação física. Já sinais de áudio e imagens precisam cumprir um patamar objetivo, como $\text{SNR} \ge 20\text{ dB}$ em voz ou $\text{PSNR} \ge 30\text{ dB}$ e $\text{SSIM} \ge 0{,}95$ em fotos, e a codificação orientada a contrato escolhe mensagem por mensagem o menor fluxo que cumpre esse critério.
+
+Vale deixar explícito o que torna a segunda geração (v2) um sistema de comunicação semântica, e não apenas uma combinação comum de compressor com código corretor de erros. Esse caráter semântico aparece no uso de uma base de conhecimento compartilhado do domínio (\textit{shared prior}) mantida nos dois lados do enlace, a qual conhece o vocabulário, os esqueletos JSON mais comuns e quais campos são críticos ou tolerantes naquela aplicação. Além disso, o codificador trabalha orientado ao contrato de fidelidade da tarefa (Nível~B de Shannon e Weaver), preservando todos os bits apenas quando o comando exige reconstrução exata e descartando detalhes sem efeito prático em telemetria com tolerância numérica, em áudio ($\text{SNR} \ge 20\text{ dB}$) e em imagem ($\text{PSNR}/\text{SSIM}$). Os bits economizados pelo conhecimento do domínio e pelo contrato entram direto na camada física como taxas polares mais protegidas sem enchimento de bloco fixo e, no ambiente IoRT, a escolha do perfil passa a mirar o desfecho físico da atividade cooperativa (Nível~C). Assim, nas campanhas de texto e JSON sob reconstrução exata, a dimensão semântica está no modelo compartilhado do domínio adaptado a pacotes curtos, enquanto em áudio, imagem, telemetria com tolerância e tarefas com vários agentes o sistema atua diretamente sobre o significado útil e o efeito da mensagem no destino.
+
+% ----------------------------------------------------------
+\section{Modelagem de Canais Sem Fio e Rigor Estatístico}
+% ----------------------------------------------------------
+
+Os experimentos feitos nesta pesquisa usam uma série de canais sintéticos e realistas simulados em computador. Os canais sintéticos cobrem canal limpo, erro binário simétrico (BSC), ruído gaussiano AWGN, rajadas Gilbert-Elliott, apagamentos, perda independente de pacotes e Rayleigh simplificado, os quais isolam cada tipo de erro no enlace de rádio. O trabalho inclui também perfis realistas montados na biblioteca Sionna \cite{Hoydis2022} tendo como base os modelos TDL (\textit{Tapped Delay Line}) da norma 3GPP TR~38.901 \cite{3GPP38901} junto com multipercurso seletivo em frequência, mobilidade com espectro Doppler de Jakes, OFDM com prefixo cíclico e estimação imperfeita com pilotos incluídos no gasto total. Na modulação OFDM (\textit{Orthogonal Frequency-Division Multiplexing}), a largura de banda do rádio é dividida em várias subportadoras estreitas em paralelo com um prefixo cíclico de guarda para absorver ecos de multipercurso, usando símbolos piloto conhecidos para o receptor estimar a distorção do canal. Esses perfis avaliam enlaces celulares 5G NR urbanos sem linha de visada (TDL-C), enlaces Wi-Fi internos com linha de visada (TDL-D) e enlaces IoT sub-GHz com desvanecimento plano Rayleigh quase estático.
+
+As partições de treino, calibração, desenvolvimento e teste final ficam separadas por entidades independentes como dias, estações, locutores ou residências inteiras e impedem vazamento entre os conjuntos. Além disso, o plano dos experimentos fica congelado antes da rodada final e soma todos os custos indiretos de cabeçalhos, pilotos, enchimento e envio inicial do estado compartilhado. A parte estatística usa também o princípio da interseção-união de \citeonline{Berger1982} porque a aprovação de cada bloco exige cumprir ao mesmo tempo não-inferioridade em entrega e limite de uso de canal em todos os canais frente aos competidores. Esse critério testa cada célula ao nível $\alpha$ sem a penalidade de Bonferroni, e a correção pelo número de canais entra apenas na cláusula de união que pede ganho estrito em ao menos um canal com limites binomiais exatos válidos mesmo perto de 100\% de entrega. Para estimar intervalos de confiança pareados sem assumir distribuição normal, o protocolo recorre à reamostragem \textit{bootstrap}, a qual sorteia com reposição milhares de novas amostras a partir dos próprios grupos medidos (como dias, mensagens ou residências inteiras).
+
+% ----------------------------------------------------------
+\section{Internet das Coisas Robóticas e Agentes Heterogêneos}
+% ----------------------------------------------------------
+
+A Internet das Coisas Robóticas (IoRT) amplia o alcance da IoT porque junta sensores distribuídos com robôs móveis, braços manipuladores e processamento local capazes de perceber o ambiente e agir fisicamente nele \cite{Ray2016-qt,Batth2018-oj}. Conforme \citeonline{Ray2016-qt}:
+
+\begin{citacao}
+{[...]} coisas inteligentes podem monitorar eventos periféricos, induzir dados de sensores adquiridos de diversas fontes, usar inteligência de máquina \textit{ad hoc}, local e distribuída para determinar o curso de ação apropriado e então agir para controlar ou disseminar coisas robóticas cientes de posição, estáticas ou dinâmicas, no mundo físico {[...]} \cite[p.~9489, tradução própria]{Ray2016-qt}.
+\end{citacao}
+
+Em cenários de residências assistivas explorados na área \cite{Afanasyev2019-px}, este trabalho organiza a rede em quatro grupos de agentes heterogêneos, os quais trocam uma série de mensagens curtas ao longo do dia. O morador usa um relógio vestível em enlaces de baixa potência para enviar pedidos e receber avisos, enquanto os sensores instalados pela casa informam presença, abertura de portas, temperatura e estado dos eletrodomésticos \cite{Romeo2020-sj}. Os robôs móveis mandam posição, rotas de navegação e objetos detectados no percurso \cite{Kabir2023-ni}, e os braços manipuladores enviam dados de juntas, força aplicada e abertura da garra durante a coleta dos objetos.
+
+Os estudos da área mostram que a confiabilidade do enlace, o atraso na entrega e o entendimento comum dos dados ainda trazem uma série de problemas abertos na IoRT \cite{Afanasyev2019-px,Romeo2020-sj,Rahman2020-op,Villa2021-fz,Zegarra,Krejci2025-ot}. As mensagens de uma mesma tarefa dependem umas das outras porque o pedido feito no relógio dispara a coleta pelo braço manipulador, o deslocamento do robô móvel e a conferência pelos sensores do cômodo. Medir apenas pacotes isolados esconde esse efeito no ambiente físico; por isso, esta pesquisa avalia a conclusão das atividades, a segurança do morador e o gasto de comunicação com apoio de simuladores robóticos integrados ao ROS e ao Gazebo \cite{Takaya2016-da,Flores_Gonzalez2025-lo}.
+
+% ----------------------------------------------------------
+\section{Trabalhos Relacionados e Posicionamento da Pesquisa}
+\label{sec:trabalhos_relacionados}
+% ----------------------------------------------------------
+
+As pesquisas mais conhecidas em comunicação semântica usam redes neurais voltadas para uma única modalidade por vez. O sistema DeepJSCC \cite{Bourtsoulatze2019} usa redes convolucionais (CNN) para levar pixels de imagem direto a símbolos físicos em canais AWGN e Rayleigh lento tendo como referência o JPEG e o JPEG2000. O sistema DeepSC \cite{Xie2021} aplica um \textit{Transformer} em texto sobre canais AWGN e Rayleigh tendo como base Huffman, Brotli e codificação de comprimento fixo de 5 bits com RS e Turbo, além de um JSCC neural, e mede a saída por BLEU e similaridade semântica. Esses modelos diminuem a queda brusca em baixa SNR, mas não checam erros silenciosos aceitos pelo receptor, deixam o tamanho dos pesos da rede fora da conta do canal e não testam o sistema tendo como referência os códigos LDPC e Polar do 5G NR em canais seletivos em frequência com pilotos cobrados.
+
+Os trabalhos voltados para indústria e robótica atuam na camada de aplicação e assumem transporte sem perdas de rádio. O estudo de \citeonline{Yao2024-wu} junta CNN e \textit{Transformer} na Internet Industrial das Coisas (IIoT) para estimar vida útil em máquinas CNC e detectar defeitos em placas de circuito tendo como referência o JPEG, mas não modela enlaces completos de 5G ou Wi-Fi nem coordena vários robôs na mesma atividade. O trabalho de \citeonline{Zegarra} monta um \textit{middleware} independente de ROS para integrar robôs heterogêneos, e \citeonline{Guo2026-wg} juntam o \textit{Model Context Protocol} (MCP) com modelos de linguagem de grande porte (LLM) na borda para fazer desacoplamento semântico. Esses sistemas usam transporte convencional e não medem como falhas na camada física atingem a segurança do morador e o desfecho das atividades cooperativas.
+
+A \autoref{tab:trabalhos_relacionados} mostra a comparação entre esses trabalhos e a proposta construída nesta monografia. Este trabalho trata da ligação entre a codificação semântica determinística sem redes neurais na camada física e a coordenação entre vários agentes na IoRT. Os testes feitos no \autoref{cha:metodologia} avaliam essa abordagem tendo como referência pilhas 5G de produção com o estado compartilhado incluído na conta, verificação contra erros silenciosos por CRC32 e experimentos em tarefas cooperativas e granularidades de redundância.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Comparação entre trabalhos relacionados em comunicação semântica e IoRT e este trabalho}
+\label{tab:trabalhos_relacionados}
+\centering
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.55cm} >{\raggedright\arraybackslash}m{2.3cm} >{\raggedright\arraybackslash}m{2.0cm} >{\raggedright\arraybackslash}m{2.65cm} >{\raggedright\arraybackslash}m{2.15cm} >{\raggedright\arraybackslash}m{2.35cm}}
+\toprule
+\centering \textbf{Trabalho} &
+\centering \textbf{Abordagem} &
+\centering \textbf{Modalidades} &
+\centering \textbf{Canais e linhas de base} &
+\centering \textbf{Integridade e estado} &
+\centering \textbf{IoRT e granularidade} \tabularnewline
+\midrule
+\citeonline{Bourtsoulatze2019} (DeepJSCC) & CNN ponta a ponta (JSCC neural) & Imagem & AWGN e Rayleigh lento; JPEG/JPEG2000 & Sem CRC; pesos não amortizados & Não avalia IoRT nem granularidade \tabularnewline
+\citeonline{Xie2021} (DeepSC) & \textit{Transformer} ponta a ponta & Texto & AWGN e Rayleigh; Huffman, Brotli, 5 bits + RS/Turbo e JSCC neural & Sem controle de erro silencioso; pesos fora da conta & Não avalia IoRT nem granularidade \tabularnewline
+\citeonline{Yao2024-wu} & CNN + \textit{Transformer} (IIoT) & Séries temporais CNC e imagem industrial & Simulação simplificada; JPEG + detector & Sem verificação de erro silencioso & Foco em IIoT; sem multiagentes \tabularnewline
+\citeonline{Zegarra} & \textit{Middleware} IoRT agnóstico a ROS & Mensagens de robôs & Rede local/malha sem camada física degradada & Transporte convencional & Multi-robôs; sem codificação física \tabularnewline
+\citeonline{Guo2026-wg} & MCP + LLM na borda IoRT & Comandos e serviços & Rede de borda sem degradação de rádio & Transporte convencional & Desacoplamento semântico; sem camada física \tabularnewline
+\textbf{Este trabalho (v1 e v2)} & Inteiro-exata (mistura de contextos + Polar CA-SCL) & Texto, JSON, áudio e imagem (dev.) & 35 canais (sintéticos + 5G NR, Wi-Fi, IoT); LDPC/Polar 5G, Conv., RS & CRC32 (0 erro silencioso); estado amortizado & Casa IoRT (Home Assistant + Gazebo) e 5 granularidades \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
+\FloatBarrier

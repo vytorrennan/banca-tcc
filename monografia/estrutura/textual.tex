@@ -1,0 +1,22 @@
+%% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %%
+%% Elementos Textuais (Capítulos)      %%
+%% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %%
+% Numeração de páginas no canto superior direito a 2 cm da borda (ABNT NBR 14724), sem cabeçalho corrente
+\makepagestyle{abntclean}
+\makeoddhead{abntclean}{}{}{\ABNTEXfontereduzida\thepage}
+\makeevenhead{abntclean}{}{}{\ABNTEXfontereduzida\thepage}
+\makeoddfoot{abntclean}{}{}{}
+\makeevenfoot{abntclean}{}{}{}
+\makeheadrule{abntclean}{0pt}{0pt}
+\pagestyle{abntclean}
+% Aplica o mesmo estilo nas páginas de início de capítulo e pós-textuais
+\aliaspagestyle{chapter}{abntclean}
+\aliaspagestyle{plain}{abntclean}
+\aliaspagestyle{cleared}{abntclean}
+\aliaspagestyle{part}{abntclean}
+%% Inclua aqui os capítulos que farão parte do TCC
+\input{capitulos/introducao}
+\input{capitulos/fundamentacao-teorica}
+\input{capitulos/metodologia}
+\input{capitulos/resultados}
+\input{capitulos/conclusao}

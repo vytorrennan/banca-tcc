@@ -1,0 +1,468 @@
+- id: a1_kitchen
+  alias: "A1 presenca kitchen"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_kitchen
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_kitchen}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_kitchen}
+- id: a1_dining_room
+  alias: "A1 presenca dining_room"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_dining_room
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_dining_room}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_dining_room}
+- id: a1_living_room
+  alias: "A1 presenca living_room"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_living_room
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_living_room}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_living_room}
+- id: a1_bedroom
+  alias: "A1 presenca bedroom"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_bedroom
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_bedroom}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_bedroom}
+- id: a1_bathroom_a
+  alias: "A1 presenca bathroom_a"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_bathroom_a
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_bathroom_a}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_bathroom_a}
+- id: a1_bathroom_b
+  alias: "A1 presenca bathroom_b"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_bathroom_b
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_bathroom_b}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_bathroom_b}
+- id: a1_office_a
+  alias: "A1 presenca office_a"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_office_a
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_office_a}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_office_a}
+- id: a1_office_b
+  alias: "A1 presenca office_b"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_office_b
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_office_b}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_office_b}
+- id: a1_hallway
+  alias: "A1 presenca hallway"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_hallway
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_hallway}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_hallway}
+- id: a1_entryway
+  alias: "A1 presenca entryway"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.presenca_entryway
+      to: ["on", "off"]
+  action:
+    - if:
+        - condition: template
+          value_template: "{{ trigger.to_state.state == 'on' }}"
+      then:
+        - service: light.turn_on
+          target: {entity_id: light.atuadores_da_casa_luz_entryway}
+          data:
+            brightness_pct: "{{ 10 if is_state('input_boolean.sleep_mode', 'on') else 100 }}"
+      else:
+        - service: light.turn_off
+          target: {entity_id: light.atuadores_da_casa_luz_entryway}
+- id: a2_sleep_on
+  alias: "A2 modo sono liga"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: [binary_sensor.bedroom_a_bed_occupancy, binary_sensor.bedroom_a_bed_b_occupancy]
+      to: "on"
+  action:
+    - service: input_boolean.turn_on
+      target: {entity_id: input_boolean.sleep_mode}
+- id: a2_sleep_off
+  alias: "A2 modo sono desliga"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.kitchen_area_occupancy
+      to: "on"
+  condition:
+    - condition: state
+      entity_id: input_boolean.sleep_mode
+      state: "on"
+  action:
+    - service: input_boolean.turn_off
+      target: {entity_id: input_boolean.sleep_mode}
+    - service: switch.turn_off
+      target: {entity_id: switch.atuadores_da_casa_siren}
+- id: a3_door
+  alias: "A3 porta principal"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.main_door_door
+      to: "on"
+  action:
+    - service: counter.increment
+      target: {entity_id: counter.door_openings}
+    - if:
+        - condition: state
+          entity_id: input_boolean.sleep_mode
+          state: "on"
+      then:
+        - service: switch.turn_on
+          target: {entity_id: switch.atuadores_da_casa_siren}
+- id: a4_fan_on
+  alias: "A4 exaustor liga"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.kitchen_stove_occupancy
+      to: "on"
+  action:
+    - service: switch.turn_on
+      target: {entity_id: switch.atuadores_da_casa_exhaust_fan}
+- id: a4_fan_off
+  alias: "A4 exaustor desliga"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.kitchen_area_occupancy
+      to: "off"
+  condition:
+    - condition: state
+      entity_id: binary_sensor.kitchen_stove_occupancy
+      state: "off"
+  action:
+    - service: switch.turn_off
+      target: {entity_id: switch.atuadores_da_casa_exhaust_fan}
+- id: a6_fridge
+  alias: "A6 geladeira"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.kitchen_refrigerator_occupancy
+      to: "on"
+  action:
+    - service: counter.increment
+      target: {entity_id: counter.fridge_openings}
+- id: a5_heat_bathroom
+  alias: "A5 termostato bathroom"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: sensor.bathroom_a_temperature_temperature
+  action:
+    - choose:
+        - conditions:
+            - condition: numeric_state
+              entity_id: sensor.bathroom_a_temperature_temperature
+              below: 19
+          sequence:
+            - service: switch.turn_on
+              target: {entity_id: switch.atuadores_da_casa_heater_bathroom}
+        - conditions:
+            - condition: numeric_state
+              entity_id: sensor.bathroom_a_temperature_temperature
+              above: 21
+          sequence:
+            - service: switch.turn_off
+              target: {entity_id: switch.atuadores_da_casa_heater_bathroom}
+- id: a5_heat_kitchen
+  alias: "A5 termostato kitchen"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: state
+      entity_id: sensor.kitchen_temperature_temperature
+  action:
+    - choose:
+        - conditions:
+            - condition: numeric_state
+              entity_id: sensor.kitchen_temperature_temperature
+              below: 19
+          sequence:
+            - service: switch.turn_on
+              target: {entity_id: switch.atuadores_da_casa_heater_kitchen}
+        - conditions:
+            - condition: numeric_state
+              entity_id: sensor.kitchen_temperature_temperature
+              above: 21
+          sequence:
+            - service: switch.turn_off
+              target: {entity_id: switch.atuadores_da_casa_heater_kitchen}
+- id: c1_request
+  alias: "C1 pedido do relogio"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/watch/watch_a
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.event is defined and trigger.payload_json.event == 'request' }}"
+  action:
+    - service: input_text.set_value
+      target: {entity_id: input_text.task_object}
+      data: {value: "{{ trigger.payload_json.object }}"}
+    - service: input_text.set_value
+      target: {entity_id: input_text.task_room}
+      data: {value: "{{ trigger.payload_json.to }}"}
+    - service: input_number.set_value
+      target: {entity_id: input_number.task_id}
+      data: {value: "{{ trigger.payload_json.task_id | int(0) }}"}
+    - service: mqtt.publish
+      data:
+        topic: iort/down/tb1
+        payload: >-
+          {{ {'cmd': 'fetch', 'object': trigger.payload_json.object, 'pickup': {'ingredients': 'kitchen', 'medicine': 'kitchen', 'water': 'kitchen', 'glasses': 'bedroom', 'charger': 'office_a'}.get(trigger.payload_json.object, 'kitchen'), 'task_id': trigger.payload_json.task_id | int(0)} | tojson }}
+- id: c1_pick
+  alias: "C1 robo na coleta"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/robot/tb1
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.state is defined and trigger.payload_json.state == 'at_pickup' and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: mqtt.publish
+      data:
+        topic: iort/down/arm1
+        payload: >-
+          {{ {'cmd': 'pick', 'object': states('input_text.task_object'), 'task_id': states('input_number.task_id') | int} | tojson }}
+- id: c1_deliver
+  alias: "C1 braco pegou"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/arm/arm1
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.state is defined and trigger.payload_json.state == 'grasped' and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: mqtt.publish
+      data:
+        topic: iort/down/tb1
+        payload: >-
+          {{ {'cmd': 'deliver', 'room': states('input_text.task_room'), 'task_id': states('input_number.task_id') | int} | tojson }}
+- id: c1_arm_failed
+  alias: "C1 braco falhou"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/arm/arm1
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.state is defined and trigger.payload_json.state == 'failed' and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: mqtt.publish
+      data:
+        topic: iort/down/tb1
+        payload: >-
+          {{ {'cmd': 'abort', 'task_id': states('input_number.task_id') | int} | tojson }}
+- id: c1_camera
+  alias: "C1 robo chegou"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/robot/tb1
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.state is defined and trigger.payload_json.state == 'arrived' and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: mqtt.publish
+      data:
+        topic: iort/down/cam_{{ states('input_text.task_room') }}
+        payload: >-
+          {{ {'cmd': 'check_person', 'task_id': states('input_number.task_id') | int} | tojson }}
+- id: c1_handover
+  alias: "C1 pessoa confirmada"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/camera/+
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.person is defined and trigger.payload_json.person == true and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: mqtt.publish
+      data:
+        topic: iort/down/tb1
+        payload: >-
+          {{ {'cmd': 'handover', 'task_id': states('input_number.task_id') | int} | tojson }}
+- id: c1_no_person
+  alias: "C1 pessoa ausente"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/camera/+
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.person is defined and trigger.payload_json.person == false and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: mqtt.publish
+      data:
+        topic: iort/down/tb1
+        payload: >-
+          {{ {'cmd': 'abort', 'task_id': states('input_number.task_id') | int} | tojson }}
+- id: c1_done
+  alias: "C1 entrega concluida"
+  mode: queued
+  max: 10000
+  trigger:
+    - platform: mqtt
+      topic: iort/up/robot/tb1
+  condition:
+    - condition: template
+      value_template: "{{ trigger.payload_json.state is defined and trigger.payload_json.state == 'handed_over' and trigger.payload_json.task_id is defined and trigger.payload_json.task_id | int(-1) == states('input_number.task_id') | int(-2) }}"
+  action:
+    - service: counter.increment
+      target: {entity_id: counter.tasks_done}
+    - service: mqtt.publish
+      data:
+        topic: iort/down/watch_a
+        payload: >-
+          {{ {'notify': 'done', 'object': trigger.payload_json.object, 'room': trigger.payload_json.room, 'task_id': trigger.payload_json.task_id | int(0)} | tojson }}

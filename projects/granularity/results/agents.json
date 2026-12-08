@@ -1,0 +1,120 @@
+{
+ "messages": 372,
+ "campo": {
+  "por_tipo": {
+   "down/tb1": {
+    "n": 78,
+    "bits": 4920,
+    "bits_campo": 5007,
+    "uses": 37600.0,
+    "uses_campo": 37920.0
+   },
+   "up/robot": {
+    "n": 152,
+    "bits": 25609,
+    "bits_campo": 22070,
+    "uses": 115520.0,
+    "uses_campo": 106400.0
+   },
+   "down/arm1": {
+    "n": 26,
+    "bits": 1850,
+    "bits_campo": 1790,
+    "uses": 13120.0,
+    "uses_campo": 12000.0
+   },
+   "up/arm": {
+    "n": 26,
+    "bits": 3734,
+    "bits_campo": 2541,
+    "uses": 17600.0,
+    "uses_campo": 14880.0
+   },
+   "down/cam": {
+    "n": 26,
+    "bits": 1702,
+    "bits_campo": 1623,
+    "uses": 12320.0,
+    "uses_campo": 12320.0
+   },
+   "up/camera": {
+    "n": 26,
+    "bits": 4511,
+    "bits_campo": 3582,
+    "uses": 19680.0,
+    "uses_campo": 17120.0
+   },
+   "up/watch": {
+    "n": 26,
+    "bits": 24588,
+    "bits_campo": 24588,
+    "uses": 547278,
+    "uses_campo": 547278
+   },
+   "down/watch": {
+    "n": 12,
+    "bits": 7441,
+    "bits_campo": 5373,
+    "uses": 163058,
+    "uses_campo": 119972
+   }
+  },
+  "total": {
+   "n": 372,
+   "bits": 74355,
+   "bits_campo": 66574,
+   "uses": 926176.0,
+   "uses_campo": 867890.0
+  }
+ },
+ "atividade": {
+  "navigating": 74,
+  "mensagens": 372,
+  "uses_navigating": 54240.0,
+  "uses_total": 926176.0
+ },
+ "evento": {
+  "extremo/convencional": {
+   "p_camera": 1.0,
+   "p_sensor": 0.9226262849563391,
+   "p_either": 1.0,
+   "uses_camera": 8711.111111111111,
+   "checks": 54
+  },
+  "extremo/v2": {
+   "p_camera": 0.9674818597151303,
+   "p_sensor": 0.9773405548800708,
+   "p_either": 0.9992631569848128,
+   "uses_camera": 3493.7704918032787,
+   "checks": 61
+  },
+  "moderado/convencional": {
+   "p_camera": 1.0,
+   "p_sensor": 0.9909362219520284,
+   "p_either": 1.0,
+   "uses_camera": 5368.275862068966,
+   "checks": 58
+  },
+  "moderado/v2": {
+   "p_camera": 1.0,
+   "p_sensor": 0.9920415607383664,
+   "p_either": 1.0,
+   "uses_camera": 1920.0,
+   "checks": 54
+  },
+  "severo/convencional": {
+   "p_camera": 1.0,
+   "p_sensor": 0.984414723112634,
+   "p_either": 1.0,
+   "uses_camera": 8743.225806451614,
+   "checks": 62
+  },
+  "severo/v2": {
+   "p_camera": 1.0,
+   "p_sensor": 0.9973471869127888,
+   "p_either": 1.0,
+   "uses_camera": 3509.6774193548385,
+   "checks": 62
+  }
+ }
+}

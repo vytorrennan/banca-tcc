@@ -1,0 +1,647 @@
+% ----------------------------------------------------------
+% Resultados e Discussão
+% ----------------------------------------------------------
+\chapter{RESULTADOS E DISCUSSÃO} \label{cha:resultados}
+
+Os resultados acompanham as quatro etapas experimentais descritas no capítulo anterior: a evolução da pilha convencional até a v1 e a v2 (\autoref{sec:res_evolucao}), a comparação da v2 com métodos tradicionais em dados reais junto com o custo computacional (\autoref{sec:res_tradicionais}), os testes de atividades cooperativas no ambiente IoRT (\autoref{sec:res_iort}) e o estudo sobre a granularidade da redundância (\autoref{sec:res_granularidade}).
+
+% ----------------------------------------------------------
+\section{Evolução Experimental dos Métodos Próprios}
+\label{sec:res_evolucao}
+% ----------------------------------------------------------
+
+\subsection{Primeira Geração (v1) e Caracterização dos Códigos de Canal}
+
+Os testes exploratórios iniciais da v1 cobriram 6 domínios JSON sintéticos em 14 canais com meta de acurácia semântica $\ge 95\%$ e erro abaixo de 0,5\% da amplitude para números contínuos. A v1 cumpriu a meta nas 84 condições do modo natural com média de 99,24\% e mínimo de 96,2\% contra 48,97\% do $\text{RS}(255,191)$ e também nas 84 condições em orçamento igualado de símbolos BPSK chegando à média de 99,88\% com vitória ou empate em 82 dos 84 pares. A \autoref{tab:res_v1_canais} apresenta os números do modo natural.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Acurácia semântica média (\%) da v1 frente ao RS(255,191) no modo natural (6 domínios JSON sintéticos)}
+\label{tab:res_v1_canais}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.8cm} m{1.7cm} m{1.7cm} m{0.3cm} >{\raggedright\arraybackslash}m{2.9cm} m{1.7cm} m{1.7cm}}
+\toprule
+\centering \textbf{Canal} &
+\centering \textbf{v1 (\%)} &
+\centering \textbf{RS (\%)} &
+&
+\centering \textbf{Canal} &
+\centering \textbf{v1 (\%)} &
+\centering \textbf{RS (\%)} \tabularnewline
+\midrule
+AWGN (8~dB) & \centering 100,0 & \centering 100,0 & & Rajada & \centering 98,3 & \centering 56,9 \tabularnewline
+AWGN (6~dB) & \centering 100,0 & \centering 100,0 & & Apagamento (5\%) & \centering 99,7 & \centering 26,8 \tabularnewline
+BSC (0,001) & \centering 100,0 & \centering 100,0 & & BSC (0,02) & \centering 98,2 & \centering 8,5 \tabularnewline
+BSC (0,005) & \centering 99,8 & \centering 100,0 & & AWGN (2~dB) & \centering 98,0 & \centering 0,0 \tabularnewline
+BSC (0,01) & \centering 99,3 & \centering 99,9 & & AWGN (0~dB) & \centering 98,0 & \centering 0,0 \tabularnewline
+AWGN (4~dB) & \centering 100,0 & \centering 93,6 & & BSC (0,05) & \centering 99,5 & \centering 0,0 \tabularnewline
+ & & & & Apagamento (10\%) & \centering 98,9 & \centering 0,0 \tabularnewline
+ & & & & Apagamento (20\%) & \centering 99,5 & \centering 0,0 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
+
+Esses dados confirmam que a v1 evitou o efeito penhasco nessa etapa. O código RS caiu para 0\% em 30 das 84 condições naturais (AWGN 0 e 2~dB, BSC 0,05 e apagamentos de 10\% e 20\%), mas a v1 ficou entre 96,2\% e 100,0\% diminuindo mensagens típicas de 1.168 para 398 bits com redução média de 2,08 vezes em símbolos BPSK para $R=3$. Além disso, no canal BSC 0,05 com $R=7$, a v1 gastou até 1,39 vez mais símbolos do que o RS.
+
+O estudo incluiu também a medição de quatro famílias clássicas sobre AWGN BPSK (\autoref{fig:ber_bler_v1}) para comparar a v1 frente a códigos mais atuais. O $\text{RS}(255,191)$ atingiu $\text{BLER} \approx 10^{-2}$ apenas em 4,25~dB, ao passo que os códigos de taxa $1/2$ alcançaram esse ponto muito antes, com Polar $(256,128+8)$ em 2,75~dB, Convolucional $(2,1,7)$ em 0,75~dB e QC-LDPC $(576,290)$ em 0,25~dB. Esse comportamento mostrou que a repetição simples junto com quantização com perda não escalava bem e levou à construção da v2 combinando compressão semântica exata por contrato com códigos polares modernos e casamento exato de taxa.
+
+\begin{figure}[htb]
+    \caption{\label{fig:ber_bler_v1}Curvas de taxa de erro de bit (BER) e de bloco (BLER) de quatro códigos de canal clássicos em AWGN sobre BPSK}
+    \centering
+    \includegraphics[width=0.96\linewidth]{imagens/fig-ber-bler.pdf}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+% ----------------------------------------------------------
+\subsection{Amadurecimento da Segunda Geração (v2)}
+\label{sec:res_evolucao_v2}
+% ----------------------------------------------------------
+
+Os testes da v2 no protocolo padronizado revelaram falhas pontuais no decodificador e na regra de calibração que foram corrigidas em rodadas seguidas. Todas as campanhas que gastaram um conjunto final estão registradas neste trabalho e a \autoref{tab:tentativas_texto} mostra as quatro tentativas disjuntas feitas na trilha de texto SMS.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Evolução das quatro campanhas oficiais da v2 na trilha de texto SMS}
+\label{tab:tentativas_texto}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{m{0.9cm} >{\raggedright\arraybackslash}m{1.9cm} >{\raggedright\arraybackslash}m{3.7cm} >{\raggedright\arraybackslash}m{2.1cm} >{\raggedright\arraybackslash}m{5.5cm}}
+\toprule
+\centering \textbf{Tent.} &
+\centering \textbf{Final} &
+\centering \textbf{Regra de seleção e CRC} &
+\centering \textbf{Robustez} &
+\centering \textbf{Diagnóstico técnico} \tabularnewline
+\midrule
+\centering 1 & 542 msgs & Menor custo na meta (CRC16) & Reprovada & Perfis no limite da meta falharam por pequena margem em celular e Wi-Fi. \tabularnewline
+\centering 2 & 999 msgs & Casada por tamanho, empate no mais barato (CRC16) & 9 / 12 & Falha única em celular rápido 20~dB (sessão 100); 412 erros silenciosos em 822 mil rejeições. \tabularnewline
+\centering 3 & 1.001 msgs & Casada por tamanho, empate no mais robusto (CRC16) & 0 / 12 & Não-inferior em 100\% das células, mas estourou teto de tamanho em 88 células; 467 erros silenciosos. \tabularnewline
+\centering 4 & 1.000 msgs & Casada por tamanho com folga de segurança (CRC32) & \textbf{12 / 12} & Não-inferior nos 35 canais; superior em 8--13 canais/bloco; \textbf{0 erro silencioso} em 325 mil ensaios. \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
+
+Essas campanhas levaram a três ajustes importantes no código da v2. A primeira correção eliminou os erros silenciosos na decodificação por lista: na tentativa~3, a checagem de CRC16 sobre todos os $L=32$ caminhos do CA-SCL multiplicou a chance de falso positivo por $L$ ($32 \times 2^{-16} \approx 4{,}88 \times 10^{-4}$, explicando 85\% dos 467 erros silenciosos em 818.562 rejeições) e a inicialização em zero aceitava palavras apagadas. A mudança para CRC32 com inicialização em bits~1 e inversão final zerou os erros silenciosos nas rodadas seguintes, somando mais de 2 milhões de ensaios em texto, Pequim e GHCN-Daily. A segunda correção incluiu uma folga de segurança na calibração por tamanho porque desempatar pelo perfil mais barato na tentativa~2 derrubava a entrega em alta mobilidade e desempatar pelo mais protegido na tentativa~3 encostava no teto do competidor e reprovava em tamanho por ruído amostral. Deixar essa folga na tentativa~4 aprovou todos os 12 blocos com limite inferior de economia $\ge +0{,}4\%$ e mediana de $+8{,}5\%$. Por fim, duas rodadas iniciais em UCI Household Power (ambas gastas, com a segunda aprovando 2 de 12 blocos) mostraram que pacotes de 70 a 110 bits têm alta variância em poucos símbolos OFDM sob uma única semente de calibração. Voltar ao JSON compacto para esquemas inéditos, baixar o cabeçalho vazio de 74 para 20~\textit{bytes} e usar duas sementes na calibração levaram o sistema a aprovar 12 de 12 blocos nas campanhas estruturadas seguintes.
+
+% ----------------------------------------------------------
+\subsection{Comparação Direta entre v1 e v2 no Protocolo Padronizado}
+\label{sec:res_v1_vs_v2}
+% ----------------------------------------------------------
+
+Na comparação direta sobre o conjunto de desenvolvimento da GHCN-Daily envolvendo 758 células em 35 canais com contrato JSON exato (1,62 milhão de tentativas da v1 contra 3,71 milhões da v2 e 3,98 milhões dos convencionais), a v2 atingiu 99\% de entrega em 31 de 35 canais contra 30 da v1 e 27 do melhor sistema convencional. Na parte de integridade, a v1 aceitou 438 erros silenciosos ($2{,}7 \times 10^{-4}$ por tentativa) enquanto a v2 e os convencionais registraram zero.
+
+A diferença maior aparece no número de usos de canal (\autoref{fig:v1_v2_evolucao} e \autoref{tab:v1v2_canais}). Nos canais em que ambos atingiram 99\%, a v1 custou na mediana 25,4 vezes mais que a v2 em envio único, 7,5 vezes em sessão de 100 mensagens e \textbf{9,1 vezes na sessão implantada de 10.000 mensagens}, ficando ainda 1,81 vez mais cara que o melhor sistema convencional.
+
+\begin{figure}[htb]
+    \caption{\label{fig:v1_v2_evolucao}Usos médios de canal por mensagem (escala logarítmica) do melhor sistema convencional, da v1 e da v2 na GHCN-Daily (desenvolvimento, sessão 10.000) em canais com entrega $\ge 99\%$}
+    \centering
+    \includegraphics[width=0.95\textwidth]{imagens/fig-v1-v2-evolucao.pdf}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Comparação direta em canais representativos da GHCN-Daily (dev., sessão 10.000): entrega (\%) / usos médios}
+\label{tab:v1v2_canais}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.2cm} m{1.7cm} m{2.3cm} m{2.4cm} m{1.3cm} m{2.3cm}}
+\toprule
+\centering \textbf{Canal} &
+\centering \textbf{Melhor conv.} &
+\centering \textbf{Convencional} &
+\centering \textbf{v1} &
+\centering \textbf{v1 $R/m$} &
+\centering \textbf{v2} \tabularnewline
+\midrule
+Limpo & \centering Polar 5G & \centering 100,0 / 177 & \centering 100,0 / 107 & \centering 1 / 8 & \centering 100,0 / 35 \tabularnewline
+AWGN (0~dB) & \centering Polar 5G & \centering 100,0 / 1.030 & \centering 100,0 / 3.769 & \centering 10 / 1 & \centering 99,5 / 182 \tabularnewline
+AWGN ($-6$~dB) & \centering Polar 5G & \centering 99,2 / 3.085 & \centering 99,9 / 18.047 & \centering 48 / 1 & \centering 99,9 / 502 \tabularnewline
+Perda (10\%) & \centering LDPC 5G & \centering 90,1 / 684 & \centering 90,1 / 763 & \centering 2 / 1 & \centering 99,2 / 311 \tabularnewline
+Rayleigh (8~dB) & \centering LDPC 5G & \centering 98,7 / 9.253 & \centering 99,1 / 18.107 & \centering 48 / 2 & \centering 99,9 / 343 \tabularnewline
+Celular (5~dB) & \centering LDPC 5G & \centering 99,9 / 10.632 & \centering 99,1 / 10.497 & \centering 24 / 1 & \centering 99,2 / 1.123 \tabularnewline
+Celular (0~dB) & \centering LDPC 5G & \centering 90,0 / 10.632 & \centering 99,9 / 27.840 & \centering 64 / 1 & \centering 99,6 / 15.345 \tabularnewline
+Wi-Fi (5~dB) & \centering LDPC 5G & \centering 99,5 / 2.248 & \centering 99,2 / 4.341 & \centering 8 / 1 & \centering 99,7 / 541 \tabularnewline
+IoT (20~dB) & \centering Polar 5G & \centering 99,2 / 2.148 & \centering 99,5 / 3.929 & \centering 10 / 1 & \centering 99,2 / 193 \tabularnewline
+IoT (5~dB) & \centering LDPC 5G & \centering 92,6 / 9.602 & \centering 99,1 / 25.063 & \centering 64 / 1 & \centering 98,5 / 13.773 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: estado amortizado em 10.000 mensagens; $R$ é o fator de repetição e $m$ os bits por símbolo da v1.}
+\end{table}
+
+Esse ganho da v2 vem de três pontos diretos. A mistura de contextos comprime um registro de 111~\textit{bytes} para 35 usos no canal limpo contra 107 da v1. Além disso, sob ruído forte a repetição simples da v1 cresce rápido e precisa de $R=48$ a $64$ chegando a 27,8 mil usos, sendo esse o único motivo pelo qual ela supera o convencional em celular 0~dB e IoT 5~dB. Sob perda de pacotes, a v1 em bloco único cai junto com o convencional para 90,1\%, mas o espalhamento entre blocos da v2 mantém 99,2\% sem nenhum erro silencioso.
+\FloatBarrier
+
+% ----------------------------------------------------------
+\section{Comparação com Métodos Tradicionais em Canais Sintéticos e Realistas}
+\label{sec:res_tradicionais}
+% ----------------------------------------------------------
+
+Esta seção apresenta as campanhas finais da v2 comparadas às quatro famílias convencionais de produção (LDPC 5G, Polar 5G, Convolucional e Reed-Solomon). As tabelas mostram o confronto frente ao competidor físico mais forte (LDPC 5G) na sessão de 10.000 mensagens trazendo o perfil casado por tamanho (\textbf{v2 Rob.}) e o perfil mais barato na meta (\textbf{v2 Custo}) nos canais principais dentre os 35 avaliados.
+
+\subsection{Modalidade de Texto (UCI SMS, Tentativa 4)}
+\label{sec:res_texto}
+
+A rodada com 1.000 mensagens SMS inéditas sob custódia externa e CRC32 mostrou que a versão v2 foi aprovada na declaração de robustez em \textbf{12 de 12 blocos} sem nenhum erro silencioso em 325.000 ensaios e com pior limite inferior de entrega igual a $-0{,}0056$ (acima da margem $-0{,}02$). Além disso, ela superou estatisticamente o RS em 13 canais por bloco, o Convolucional em 12, o Polar 5G em 11 e o LDPC 5G em 8, vencendo todos os competidores em celular 0~dB, Rayleigh 8~dB, IoT de 5 a $-10$~dB e perdas de 2\% e 10\%. A declaração de custo passou ainda em 252 de 420 comparações (\autoref{tab:res_texto}).
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Resultados em texto SMS (tent.~4, canais representativos, sessão 10.000): LDPC 5G versus v2}
+\label{tab:res_texto}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.4cm} m{1.8cm} m{1.8cm} m{1.8cm} m{1.8cm} m{2.8cm}}
+\toprule
+\centering \textbf{Canal} &
+\centering \textbf{LDPC Entr. (\%)} &
+\centering \textbf{LDPC Usos} &
+\centering \textbf{v2 Rob. (\%)} &
+\centering \textbf{v2 Rob. Usos} &
+\centering \textbf{v2 Custo Entr. / Usos} \tabularnewline
+\midrule
+Limpo & \centering 100,00 & \centering 245,9 & \centering 100,00 & \centering 236,2 & \centering 100,00\% / 84,3 \tabularnewline
+AWGN (0~dB) & \centering 99,90 & \centering 1.463,8 & \centering 100,00 & \centering 1.235,4 & \centering 99,90\% / 393,5 \tabularnewline
+AWGN ($-6$~dB) & \centering 100,00 & \centering 6.408,2 & \centering 100,00 & \centering 4.941,7 & \centering 99,90\% / 1.179,4 \tabularnewline
+Rajada & \centering 100,00 & \centering 2.136,1 & \centering 100,00 & \centering 1.887,0 & \centering 99,80\% / 590,0 \tabularnewline
+Perda (10\%) & \centering 88,10 & \centering 1.068,0 & \centering \textbf{100,00*} & \centering 3.953,1$^{\dagger}$ & \centering 99,80\% / 710,1 \tabularnewline
+Rayleigh (8~dB) & \centering 98,00 & \centering 9.645,7 & \centering \textbf{100,00*} & \centering 4.081,1 & \centering 99,40\% / 600,8 \tabularnewline
+Celular (5~dB) & \centering 99,90 & \centering 11.088,7 & \centering 100,00 & \centering 9.237,3 & \centering 99,40\% / 2.279,2 \tabularnewline
+Celular (0~dB) & \centering 88,80 & \centering 11.088,7 & \centering \textbf{98,40*} & \centering 7.034,1 & \centering 98,10\% / 5.553,5 \tabularnewline
+Wi-Fi (5~dB) & \centering 98,90 & \centering 3.202,1 & \centering 100,00 & \centering 2.937,9 & \centering 99,60\% / 992,0 \tabularnewline
+IoT (5~dB) & \centering 91,70 & \centering 10.014,9 & \centering \textbf{95,50*} & \centering 4.923,8 & \centering 95,50\% / 4.923,8 \tabularnewline
+IoT (0~dB) & \centering 72,20 & \centering 10.014,9 & \centering \textbf{88,20*} & \centering 10.407,2$^{\dagger}$ & \centering 87,50\% / 7.352,4 \tabularnewline
+IoT ($-5$~dB) & \centering 35,30 & \centering 10.014,9 & \centering \textbf{61,70*} & \centering 6.263,2 & \centering 62,10\% / 4.923,8 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: (*) superioridade estatística na declaração de robustez; ($\dagger$) competidor não atingiu 99\% em nenhum perfil, aplicando-se o teto do maior perfil oferecido a ele.}
+\end{table}
+
+Esses números mostram dois comportamentos diferentes nos canais avaliados. O perfil de custo da v2 iguala a entrega do LDPC 5G em canais sem perda de bloco e com SNR moderada ou alta cortando de 65\% a 81\% dos usos de canal, e sob perdas ou desvanecimento forte essa folga mantém o enlace funcionando com 100\% contra 88,1\% em perda de 10\%, 98,4\% contra 88,8\% em celular 0~dB e 61,7\% contra 35,3\% em IoT $-5$~dB, chegando ainda a 22,4\% contra 1,9\% em IoT $-10$~dB. Como registro de auditoria, vale anotar que apesar de os 1.000 grupos finais serem disjuntos do treino da tentativa~4, eles haviam entrado em treinos de tentativas anteriores (com 4 quase-duplicatas normalizadas e 37 mensagens compartilhando sequências de 8 palavras de \textit{spam}), motivo pelo qual a base UCI SMS foi encerrada.
+
+\subsection{Modalidade de Dados Estruturados (Pequim e GHCN-Daily)}
+\label{sec:res_estruturado}
+
+Três campanhas finais avaliaram dados reais de telemetria ambiental. A campanha de \textbf{Pequim} (584 dias finais ainda com CRC16 e sem custódia) aprovou a v2 em \textbf{12 de 12 blocos} vencendo em 6 a 11 canais por bloco, reduzindo o uso de canal de 84\% a 94\% na sessão implantada e mantendo economia até em envio único ($\ge 16\%$ a 62\% em limpo, AWGN e BSC). Além disso, uma validação de desenvolvimento com CRC32 sobre 219 dias não registrou nenhum erro silencioso em 307.506 rejeições.
+
+A primeira rodada da base \textbf{NOAA GHCN-Daily} com CRC32 e custódia externa (2000--2024 com 1.264 células) passou em 11 de 12 blocos e falhou em exatamente 1 de 420 células (Convolucional em Wi-Fi 15~dB na sessão 100). Como todos os registros de calibração couberam em um quadro OFDM de 1.280 usos com variância zero, o guarda do avaliador reservou folga nula, e 3 registros finais que precisaram de um segundo quadro derrubaram o limite inferior de economia para $-0{,}0046\%$ mesmo com entrega de 100\% contra 99,21\% e zero erros silenciosos em 530.880 ensaios.
+
+A rodada seguinte sobre o período disjunto de \textbf{1975--1999} (1.340 células sob custódia) feita depois do ajuste do guarda para quadros discretos aprovou \textbf{12 de 12 blocos} de robustez sem nenhuma derrota em entrega (pior limite $-0{,}0085$) nem em tamanho (menor limite $+0{,}19\%$ e mediana $+5{,}4\%$). Essa campanha teve zero erros silenciosos em 562.800 ensaios e passou na declaração de custo em 332 de 420 comparações (\autoref{fig:v2_vs_ldpc} e \autoref{tab:res_ghcn}). Em canais estáveis, a economia variou de 50\% em Wi-Fi 25~dB até 92\% em Rayleigh 16~dB e nos canais IoT piores a v2 ficou acima do LDPC 5G mesmo com ambos abaixo de 99\%. Esses achados valem para a rede meteorológica da NOAA e não devem ser estendidos para outras bases sem novos testes.
+
+\begin{figure}[htb]
+    \caption{\label{fig:v2_vs_ldpc}Comparação entre LDPC 5G e v2 na campanha final GHCN-Daily 1975--1999 (sessão 10.000): (a) economia de usos de canal em SNR moderada ou alta; (b) sobrevivência de entrega sob perda de pacotes e desvanecimento severo}
+    \centering
+    \includegraphics[width=0.96\textwidth]{imagens/fig-v2-vs-ldpc.pdf}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Resultados em GHCN-Daily 1975--1999 (1.340 células, canais representativos, sessão 10.000): LDPC 5G versus v2}
+\label{tab:res_ghcn}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.4cm} m{1.8cm} m{1.8cm} m{1.8cm} m{1.8cm} m{2.8cm}}
+\toprule
+\centering \textbf{Canal} &
+\centering \textbf{LDPC Entr. (\%)} &
+\centering \textbf{LDPC Usos} &
+\centering \textbf{v2 Rob. (\%)} &
+\centering \textbf{v2 Rob. Usos} &
+\centering \textbf{v2 Custo Entr. / Usos} \tabularnewline
+\midrule
+Limpo & \centering 100,00 & \centering 172,8 & \centering 100,00 & \centering 156,9 & \centering 100,00\% / 31,4 \tabularnewline
+AWGN (0~dB) & \centering 100,00 & \centering 1.028,6 & \centering 100,00 & \centering 947,5 & \centering 99,63\% / 182,8 \tabularnewline
+AWGN ($-6$~dB) & \centering 100,00 & \centering 4.628,6 & \centering 100,00 & \centering 3.974,4 & \centering 99,40\% / 473,7 \tabularnewline
+Perda (10\%) & \centering 90,15 & \centering 684,0 & \centering \textbf{100,00*} & \centering 5.299,2$^{\dagger}$ & \centering 99,78\% / 437,9 \tabularnewline
+Rayleigh (8~dB) & \centering 98,28 & \centering 9.248,0 & \centering \textbf{100,00*} & \centering 5.427,2 & \centering 100,00\% / 318,5 \tabularnewline
+Celular (5~dB) & \centering 99,70 & \centering 10.631,5 & \centering 100,00 & \centering 9.282,9 & \centering 99,85\% / 1.381,3 \tabularnewline
+Celular (0~dB) & \centering 89,55 & \centering 10.631,5 & \centering \textbf{98,43*} & \centering 3.239,6 & \centering 99,48\% / 15.378,2 \tabularnewline
+Wi-Fi (5~dB) & \centering 99,78 & \centering 4.320,0 & \centering 100,00 & \centering 3.938,0 & \centering 99,85\% / 603,2 \tabularnewline
+IoT (5~dB) & \centering 91,04 & \centering 9.602,0 & \centering \textbf{95,45*} & \centering 2.833,7 & \centering 97,46\% / 13.803,0 \tabularnewline
+IoT (0~dB) & \centering 74,40 & \centering 9.602,0 & \centering \textbf{88,21*} & \centering 2.283,8 & \centering 87,99\% / 13.803,0 \tabularnewline
+IoT ($-5$~dB) & \centering 34,93 & \centering 9.602,0 & \centering \textbf{65,30*} & \centering 1.976,8 & \centering 65,30\% / 1.976,8 \tabularnewline
+IoT ($-10$~dB) & \centering 3,36 & \centering 9.602,0 & \centering \textbf{27,24*} & \centering 2.283,8 & \centering 27,24\% / 2.283,8 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: mesmas convenções da \autoref{tab:res_texto}; em canais severos (como Celular 0~dB e IoT 5 e 0~dB), v2 Rob. respeita o limite de custo do competidor, enquanto v2 Custo seleciona o perfil mais econômico para atingir 99\% ou maximizar entrega fora desse teto.}
+\end{table}
+
+\subsection{Modalidade de Áudio (Speech Commands v0.02)}
+\label{sec:res_audio}
+
+A primeira rodada de áudio chamada v0.01 foi descartada na auditoria porque os competidores usavam apenas Opus 64~kbps e falhavam no contrato de $\text{SNR} \ge 20\text{ dB}$ mesmo sem ruído (89,5\%). A campanha definitiva na base Speech Commands v0.02 incluiu FLAC em todas as pilhas convencionais sobre 764 locutores inéditos sob custódia e levou os competidores para 100\% no canal limpo e em 90 de 99 comparações. Essa trilha de áudio comparou as três famílias usadas em mídia (LDPC 5G, Convolucional e Reed-Solomon) nos três tamanhos de sessão, somando 9 blocos de robustez e 99 comparações em 11 canais porque o Polar 5G ficou restrito a blocos curtos de texto e telemetria (\autoref{cha:metodologia}).
+
+Mesmo tendo o FLAC como referência, a v2 foi aprovada em \textbf{9 de 9 blocos} de robustez com economia mínima de $+17\%$ e mediana de $+68\%$. Além disso, ela não teve nenhum erro silencioso em 19.100 ensaios e passou na declaração de custo em 80 de 99 comparações (\autoref{tab:res_audio}). A escolha do passo de quantização MDCT por clipe para cumprir $\text{SNR} \ge 20\text{ dB}$ fez a v2 cortar 96,4\% dos usos no canal limpo e sustentar 99\% até celular 5~dB, sendo o único sistema a chegar nesse ponto porque os competidores pararam em 15~dB e caíram sob perda de 2\%, Rayleigh 8~dB e IoT 10~dB. Esse resultado carrega ainda um detalhe importante do contrato usado: o Opus 64~kbps prioriza a audição humana e não a forma de onda exata, levando as pilhas convencionais a recorrer ao FLAC sem perdas contra um quantizador MDCT com perdas calibrado direto para $\text{SNR} \ge 20\text{ dB}$.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Resultados em áudio Speech Commands v0.02 (764 locutores, sessão 10.000): LDPC 5G (Opus+FLAC) versus v2}
+\label{tab:res_audio}
+\centering
+\renewcommand{\arraystretch}{1.00}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.55cm} >{\raggedright\arraybackslash}m{1.35cm} m{1.6cm} m{1.75cm} m{1.65cm} m{1.75cm} m{2.95cm}}
+\toprule
+\centering \textbf{Canal} &
+\centering \textbf{Tipo} &
+\centering \textbf{LDPC (\%)} &
+\centering \textbf{LDPC Usos} &
+\centering \textbf{v2 Rob. (\%)} &
+\centering \textbf{v2 Rob. Usos} &
+\centering \textbf{v2 Custo Entr. / Usos} \tabularnewline
+\midrule
+Limpo & Sintético & \centering 100,00 & \centering 35.966,0 & \centering 100,00 & \centering 23.755,2 & \centering 100,00\% / 1.312,7 \tabularnewline
+AWGN (12~dB) & Sintético & \centering 100,00 & \centering 71.931,9 & \centering 100,00 & \centering 47.999,7 & \centering 100,00\% / 2.624,5 \tabularnewline
+AWGN (4~dB) & Sintético & \centering 100,00 & \centering 143.653,5 & \centering 100,00 & \centering 97.966,7 & \centering 100,00\% / 5.904,1 \tabularnewline
+AWGN ($-3$~dB) & Sintético & \centering 100,00 & \centering 323.062,6 & \centering 100,00 & \centering 97.966,7 & \centering 100,00\% / 14.201,3 \tabularnewline
+Rajada & Sintético & \centering 100,00 & \centering 323.062,6 & \centering 100,00 & \centering 97.966,7 & \centering 99,35\% / 7.874,0 \tabularnewline
+Perda (2\%) & Sintético & \centering 26,96 & \centering 64.948,9 & \centering \textbf{100,00*} & \centering 38.244,2 & \centering 100,00\% / 9.454,2 \tabularnewline
+Rayleigh (8~dB) & Sintético & \centering 26,57 & \centering 586.570,1 & \centering \textbf{100,00*} & \centering 38.372,2 & \centering 99,74\% / 14.330,8 \tabularnewline
+Celular (15~dB) & Realista & \centering 99,48 & \centering 388.886,6 & \centering 100,00 & \centering 112.997,9 & \centering 99,87\% / 9.183,7 \tabularnewline
+Celular (5~dB) & Realista & \centering 83,64 & \centering 674.322,2 & \centering \textbf{100,00*} & \centering 112.997,9 & \centering 99,74\% / 33.025,0 \tabularnewline
+Wi-Fi (10~dB) & Realista & \centering 99,48 & \centering 235.566,5 & \centering 100,00 & \centering 136.223,0 & \centering 100,00\% / 11.104,1 \tabularnewline
+IoT (10~dB) & Realista & \centering 43,19 & \centering 609.023,2 & \centering \textbf{100,00*} & \centering 102.051,9 & \centering 99,61\% / 50.003,0 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: (*) superioridade estatística na declaração de robustez.}
+\end{table}
+
+\subsection{Modalidade de Imagem (COCO 2017) e Limite Computacional}
+\label{sec:res_imagem}
+
+Nos testes de desenvolvimento de imagem ($320 \times 240$ com meta de $\text{PSNR} \ge 30\text{ dB}$ e $\text{SSIM} \ge 0{,}95$), a busca por contrato da v2 gerou arquivos médios de 16,9~KB contra 112,8~KB do WebP sem perdas (queda de 85\%) e atendeu ao contrato nas 60 fotografias avaliadas. Como nenhuma configuração fixa com perdas dos competidores atingiu 99\% das imagens, o WebP e o JPEG recuaram para o modo sem perdas de 2,5 a 3,6~Mbits. Em servidores AMD EPYC 7B12 com 8 vCPUs, decodificar LDPC 5G na taxa $1/3$ levou de 53 a 87~s por imagem contra 0,7 a 1,9~s na v2, o que daria cerca de 24.000 horas-núcleo. Mesmo com o protocolo reduzido em meia resolução selado para 1.000 fotos sob custódia, a execução final ficou inviável em CPU comum e continua em aberto.
+
+\subsection{Síntese das Campanhas e Custo Computacional}
+\label{sec:res_sintese_tradicional}
+
+A \autoref{tab:sintese_campanhas} reúne o resumo das seis campanhas oficiais. Nas trilhas concluídas, a v2 economizou de 50\% a 96\% dos usos de canal em enlaces benignos e manteve a entrega funcionando sob desvanecimento e perdas. Todos os canais usados nos testes são simulados.
+
+O avaliador registrou também o tempo de CPU em Linux x86\_64 sem GPU nas três campanhas finais sob custódia (\autoref{tab:custo_computacional}). Na base GHCN-Daily, a v2 teve mediana total de 10,1~ms por mensagem e rodou quase sete vezes mais rápido do que o LDPC 5G (67,9~ms) e o Polar 5G (74,3~ms). Em SMS e áudio, ela continuou de duas a três vezes mais rápida do que o LDPC 5G. Na parte de memória, o estado serializado enviado no enlace vai de 20~\textit{bytes} até 32,7~KB, mas o protótipo em C com as tabelas padrão (\texttt{table\_bits=20} e \texttt{match\_bits=18}) aloca cerca de 65,8~MiB de RAM para tabelas de contexto e SSE, chegando a 195,6~MiB com cópia de segurança e registro de desfazimento. Assim, a v2 consegue rodar em tempo real em CPU comum sem GPU, mas portar esse código para microcontroladores com poucos quilobytes de RAM vai exigir tabelas mais compactas.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Síntese consolidada das campanhas oficiais da v2 no avaliador padronizado}
+\label{tab:sintese_campanhas}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.9cm} m{1.4cm} m{1.5cm} m{2.1cm} m{1.4cm} >{\raggedright\arraybackslash}m{4.6cm}}
+\toprule
+\centering \textbf{Campanha} &
+\centering \textbf{Grupos} &
+\centering \textbf{Robustez} &
+\centering \textbf{Erros sil.} &
+\centering \textbf{Custódia} &
+\centering \textbf{Situação} \tabularnewline
+\midrule
+Texto SMS (tent.~4, CRC32) & \centering 1.000 & \centering \textbf{12 / 12} & \centering 0 / 325 mil & \centering Sim & Aprovada em todos os blocos \tabularnewline
+Áudio v0.02 (Opus+FLAC) & \centering 764 & \centering \textbf{9 / 9} & \centering 0 / 19,1 mil & \centering Sim & Aprovada em todos os blocos \tabularnewline
+Estrut. Pequim (CRC16) & \centering 584 & \centering \textbf{12 / 12} & \centering n/a$^{\dagger}$ & \centering Não & Sem custódia; 0 erros no dev. CRC32 \tabularnewline
+Estrut. GHCN 2000--2024 & \centering 1.264 & \centering 11 / 12 & \centering 0 / 530,9 mil & \centering Sim & Reprovada em 1/420 (tamanho); gasta \tabularnewline
+Estrut. GHCN 1975--1999 & \centering 1.340 & \centering \textbf{12 / 12} & \centering 0 / 562,8 mil & \centering Sim & Aprovada em todos os blocos \tabularnewline
+Imagem COCO (meia res.) & \centering 1.000 & \centering Selada & \centering n/a & \centering Sim & Final não executado (custo em CPU) \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: ($\dagger$) a rodada final de Pequim precedeu a instrumentação de erros silenciosos (na validação de desenvolvimento com CRC32 houve 0 erro em 307.506 rejeições); as rodadas iniciais gastas em UCI Household Power e as tentativas 1 a 3 de texto SMS estão detalhadas na \autoref{sec:res_evolucao_v2}.}
+\end{table}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Latência mediana em CPU (ms/mensagem) e tamanho do estado serializado nas campanhas finais}
+\label{tab:custo_computacional}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.4cm} >{\raggedright\arraybackslash}m{2.4cm} m{1.8cm} m{1.8cm} m{1.8cm} m{2.9cm}}
+\toprule
+\centering \textbf{Campanha} &
+\centering \textbf{Família} &
+\centering \textbf{Codif. (ms)} &
+\centering \textbf{Decod. (ms)} &
+\centering \textbf{Total (ms)} &
+\centering \textbf{Estado serializado} \tabularnewline
+\midrule
+GHCN-Daily & \textbf{v2 (\texttt{semcom})} & \centering 3,1 & \centering 4,3 & \centering \textbf{10,1} & \centering 20~B -- 21,1~KB \tabularnewline
+(1975--1999) & LDPC 5G & \centering 1,8 & \centering 64,8 & \centering 67,9 & \centering 13~B -- 4,1~KB \tabularnewline
+ & Polar 5G & \centering 1,7 & \centering 71,5 & \centering 74,3 & \centering 13~B -- 4,1~KB \tabularnewline
+ & Convolucional & \centering 34,1 & \centering 56,2 & \centering 92,7 & \centering 13~B -- 4,1~KB \tabularnewline
+ & Reed-Solomon & \centering 1,0 & \centering 2,6 & \centering 6,0 & \centering 13~B -- 4,1~KB \tabularnewline
+\midrule
+Texto SMS & \textbf{v2 (\texttt{semcom})} & \centering 39,3 & \centering 13,2 & \centering \textbf{52,3} & \centering 20~B -- 32,7~KB \tabularnewline
+(tent.~4) & LDPC 5G & \centering 2,2 & \centering 98,8 & \centering 102,8 & \centering 13~B -- 16,4~KB \tabularnewline
+ & Polar 5G & \centering 2,2 & \centering 97,8 & \centering 101,4 & \centering 13~B -- 16,4~KB \tabularnewline
+ & Convolucional & \centering 39,7 & \centering 70,7 & \centering 112,0 & \centering 13~B -- 16,4~KB \tabularnewline
+ & Reed-Solomon & \centering 2,5 & \centering 5,5 & \centering 10,6 & \centering 13~B -- 16,4~KB \tabularnewline
+\midrule
+Áudio v0.02 & \textbf{v2 (\texttt{semcom})} & \centering 670,1 & \centering 137,3 & \centering \textbf{936,7} & \centering 435~B \tabularnewline
+(clipes de 1~s) & LDPC 5G & \centering 44,9 & \centering 2.361,4 & \centering 2.716,1 & \centering 13~B \tabularnewline
+ & Convolucional & \centering 512,2 & \centering 1.029,9 & \centering 2.125,3 & \centering 13~B \tabularnewline
+ & Reed-Solomon & \centering 231,4 & \centering 204,2 & \centering 855,2 & \centering 13~B \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: medianas sobre os pares condição--perfil avaliados em cada rodada final (Linux x86\_64, sem GPU); a latência total inclui sobrecarga de restauração e mediação do avaliador.}
+\end{table}
+\FloatBarrier
+
+% ----------------------------------------------------------
+\section{Avaliação no Ambiente Complexo IoRT}
+\label{sec:res_iort}
+% ----------------------------------------------------------
+
+Esta seção mostra o comportamento do sistema quando moradores, sensores residenciais e robôs cooperam sobre enlaces degradados.
+
+\subsection{Trilha Residencial Padronizada e Desempenho por Enlace}
+\label{sec:res_iort_agentes}
+
+Na trilha padronizada de desenvolvimento montada com os sensores reais do CASAS (400 dias-casa em 35 canais), a v2 atingiu 99\% em 31 de 35 canais contra 26 do melhor convencional e 29 da v1. Além disso, ela custou na mediana um quinto do convencional na sessão de 10.000 mensagens, continuou mais barata até em envio único ($0{,}83\times$) e não teve nenhum erro silencioso em 854 mil tentativas. A v1 custou $1{,}40\times$ o convencional na sessão implantada e deixou passar 548 erros silenciosos em 280 mil tentativas (\autoref{tab:casas_canais}).
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Trilha residencial CASAS (canais representativos, sessão 10.000): entrega (\%) / usos médios}
+\label{tab:casas_canais}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.4cm} m{1.7cm} m{2.6cm} m{2.6cm} m{2.6cm}}
+\toprule
+\centering \textbf{Canal} &
+\centering \textbf{Melhor conv.} &
+\centering \textbf{Convencional} &
+\centering \textbf{v1} &
+\centering \textbf{v2} \tabularnewline
+\midrule
+Limpo & \centering Polar 5G & \centering 100,0 / 179 & \centering 99,8 / 78 & \centering 100,0 / 29 \tabularnewline
+Perda (10\%) & \centering RS & \centering 89,2 / 704 & \centering 89,0 / 886 & \centering 99,0 / 374 \tabularnewline
+Wi-Fi (5~dB) & \centering LDPC 5G & \centering 100,0 / 2.270 & \centering 99,0 / 3.271 & \centering 99,5 / 557 \tabularnewline
+IoT (20~dB) & \centering Polar 5G & \centering 99,2 / 1.099 & \centering 99,0 / 1.536 & \centering 99,0 / 220 \tabularnewline
+IoT (5~dB) & \centering LDPC 5G & \centering 93,2 / 9.602 & \centering 98,0 / 19.584 & \centering 97,5 / 14.192 \tabularnewline
+IoT (0~dB) & \centering LDPC 5G & \centering 74,2 / 9.602 & \centering 89,0 / 19.584 & \centering 90,8 / 14.192 \tabularnewline
+Celular (0~dB) & \centering LDPC 5G & \centering 88,0 / 10.632 & \centering 99,2 / 21.687 & \centering 99,5 / 15.806 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026).}
+\end{table}
+
+Na campanha final congelada com o Home Assistant abrangendo 337 tarefas em 32 casas inéditas (onde a referência ideal concluiu 337 de 337), o comportamento por tipo de enlace detalhado na \autoref{tab:iort_enlaces} do \autoref{ape:esquemas_iort} ajuda a entender o desfecho das atividades. No Wi-Fi usado pelos robôs, a v2 manteve entre 99,0\% e 99,8\% de entrega gastando de um quinto a um quarto dos usos do convencional (834 contra 3.904 no cenário severo). Nos enlaces IoT, ela superou o convencional no extremo (96,5\% contra 92,0\%) e no congestionado (96,0\% contra 88,7\%). A v1 entregou 86\% das mensagens de sensores, mas ficou em 0,0\% nas mensagens do relógio e dos robôs dentro do contrato porque satura carimbos de tempo em $2^{31}$, troca inteiros por reais e rejeita quase todas as varreduras e alertas de queda.
+\FloatBarrier
+
+\subsection{Desfecho das Atividades, Segurança e Validação Física}
+\label{sec:res_iort_tarefas}
+
+O efeito das perdas da camada física aparece diretamente na conclusão das tarefas (\autoref{fig:iort_desempenho}, \autoref{tab:iort_tarefas} e diferenças pareadas na \autoref{tab:iort_pareadas}) e nos indicadores de segurança da casa (\autoref{tab:iort_seguranca}).
+
+\begin{figure}[htb]
+    \caption{\label{fig:iort_desempenho}Desempenho na rodada final IoRT (337 tarefas em 32 casas inéditas): taxa de tarefas corretas com IC~95\% e custo médio por tarefa nos regimes de tentativa única e até três tentativas}
+    \centering
+    \includegraphics[width=0.96\textwidth]{imagens/fig-iort-desempenho.pdf}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Tarefas corretas (\%, IC 95\%) e milhares de usos de canal por tarefa na rodada final IoRT (337 tarefas, 32 casas)}
+\label{tab:iort_tarefas}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.3cm} >{\raggedright\arraybackslash}m{2.2cm} m{3.1cm} m{1.6cm} m{3.1cm} m{1.6cm}}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Tentativa única}} & \multicolumn{2}{c}{\textbf{Até três tentativas}} \tabularnewline
+\centering \textbf{Cenário} &
+\centering \textbf{Sistema} &
+\centering \textbf{Corretas} &
+\centering \textbf{Usos (mil)} &
+\centering \textbf{Corretas} &
+\centering \textbf{Usos (mil)} \tabularnewline
+\midrule
+Moderado & Convencional & \centering 94,4 [91,2; 97,1] & \centering 570 & \centering 97,6 [95,9; 99,1] & \centering 553 \tabularnewline
+ & v1 & \centering 16,0 [13,9; 17,9] & \centering 798 & \centering 16,0 [14,0; 17,8] & \centering 478 \tabularnewline
+ & v2 & \centering 96,1 [94,1; 98,0] & \centering 148 & \centering 97,0 [94,8; 98,8] & \centering 171 \tabularnewline
+ & v2b & \centering 99,7 [99,1; 100,0] & \centering 324 & \centering 99,7 [99,1; 100,0] & \centering 294 \tabularnewline
+\midrule
+Severo & Convencional & \centering 91,7 [89,1; 94,3] & \centering 1.712 & \centering 98,8 [97,3; 100,0] & \centering 1.328 \tabularnewline
+ & v1 & \centering 16,6 [14,6; 18,4] & \centering 2.933 & \centering 16,6 [14,6; 18,4] & \centering 1.995 \tabularnewline
+ & v2 & \centering 96,4 [94,2; 98,3] & \centering 394 & \centering 97,6 [96,2; 99,1] & \centering 323 \tabularnewline
+ & v2b & \centering 98,2 [96,5; 99,4] & \centering 1.145 & \centering 100,0 [100,0; 100,0] & \centering 931 \tabularnewline
+\midrule
+Extremo & Convencional & \centering 78,9 [73,8; 83,9] & \centering 1.698 & \centering 95,0 [92,7; 97,0] & \centering 1.815 \tabularnewline
+ & v1 & \centering 15,7 [13,4; 17,7] & \centering 3.736 & \centering 15,7 [13,7; 17,5] & \centering 2.571 \tabularnewline
+ & v2 & \centering 93,5 [90,9; 95,9] & \centering 1.403 & \centering 98,5 [97,3; 99,7] & \centering 952 \tabularnewline
+ & v2b & \centering 87,8 [84,2; 91,1] & \centering 1.149 & \centering 99,1 [98,0; 100,0] & \centering 1.090 \tabularnewline
+\midrule
+Congestionado & Convencional & \centering 46,9 [42,4; 51,3] & \centering 1.771 & \centering 94,1 [91,4; 96,4] & \centering 1.519 \tabularnewline
+ & v1 & \centering 8,6 [6,4; 10,9] & \centering 2.661 & \centering 16,3 [14,2; 18,2] & \centering 2.024 \tabularnewline
+ & v2 & \centering 89,9 [86,6; 93,1] & \centering 591 & \centering 96,4 [94,1; 98,5] & \centering 398 \tabularnewline
+ & v2b & \centering 95,8 [93,7; 97,7] & \centering 1.170 & \centering 99,4 [98,5; 100,0] & \centering 1.198 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: IC 95\% por \textit{bootstrap} de residências (10.000 réplicas); v2b = perfil da v2 mais confiável dentro do custo do convencional.}
+\end{table}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Diferença pareada de tarefas corretas frente ao convencional (pontos percentuais, IC 95\%)}
+\label{tab:iort_pareadas}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.4cm} m{2.9cm} m{2.9cm} m{2.9cm} m{2.9cm}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Tentativa única}} & \multicolumn{2}{c}{\textbf{Até três tentativas}} \tabularnewline
+\centering \textbf{Cenário} &
+\centering \textbf{v2 $-$ conv.} &
+\centering \textbf{v2b $-$ conv.} &
+\centering \textbf{v2 $-$ conv.} &
+\centering \textbf{v2b $-$ conv.} \tabularnewline
+\midrule
+Moderado & \centering +1,8 [$-1{,}5$; 5,4] & \centering +5,3 [2,6; 8,5] & \centering $-0{,}6$ [$-3{,}5$; 2,1] & \centering +2,1 [0,3; 3,9] \tabularnewline
+Severo & \centering +4,7 [1,2; 8,3] & \centering +6,5 [3,5; 9,6] & \centering $-1{,}2$ [$-2{,}8$; 0,3] & \centering +1,2 [0,0; 2,7] \tabularnewline
+Extremo & \centering +14,5 [9,4; 19,9] & \centering +8,9 [2,2; 15,3] & \centering +3,6 [0,9; 6,4] & \centering +4,2 [1,5; 6,8] \tabularnewline
+Congestionado & \centering +43,0 [37,6; 48,3] & \centering +49,0 [44,3; 53,7] & \centering +2,4 [$-0{,}9$; 5,9] & \centering +5,3 [2,8; 8,1] \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: diferenças e limites de IC 95\% calculados sobre os valores não arredondados antes da exibição com uma casa decimal.}
+\end{table}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Situações inseguras / alarmes falsos, acurácia do Home Assistant (\%) e erros silenciosos na rodada final IoRT}
+\label{tab:iort_seguranca}
+\centering
+\renewcommand{\arraystretch}{1.10}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.25cm} >{\raggedright\arraybackslash}m{2.1cm} m{1.5cm} m{1.5cm} m{1.5cm} m{1.5cm} m{1.5cm} m{1.5cm}}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Inseguras / alarmes}} & \multicolumn{2}{c}{\textbf{Acurácia de ações}} & \multicolumn{2}{c}{\textbf{Erros silenciosos}} \tabularnewline
+\centering \textbf{Cenário} &
+\centering \textbf{Sistema} &
+\centering \textbf{1 tent.} &
+\centering \textbf{3 tent.} &
+\centering \textbf{1 tent.} &
+\centering \textbf{3 tent.} &
+\centering \textbf{1 tent.} &
+\centering \textbf{3 tent.} \tabularnewline
+\midrule
+Moderado & Convencional & \centering 3 / 3 & \centering 0 / 2 & \centering 95,9 & \centering 96,6 & \centering 0 & \centering 0 \tabularnewline
+ & v2 & \centering 2 / 2 & \centering 1 / 1 & \centering 97,0 & \centering 98,4 & \centering 0 & \centering 0 \tabularnewline
+ & v2b & \centering 1 / 0 & \centering 0 / 0 & \centering 99,5 & \centering 99,2 & \centering 0 & \centering 0 \tabularnewline
+\midrule
+Severo & Convencional & \centering 3 / 3 & \centering 0 / 0 & \centering 95,7 & \centering 98,1 & \centering 0 & \centering 0 \tabularnewline
+ & v2 & \centering 2 / 1 & \centering 2 / 1 & \centering 97,3 & \centering 97,1 & \centering 0 & \centering 0 \tabularnewline
+ & v2b & \centering 0 / 2 & \centering 0 / 0 & \centering 98,5 & \centering 99,5 & \centering 0 & \centering 0 \tabularnewline
+\midrule
+Extremo & Convencional & \centering 9 / 9 & \centering 1 / 2 & \centering 81,8 & \centering 97,0 & \centering 0 & \centering 0 \tabularnewline
+ & v2 & \centering 4 / 1 & \centering 0 / 0 & \centering 92,3 & \centering 98,6 & \centering 0 & \centering 0 \tabularnewline
+ & v2b & \centering 4 / 3 & \centering 1 / 0 & \centering 91,5 & \centering 97,9 & \centering 0 & \centering 0 \tabularnewline
+\midrule
+Congestionado & Convencional & \centering 11 / 29 & \centering 7 / 1 & \centering 76,3 & \centering 98,1 & \centering 0 & \centering 0 \tabularnewline
+ & v2 & \centering 2 / 3 & \centering 1 / 1 & \centering 90,5 & \centering 95,7 & \centering 0 & \centering 0 \tabularnewline
+ & v2b & \centering 0 / 3 & \centering 0 / 0 & \centering 94,1 & \centering 99,5 & \centering 0 & \centering 0 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: referência ideal produziu 21.069 ações sem situações inseguras; a v1 (omitida das linhas por clareza) registrou 29--31 situações inseguras, 33 alarmes falsos, acurácia de 72,9\%--89,7\% e 15.604--20.956 erros silenciosos por execução.}
+\end{table}
+
+Os testes na casa simulada mostram a diferença prática entre os quatro sistemas nos dois regimes de retransmissão. A versão v2 sem retransmissões superou o sistema convencional tanto em taxa de conclusão quanto em uso de canal, e essa vantagem subiu conforme o enlace piorou passando de $+1{,}8$~p.p. (não significativo) no cenário moderado para $+43{,}0$~p.p. no congestionado (89,9\% contra 46,9\%) gastando de 23\% a 83\% dos usos por tarefa. O perfil \textbf{v2b} ficou em 87,8\% contra 93,5\% da v2 no cenário extremo sem retransmissões porque a v2 usou no enlace do relógio um perfil com 18.642 usos por mensagem (acima dos 9.874 do convencional), enquanto o v2b precisou ficar dentro do limite de custo do convencional nesse enlace (4.233 usos, \autoref{tab:iort_enlaces}). A versão v2 calibrada apenas pelo menor custo por mensagem empatou estatisticamente com o convencional em três cenários quando houve até três tentativas, mas o perfil chamado \textbf{v2b} dentro do mesmo limite de custo chegou à faixa de 99,1\% a 100\% superando o convencional em taxa pontual e custo nas oito combinações de cenário e regime (com IC 95\% estritamente positivo em sete e limite inferior igual a zero no cenário severo com até três tentativas, 4 vitórias contra 0 derrotas) e mostrando que a calibração precisa mirar o desfecho da atividade inteira.
+
+As perdas no canal de rádio atingiram também a segurança dentro da residência. O sistema convencional sem retransmissões registrou 9 tarefas inseguras no cenário extremo e 11 no congestionado junto com 29 alarmes falsos derrubando a acurácia do Home Assistant para 76,3\%, ao passo que a v2 e o perfil v2b ficaram em no máximo 4 tarefas inseguras com acurácia acima de 90\%. Além disso, nenhuma das cerca de 2,3 milhões de mensagens aceitas pelo convencional, v2 e v2b saiu fora do contrato e as poucas tarefas erradas (no máximo 6 de 337) vieram de pacotes perdidos e nunca de erro silencioso aceito pelo receptor. A primeira versão chamada v1 terminou apenas de 8,6\% a 16,6\% das tarefas (quase só visitas na porta), não completou nenhuma ação robótica, falhou nas 25 quedas sem cancelamento e acumulou cerca de 20 mil erros silenciosos por execução.
+
+O estudo incluiu também uma amostra de 48 tarefas finais rodadas com simulação física no Gazebo no cenário severo em tentativa única (\autoref{tab:iort_gazebo}), onde o contato por atrito fez a referência ideal falhar em 3 tarefas (21 de 24 manipulações concluídas). A ordem dos sistemas nas 45 tarefas completadas pela referência ficou igual à campanha cinemática: a v2 terminou 41 (412 mil usos por tarefa sem estado), o convencional concluiu 40 (1,86 milhão, quatro vezes mais caro) e a v1 apenas 7. A diferença de entrega entre v2 e convencional em 48 tarefas não é estatisticamente separável e as Figuras~\ref{fig:iort_gz_manip}, \ref{fig:iort_gz_casa} e~\ref{fig:iort_gz_trajeto} mostram a execução física nas tarefas de busca de objeto e resposta a queda.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Amostra de 48 tarefas finais com simulação física no Gazebo (cenário severo, tentativa única)}
+\label{tab:iort_gazebo}
+\centering
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{3.0cm} m{2.6cm} m{3.4cm} m{3.0cm} m{2.4cm}}
+\toprule
+\centering \textbf{Sistema} &
+\centering \textbf{Corretas (Gazebo)} &
+\centering \textbf{Entre as 45 da ref.} &
+\centering \textbf{Corretas (cinem.)} &
+\centering \textbf{Mesmo desfecho} \tabularnewline
+\midrule
+Referência (ideal) & \centering 45 / 48 & \centering --- & \centering 48 / 48 & \centering 45 / 48 \tabularnewline
+v2 & \centering 42 / 48 & \centering 41 / 45 & \centering 47 / 48 & \centering 43 / 48 \tabularnewline
+Convencional & \centering 41 / 48 & \centering 40 / 45 & \centering 45 / 48 & \centering 42 / 48 \tabularnewline
+v1 & \centering 7 / 48 & \centering 7 / 45 & \centering 8 / 48 & \centering 47 / 48 \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: oito tarefas por atividade; ``mesmo desfecho'' compara a execução física com a cinemática; v2 e convencional concluíram uma tarefa de contato em que a referência falhou porque pequenas variações no instante de chegada alteram a dinâmica de atrito na pega.}
+\end{table}
+
+\begin{figure}[htb]
+    \caption{\label{fig:iort_gz_manip}Manipulação física no Gazebo durante busca de objeto: (a) pega por atrito no balcão; (b) transporte; (c) colocação na bandeja do robô; (d) objeto depositado}
+    \centering
+    \includegraphics[width=0.63\textwidth]{imagens/iort-gz-manipulacao.png}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{figure}[htb]
+    \caption{\label{fig:iort_gz_casa}Residência simulada vista de cima e a partir do robô: (a--b) transporte do objeto até a pessoa (em azul); (c--d) chegada à pessoa após alerta de queda}
+    \centering
+    \includegraphics[width=0.63\textwidth]{imagens/iort-gz-casa.png}
+    \legend{Fonte: elaborado pelo autor (2026). Nota: a pessoa atua apenas como marcador visual fora da física e a planta é sintética.}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!t]
+    \caption{\label{fig:iort_gz_trajeto}Trajetórias percorridas pelo robô móvel no Gazebo nas tarefas das Figuras~\ref{fig:iort_gz_manip} e~\ref{fig:iort_gz_casa}}
+    \centering
+    \includegraphics[width=0.60\textwidth]{imagens/iort-gz-trajeto.pdf}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+% ----------------------------------------------------------
+\section{Análise do Grau de Granularidade da Redundância}
+\label{sec:res_granularidade}
+% ----------------------------------------------------------
+
+\subsection{Granularidade da Proteção na Camada de Codificação}
+\label{sec:res_gran_protecao}
+
+A grade completa rodou 2,07 milhões de transmissões (99 configurações $\times$ 12 canais $\times$ 4 conjuntos) com \textbf{zero erros silenciosos}. A \autoref{fig:granularidade} mostra a cobertura e o custo mediano relativo frente à mensagem inteira (\texttt{msg}), enquanto a \autoref{tab:gran_canais} compara o custo em mensagens curtas (CASAS com cerca de 60 bits de fonte) e mensagens longas (lote de 16 eventos com cerca de 600 bits).
+
+\begin{figure}[htb]
+    \caption{\label{fig:granularidade}Efeito da granularidade da redundância nos quatro conjuntos de desenvolvimento: (a) número de canais com entrega $\ge 99\%$ (de 12); (b) custo mediano relativo à mensagem inteira (\texttt{msg}) nos canais comuns}
+    \centering
+    \includegraphics[width=0.74\textwidth]{imagens/fig-granularidade.pdf}
+    \legend{Fonte: elaborado pelo autor (2026).}
+\end{figure}
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Menor custo (usos de canal por mensagem) que atinge 99\% de entrega inteira em mensagens curtas (CASAS) e longas (Lote)}
+\label{tab:gran_canais}
+\centering
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+ & \textbf{Canal} & \texttt{msg} & \texttt{spr.} 2 & \texttt{spr.} 4 & \texttt{seg} 2 & \texttt{seg} 4 & \texttt{cl-eq} & \texttt{cl-uep} \\
+\midrule
+\multirow{7}{*}{CASAS} & Limpo & 59 & 60 & 62 & 90 & 132 & 80 & 165 \\
+ & Rajadas & 276 & 276 & 277 & 422 & 811 & 374 & -- \\
+ & Perda (2\%) & -- & 140 & 95 & -- & -- & -- & -- \\
+ & Perda (10\%) & -- & 140 & 142 & -- & -- & -- & -- \\
+ & Rayleigh (8~dB) & 937 & 333 & 270 & -- & -- & -- & -- \\
+ & Wi-Fi (5~dB) & 577 & 644 & 1.281 & 826 & 1.311 & 804 & 836 \\
+ & Cel. 120~km/h (10~dB) & 466 & 620 & 713 & 752 & 1.235 & 765 & -- \\
+\midrule
+\multirow{8}{*}{Lote} & Limpo & 396 & 397 & 399 & 427 & 469 & 422 & 878 \\
+ & Rajadas & 1.259 & 1.259 & 1.260 & 1.355 & 2.248 & 2.028 & 1.506 \\
+ & Perda (2\%) & -- & 956 & 634 & -- & -- & -- & -- \\
+ & Perda (10\%) & -- & -- & 959 & -- & -- & -- & -- \\
+ & Rayleigh (8~dB) & -- & 1.917 & 1.388 & 6.832 & -- & -- & -- \\
+ & Wi-Fi (5~dB) & 2.736 & 2.828 & 3.288 & 3.009 & 3.783 & 3.109 & -- \\
+ & Cel. 120~km/h (10~dB) & 2.237 & 2.312 & 2.649 & 3.374 & 5.467 & 3.304 & -- \\
+ & IoT (10~dB) & 3.858 & 3.862 & 3.870 & 7.056 & -- & 6.970 & -- \\
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: ``--'' indica nenhuma configuração $\ge 99\%$; omitidos AWGN 4~dB e Wi-Fi 10~dB (mesma tendência) e canais IoT sem aprovação na grade.}
+\end{table}
+
+Os resultados da grade de granularidade mostram quatro efeitos claros sobre a camada física. A estratégia chamada \texttt{spread}, que espalha uma mesma palavra-código em vários blocos físicos, foi a única forma que ampliou a cobertura sob perdas de pacotes, subindo a entrega para 100\% sob perda de pacotes e Rayleigh 8~dB pagando no máximo 5\% a mais sem OFDM, enquanto em bloco único a entrega fica presa na taxa de perda do pacote. Além disso, em enlaces OFDM cada bloco paga preâmbulo próprio e isso encareceu pacotes curtos (até $4\times$ em Wi-Fi 10~dB no CASAS), mas nos lotes longos com $b=2$ o aumento caiu para a faixa de 3\% a 4\%.
+
+A segmentação independente, chamada \texttt{seg}, não trouxe ganho em nenhum cenário e custou de $1{,}3\times$ a $2{,}7\times$ mais sem aumentar a cobertura porque dividir o fluxo multiplica CRCs e transforma cada pedaço em ponto único de falha na decodificação aritmética sequencial, baixando a entrega para 64,8\% a 73,5\% sob perda de 10\%. Já a proteção desigual por campo, chamada \texttt{class-uep}, só compensou em mensagens longas com meta nos campos críticos: ela encareceu o envio de $1{,}2\times$ a $1{,}5\times$ nas mensagens curtas, mas no lote de 16 eventos o custo caiu para $0{,}89\times$ nos campos críticos, economizando 39\% em IoT 10~dB (2.356 contra 3.858 usos) e cerca de um terço em Wi-Fi 5~dB e celular rápido. Por fim, no enlace IoT quase estático em 868~MHz, o desvanecimento lento afetou todas as granularidades do mesmo jeito porque blocos seguidos pegam o mesmo desvanecimento profundo, exigindo taxas muito baixas ($r=0{,}05$) ou separação maior que o tempo de coerência para subir a cobertura.
+\FloatBarrier
+
+\subsection{Redundância Entre Agentes no Ambiente IoRT}
+\label{sec:res_gran_agentes}
+
+A \autoref{tab:gran_agentes} mostra os três níveis de redundância entre agentes medidos sobre as 372 mensagens de um dia de desenvolvimento da residência IoRT inicial.
+
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\vspace{-4pt}
+\caption{Efeito da redundância entre agentes no ambiente IoRT por granularidade (v2)}
+\label{tab:gran_agentes}
+\centering
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}m{2.2cm} >{\raggedright\arraybackslash}m{6.3cm} >{\raggedright\arraybackslash}m{5.4cm}}
+\toprule
+\centering \textbf{Granularidade} &
+\centering \textbf{Mecanismo explorado} &
+\centering \textbf{Efeito medido} \tabularnewline
+\midrule
+Campo & Omitir objeto, cômodo e identidades já presentes no pedido ou no tópico & $-10{,}5\%$ de bits de fonte e $-6{,}3\%$ de usos de canal (braço $144 \to 98$, aviso $620 \to 448$, câmera $174 \to 138$ bits) \tabularnewline
+Evento & Confirmar presença pelos sensores de movimento já enviados à iluminação em vez de (ou além de) consultar a câmera & Dispensa 1.920 a 3.510 usos por entrega na v2 (5.370 a 8.740 no convencional); no extremo, confirmação sobe de 96,7\% para 99,9\% \tabularnewline
+Atividade & Suprimir relatórios intermediários de navegação que não mudam o desfecho & Elimina 74 de 372 mensagens (20\%), mas só 5,9\% dos usos de canal \tabularnewline
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor (2026). Nota: perfis da v2 nos cenários severo e extremo; frente de evento sob perdas independentes entre enlaces Wi-Fi e IoT.}
+\end{table}
+\FloatBarrier
+
+Esses números mostram que a redundância entre agentes traz muito mais ganho em tolerância a falhas do que em compressão. Omitir campos já conhecidos reduz apenas 6,3\% dos usos porque a mistura de contextos já aproveita essa repetição, e cortar relatórios intermediários de navegação retira 20\% das mensagens, mas apenas 5,9\% dos usos de canal porque o relógio no enlace IoT a $r=0{,}05$ concentra 77\% do custo total. Por outro lado, reaproveitar os sensores de presença já mandados para a iluminação evita consultas extras à câmera e derruba a falha de confirmação no cenário extremo de 3,3\% para 0,07\% sem custo adicional, lembrando que sensores físicos de movimento não identificam pessoas nem detectam quem fica imóvel.

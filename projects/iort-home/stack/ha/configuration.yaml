@@ -1,0 +1,126 @@
+# Home Assistant for the IoRT smart-home experiment (CASAS rw110 replay).
+# Explicit integrations only (no default_config): no Bluetooth, no network discovery.
+frontend:
+config:
+history:
+logbook:
+system_health:
+search:
+
+homeassistant:
+  name: Casa rw110
+  unit_system: metric
+  time_zone: America/Los_Angeles
+  country: US
+  latitude: 46.73
+  longitude: -117.18
+  elevation: 780
+
+logger:
+  default: warning
+
+recorder:
+  purge_keep_days: 30
+  commit_interval: 1
+
+automation: !include automations.yaml
+
+input_boolean:
+  sleep_mode:
+    name: Modo sono
+
+counter:
+  door_openings:
+    name: Aberturas da porta
+    step: 1
+  fridge_openings:
+    name: Geladeira
+    step: 1
+  tasks_done:
+    name: Tarefas concluidas
+    step: 1
+
+binary_sensor:
+  - platform: group
+    name: presenca_kitchen
+    unique_id: presenca_kitchen
+    device_class: occupancy
+    entities:
+      - binary_sensor.kitchen_area_occupancy
+      - binary_sensor.kitchen_stove_occupancy
+      - binary_sensor.kitchen_sink_occupancy
+      - binary_sensor.kitchen_refrigerator_occupancy
+  - platform: group
+    name: presenca_dining_room
+    unique_id: presenca_dining_room
+    device_class: occupancy
+    entities:
+      - binary_sensor.dining_room_area_occupancy
+      - binary_sensor.kitchen_dining_chair_occupancy
+  - platform: group
+    name: presenca_living_room
+    unique_id: presenca_living_room
+    device_class: occupancy
+    entities:
+      - binary_sensor.living_room_area_occupancy
+      - binary_sensor.living_room_chair_occupancy
+  - platform: group
+    name: presenca_bedroom
+    unique_id: presenca_bedroom
+    device_class: occupancy
+    entities:
+      - binary_sensor.bedroom_a_area_occupancy
+      - binary_sensor.bedroom_a_door_occupancy
+  - platform: group
+    name: presenca_bathroom_a
+    unique_id: presenca_bathroom_a
+    device_class: occupancy
+    entities:
+      - binary_sensor.bathroom_a_area_occupancy
+  - platform: group
+    name: presenca_bathroom_b
+    unique_id: presenca_bathroom_b
+    device_class: occupancy
+    entities:
+      - binary_sensor.bathroom_b_area_occupancy
+  - platform: group
+    name: presenca_office_a
+    unique_id: presenca_office_a
+    device_class: occupancy
+    entities:
+      - binary_sensor.office_a_area_occupancy
+  - platform: group
+    name: presenca_office_b
+    unique_id: presenca_office_b
+    device_class: occupancy
+    entities:
+      - binary_sensor.office_b_area_occupancy
+  - platform: group
+    name: presenca_hallway
+    unique_id: presenca_hallway
+    device_class: occupancy
+    entities:
+      - binary_sensor.hallway_a_occupancy
+      - binary_sensor.hallway_b_occupancy
+  - platform: group
+    name: presenca_entryway
+    unique_id: presenca_entryway
+    device_class: occupancy
+    entities:
+      - binary_sensor.main_entryway_occupancy
+      - binary_sensor.entryway_b_occupancy
+      - binary_sensor.entryway_c_occupancy
+
+input_text:
+  task_object:
+    name: Tarefa objeto
+  task_room:
+    name: Tarefa comodo
+
+input_number:
+  task_id:
+    name: Tarefa id
+    min: 0
+    max: 1000000
+    step: 1
+    mode: box

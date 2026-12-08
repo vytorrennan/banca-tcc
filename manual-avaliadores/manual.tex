@@ -1,0 +1,341 @@
+% Manual de acesso e reprodução para a banca examinadora.
+% Compilar: pdflatex manual.tex && pdflatex manual.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyvrb}
+\usepackage{fvextra}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+
+\definecolor{codigo}{HTML}{F4F5F7}
+\definecolor{borda}{HTML}{C9CDD3}
+\definecolor{tinta}{HTML}{1F3A5F}
+\titleformat{\section}{\Large\bfseries\color{tinta}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{tinta}}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist{itemsep=0.2em,topsep=0.3em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\DefineVerbatimEnvironment{cmd}{Verbatim}{fontsize=\small,breaklines=true,breakanywhere=true,
+  frame=single,rulecolor=\color{borda},framesep=2.5mm,formatcom=\color{black}}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\-\do\_}\makeatother
+\urlstyle{tt}
+\newcommand{\caminho}[1]{\path{#1}}
+
+\hypersetup{pdftitle={Manual de Acesso e Reprodução para a Banca Examinadora},
+  pdfauthor={Vytor Rennan Carvalho}}
+
+\begin{document}
+
+\begin{center}
+  {\small INSTITUTO FEDERAL DO NORTE DE MINAS GERAIS (IFNMG), CAMPUS JANUÁRIA\\
+  BACHARELADO EM SISTEMAS DE INFORMAÇÃO}\\[1.6em]
+  {\LARGE\bfseries\color{tinta} Manual de Acesso e Reprodução}\\[0.4em]
+  {\large para a Banca Examinadora}\\[1.2em]
+  {\normalsize Trabalho de Conclusão de Curso: \emph{Comunicação Semântica Aplicada a Canais Degradados\\
+  e Ambientes da Internet das Coisas Robóticas}}\\[0.9em]
+  {\normalsize Autor: Vytor Rennan Carvalho \quad·\quad Orientador: Prof.\ MSc.\ Felipe Augusto Oliveira Mota}\\[0.3em]
+  {\small Januária -- MG, dezembro de 2026}
+\end{center}
+
+\vspace{0.6em}
+\noindent\fcolorbox{borda}{codigo}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small
+\textbf{Material confidencial.} O código e os dados descritos aqui ficam em repositórios privados porque
+os resultados ainda serão submetidos a publicação. O acesso é concedido só aos membros da banca, para
+conferência deste trabalho. Pedimos que o material não seja redistribuído nem publicado.}}
+
+\tableofcontents
+
+% ======================================================================
+\section{O que este manual oferece}
+
+A monografia (Seção~3.2.1) informa que todo o código-fonte, os planos congelados, os \emph{hashes} SHA-256
+e as saídas brutas das campanhas ficam disponíveis para conferência da banca. Este manual explica como
+acessar esse material e propõe três níveis de verificação, do mais rápido ao mais completo:
+
+\begin{enumerate}
+  \item \textbf{Instalar e testar} (cerca de 5 minutos): os testes automatizados dos três módulos e dois
+        exemplos curtos de uso da v1 e da v2 (Seções~\ref{sec:instalar} e~\ref{sec:testes}).
+  \item \textbf{Executar uma comparação} (cerca de 1 minuto): o avaliador independente compara a v2 com as
+        quatro pilhas convencionais em mensagens reais e gera um relatório HTML (Seção~\ref{sec:rapida}).
+  \item \textbf{Conferir os números da monografia} (alguns segundos): os resumos citados no texto são
+        recalculados a partir das saídas brutas congeladas e comparados com os arquivos versionados
+        (Seção~\ref{sec:conferir}).
+\end{enumerate}
+
+A Seção~\ref{sec:completa} descreve como repetir as campanhas completas, que levaram dias em máquinas
+virtuais, e a Seção~\ref{sec:mapa} indica onde está cada resultado citado no texto.
+
+% ======================================================================
+\section{Acesso aos repositórios}
+\label{sec:acesso}
+
+O trabalho está em quatro repositórios privados no GitHub, criados só para a banca, com a versão exata
+descrita na monografia. No GitHub, cada um tem o prefixo \texttt{banca-} (por exemplo,
+\caminho{vytorrennan/banca-tcc}). Cada avaliador recebe por e-mail um convite de acesso aos quatro. Quem
+ainda não tem conta no GitHub pode criar uma conta gratuita pelo próprio link do convite. O convite vale
+por 7 dias; se expirar, basta pedir outro ao autor.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{5.4cm}L@{}}
+\toprule
+\textbf{Pasta (repositório \texttt{banca-}…)} & \textbf{Conteúdo} \\
+\midrule
+\caminho{semantic-communication} & Primeira geração, \texttt{semlink} (v1): \emph{codebook} estatístico e decodificação \emph{soft}-MAP; caracterização dos códigos de canal; adaptador e dados da comparação direta v1~×~v2. \\
+\caminho{semantic-communication-v2} & Segunda geração, \texttt{semcom} (v2): mistura de contextos em C, códigos polares CA-SCL; protocolos, saídas brutas e documentação de todas as campanhas padronizadas. \\
+\caminho{semantic-communication-evaluation} & Avaliador independente \texttt{sembench}: pilhas convencionais (LDPC e polar 5G via Sionna, Reed-Solomon, convolucional), canais, estatística e registro de uso único dos conjuntos finais. \\
+\caminho{tcc} & Monografia, ambiente IoRT (\caminho{projects/iort-home}), estudo de granularidade (\caminho{projects/granularity}) e este manual com seus scripts (\caminho{manual-avaliadores}). \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Clone os quatro repositórios \textbf{lado a lado na mesma pasta}, que os scripts tratam como raiz, usando os
+nomes de pasta da tabela (sem o prefixo).
+Com a ferramenta \texttt{gh} (\url{https://cli.github.com}), que cuida da autenticação:
+
+\begin{cmd}
+gh auth login                      # uma vez, com a conta que recebeu o convite
+mkdir avaliacao-tcc && cd avaliacao-tcc
+for r in semantic-communication semantic-communication-v2 \
+         semantic-communication-evaluation tcc; do
+  gh repo clone vytorrennan/banca-$r $r
+done
+\end{cmd}
+
+Sem o \texttt{gh}, o mesmo vale com \texttt{git clone} (o GitHub pede um \emph{token} de acesso pessoal
+no lugar da senha):
+
+\begin{cmd}
+git clone https://github.com/vytorrennan/banca-semantic-communication.git semantic-communication
+# ... e o mesmo para os outros três repositórios
+\end{cmd}
+
+Também é possível baixar cada repositório em ZIP pela página web (botão \emph{Code} →
+\emph{Download ZIP}), descompactar e renomear as quatro pastas para os nomes da tabela acima.
+
+% ======================================================================
+\section{Requisitos e instalação}
+\label{sec:instalar}
+
+\begin{itemize}
+  \item Linux x86\_64 (testado) ou Windows com WSL2 (Ubuntu). macOS não foi testado.
+  \item Python 3.12 (\texttt{python3.12} no PATH) ou o gerenciador \texttt{uv} (\url{https://docs.astral.sh/uv/}),
+        que baixa o Python 3.12 sozinho.
+  \item FFmpeg com \texttt{libopus} e FLAC (pacote \texttt{ffmpeg} das distribuições comuns), usado pelas pilhas de áudio.
+  \item Cerca de 6~GB livres em disco, 8~GB de RAM e acesso à internet durante a instalação (PyTorch CPU, Sionna e o conjunto SMS de 0,2~MB).
+\end{itemize}
+
+Em Ubuntu ou Debian: \texttt{sudo apt install python3.12 python3.12-venv ffmpeg git}. Depois, a partir da pasta raiz:
+
+\begin{cmd}
+bash tcc/manual-avaliadores/scripts/1-instalar.sh
+\end{cmd}
+
+O script cria dois ambientes virtuais na raiz e leva cerca de um minuto com boa conexão:
+\begin{itemize}
+  \item \caminho{.venv}: avaliador com as versões fixadas em \caminho{requirements-cpu.lock}, a v2, o ambiente IoRT e o estudo de granularidade;
+  \item \caminho{.venv-v1}: a v1. Ela fica separada porque o pacote interno da v1 também se chama \texttt{semcom}, o mesmo nome do pacote da v2.
+\end{itemize}
+
+No fim, ele roda \texttt{sembench doctor}, que registra as versões das bibliotecas, dos codecs nativos e do
+FFmpeg da máquina em \caminho{saida-avaliacao/qualificacao.json}. Avisos do \texttt{setuptools} durante a
+instalação são esperados. Todas as saídas dos scripts vão para \caminho{saida-avaliacao/}, na raiz; os
+repositórios não são alterados.
+
+% ======================================================================
+\section{Testes automatizados e exemplos de uso}
+\label{sec:testes}
+
+\begin{cmd}
+bash tcc/manual-avaliadores/scripts/2-testes.sh             # cerca de 20 segundos
+bash tcc/manual-avaliadores/scripts/2-testes.sh --completo  # inclui os 183 testes do avaliador (~8 min)
+\end{cmd}
+
+O script roda as 22 verificações da v1, os 29 testes da v2 e, com \texttt{--completo}, os 183 testes do
+avaliador. Em seguida executa dois exemplos curtos que podem ser lidos e alterados à vontade
+(\caminho{manual-avaliadores/exemplos/}):
+
+\begin{itemize}
+  \item \caminho{exemplo_v1.py}: ajusta o \emph{codebook} da v1 a 300 mensagens JSON de sensores, codifica uma
+        mensagem de 72 bytes em 26 bytes e a recupera sob canal binário simétrico com 1\%, 5\% e 10\% de bits
+        trocados. O campo contínuo volta como 23,400003 em vez de 23,4, o que ilustra que a v1 preserva o
+        significado, não os bits (Seção~3.1.2).
+  \item \caminho{exemplo_v2.py}: treina a v2 com as mesmas mensagens, exporta o estado compartilhado para o
+        receptor e transmite a mensagem em BPSK sobre AWGN de 6~dB a $-4$~dB. Saída obtida na máquina de testes:
+\end{itemize}
+
+\begin{cmd}
+estado compartilhado: 1899 bytes
+mensagem JSON: 72 bytes = 576 bits; transmitidos: 102 usos de canal (BPSK, taxa 1/2)
+
+Es/N0 (dB)  entregues  rejeitadas (CRC)  erros silenciosos
+         6      50/50                 0                  0
+         2      50/50                 0                  0
+         0      50/50                 0                  0
+        -2      50/50                 0                  0
+        -4      26/50                24                  0
+\end{cmd}
+
+A v2 entrega a mensagem exata ou a rejeita pelo CRC32, sem erro silencioso, que é o comportamento exigido
+pelo protocolo padronizado (Seção~3.2). A interface completa está no \caminho{README.md} de cada repositório.
+
+% ======================================================================
+\section{Comparação rápida com o avaliador independente}
+\label{sec:rapida}
+
+\begin{cmd}
+bash tcc/manual-avaliadores/scripts/3-comparacao-rapida.sh   # cerca de 1 minuto
+\end{cmd}
+
+O script baixa o UCI SMS Spam Collection pela receita do próprio avaliador, divide-o por grupos, gera o
+protocolo de texto da v2 com \caminho{tools/make_protocol.py} e o restringe a seis perfis: dois da v2 e um de
+cada pilha convencional (Reed-Solomon, LDPC 5G, polar 5G e convolucional, todas com zstd e dicionário
+treinado). Depois roda \texttt{sembench develop} em 40 mensagens de desenvolvimento e quatro canais (limpo,
+AWGN 0~dB, IoT 0~dB e 10\% de perda de pacotes). Trecho da tabela obtida:
+
+\begin{center}\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+\textbf{Perfil} & \textbf{Canal} & \textbf{Entrega} & \textbf{Usos de canal} \\
+\midrule
+v2, taxa 1/2              & AWGN 0 dB          & 100,0\% &  404,9 \\
+Reed-Solomon              & AWGN 0 dB          &   0,0\% &  854,2 \\
+polar 5G                  & AWGN 0 dB          & 100,0\% & 1433,6 \\
+LDPC 5G                   & AWGN 0 dB          & 100,0\% & 2150,4 \\
+v2, taxa 1/6              & IoT 0 dB           &  75,0\% & 1268,1 \\
+LDPC 5G                   & IoT 0 dB           &  60,0\% & 2245,6 \\
+convolucional             & IoT 0 dB           &  27,5\% & 1534,4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+O relatório interativo fica em \caminho{saida-avaliacao/comparacao-rapida-*/report.html} e abre direto no
+navegador, sem servidor. Esta execução \textbf{demonstra o funcionamento e não substitui nenhum resultado}:
+com 40 mensagens e seis perfis não há poder estatístico, e as pilhas convencionais não tiveram a busca
+completa de perfis por canal que recebem nas campanhas. Para variar o experimento, edite a lista de perfis
+no script ou o argumento \texttt{--channels} (os 35 canais estão em \caminho{tools/make_protocol.py} da v2).
+
+% ======================================================================
+\section{Conferência dos resultados da monografia}
+\label{sec:conferir}
+
+\begin{cmd}
+bash tcc/manual-avaliadores/scripts/4-conferir-resultados.sh   # alguns segundos
+\end{cmd}
+
+O script não roda simulação nova: ele aplica os mesmos programas de análise usados na monografia às saídas
+brutas congeladas e compara o resultado com os arquivos versionados. A saída esperada é:
+
+\begin{cmd}
+== 1. Comparação direta v1 x v2 (GHCN-Daily, desenvolvimento; Seção de resultados v1 x v2)
+  IGUAL      comparison.json
+== 2. Ambiente IoRT, rodada final congelada (337 tarefas, 32 casas)
+  plan.json: b43167c2059130eb…  (registrado em FROZEN.txt: b43167c2059130eb…)
+  IGUAL      runs/iort2/summary.json
+== 3. Estudo de granularidade da redundância
+  IGUAL      results/summary.json (regenerado sem alterações)
+== 4. Campanhas padronizadas: veredito do próprio avaliador em cada conjunto final
+  text4-final        blocos de robustez aprovados 12/12 | status NOT_ESTABLISHED | pendências: 2
+  ...
+\end{cmd}
+
+\begin{enumerate}
+  \item \textbf{v1~×~v2} (Seção~4.1.3): refaz a seleção de perfis pela regra do avaliador sobre as saídas da
+        v1, da v2 e das pilhas convencionais no desenvolvimento da GHCN-Daily. A tabela por canal fica em
+        \caminho{saida-avaliacao/conferencia/v1v2/saida.txt}.
+  \item \textbf{IoRT} (Seção~4.3): recalcula, a partir dos registros por tarefa das 33 configurações, todas as
+        taxas de sucesso, intervalos \emph{bootstrap} por casa, desfechos inseguros, acurácia do Home
+        Assistant e usos de canal por enlace. O \emph{hash} do plano congelado é conferido contra o
+        registrado em \caminho{FROZEN.txt} antes da rodada final.
+  \item \textbf{Granularidade} (Seção~4.4): refaz o resumo das 48 combinações de conjunto de dados e canal
+        para cada família de granularidade.
+  \item \textbf{Campanhas padronizadas} (Seção~4.2): lista o veredito gravado pelo avaliador em
+        \caminho{claims.json} de cada conjunto final. As pendências listadas são as revisões independentes
+        que só um terceiro pode assinar (revisão das linhas de base e da população); elas explicam o status
+        \texttt{NOT\_ESTABLISHED} discutido na Seção~4.2.5. Também aparecem as rodadas históricas
+        (\caminho{text/}, \caminho{audio/}, \caminho{structured/}), que a monografia cita apenas como etapas
+        anteriores.
+\end{enumerate}
+
+Para as campanhas padronizadas, a conferência mais direta é abrir o \caminho{report.html} ou o
+\caminho{report.md} de cada pasta e comparar com as tabelas do texto. A custódia externa dos conjuntos
+finais pode ser verificada comparando o \emph{hash} do conjunto final em \caminho{plan.json} com o declarado
+pelo custodiante em \caminho{docs/custody/} da v2.
+
+% ======================================================================
+\section{Onde está cada resultado}
+\label{sec:mapa}
+
+Caminhos relativos à raiz de cada repositório: \textbf{v1} = \caminho{semantic-communication},
+\textbf{v2} = \caminho{semantic-communication-v2}, \textbf{tcc} = \caminho{tcc}.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{4.6cm}L@{}}
+\toprule
+\textbf{Seção da monografia} & \textbf{Arquivos} \\
+\midrule
+3.1.2 e 4.1.1 Primeira geração e códigos de canal & v1: \caminho{semlink/}, \caminho{semcom/}, \caminho{WALKTHROUGH.md}, \caminho{bench/}, \caminho{comparisons/CHANNEL_CODES_REPORT.md} \\
+3.1.3 e 4.1.2 Segunda geração & v2: \caminho{semcom/} (núcleo em C: \caminho{semcom/_native/semcore.c}), \caminho{RESULTS.md}, \caminho{docs/EVALUATION.md} \\
+3.2 Protocolo padronizado & avaliador: \caminho{docs/PROTOCOL.md}, \caminho{docs/CONFIGURATION.md}, \caminho{VALIDATION.md}; v2: \caminho{configs/official-*.json} \\
+3.2.2 e 4.1.3 v1 no avaliador, v1~×~v2 & v1: \caminho{semlink/sembench_adapter.py}, \caminho{bench/sembench-ghcnd/} \\
+4.2.1 Texto, tentativa 4 & v2: \caminho{results/text4-final/}, \caminho{results/text4-cal/}, \caminho{docs/custody/2026-11-07-custody.md} \\
+4.2.2 Pequim & v2: \caminho{results/structured-beijing/} \\
+4.2.2 GHCN-Daily 2000--2024 & v2: \caminho{results/ghcnd-final/}, \caminho{docs/ghcnd/FINAL.md} \\
+4.2.2 GHCN-Daily 1975--1999 & v2: \caminho{results/ghcnd1975-final/}, \caminho{docs/ghcnd-1975/} \\
+4.2.3 Áudio v0.02 & v2: \caminho{results/audio5-final/}, \caminho{docs/audio-v002/} \\
+4.2.4 Imagem (COCO) & v2: \caminho{docs/image-coco/}, \caminho{configs/official-image-coco.json} \\
+3.3 e 4.3 Ambiente IoRT & tcc: \caminho{projects/iort-home/v2/} (código), \caminho{projects/iort-home/runs/iort2/} (rodada final: \caminho{fin/}, \caminho{gzfin/} da amostra no Gazebo, \caminho{plan.json}, \caminho{summary.json}, \caminho{FROZEN.txt}) \\
+3.4 e 4.4 Granularidade & tcc: \caminho{projects/granularity/} (\caminho{gran.py}, \caminho{run.py}, \caminho{results/}) \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+% ======================================================================
+\section{Repetição completa das campanhas}
+\label{sec:completa}
+
+As campanhas completas são caras: cada uma rodou de horas a dias em várias máquinas virtuais com 8~vCPU e
+50~GB de RAM, e os conjuntos finais já foram usados. O avaliador mantém um registro de uso único e recusa
+reabrir um conjunto final gasto, então uma repetição só é válida sobre dados novos. As etapas de
+desenvolvimento e calibração podem ser repetidas livremente:
+
+\begin{itemize}
+  \item \textbf{Campanhas padronizadas}: \caminho{docs/EVALUATION.md} da v2 traz os comandos de cada etapa
+        (\texttt{fetch}, \texttt{split}, \texttt{develop}, \texttt{calibrate}, \texttt{seal}, \texttt{test},
+        \texttt{report}). O \caminho{README.md} do avaliador explica o protocolo e o tamanho de amostra.
+  \item \textbf{Ambiente IoRT}: \caminho{projects/iort-home/v2/} contém o gerador de episódios a partir das casas
+        CASAS, a calibração (\caminho{calib.py}), a execução com o Home Assistant real (\caminho{run.py},
+        \caminho{ha.py}, \caminho{hub.py}) e a amostra física no Gazebo (\caminho{gz/}). Os scripts de campanha
+        (\caminho{vm.sh}, \caminho{camp.sh}, \caminho{worker.sh}) supõem máquinas virtuais do Google Colab com
+        o código em \caminho{/content/iort}.
+  \item \textbf{Granularidade}: \texttt{python run.py --shard 0/6 --out results/} em
+        \caminho{projects/granularity}, com o ambiente principal ativo; seis fragmentos cobrem a grade inteira.
+\end{itemize}
+
+% ======================================================================
+\section{Problemas comuns}
+
+\begin{itemize}
+  \item \textbf{\texttt{Pasta não encontrada}}: os quatro repositórios precisam estar lado a lado com os nomes
+        da Seção~\ref{sec:acesso}. Se estiverem em outro lugar, rode os scripts com
+        \texttt{RAIZ=/caminho/da/pasta bash ...}.
+  \item \textbf{Falha ao instalar \texttt{torch}}: o arquivo de versões fixadas usa o índice CPU do PyTorch e
+        exige Python 3.12 em Linux x86\_64.
+  \item \textbf{Erro de \texttt{git clone} com senha}: repositórios privados pedem \texttt{gh auth login} ou um
+        \emph{token} de acesso pessoal.
+\end{itemize}
+
+Dúvidas sobre o acesso ou a execução podem ser enviadas ao autor, Vytor Rennan Carvalho.
+
+\end{document}

@@ -1,0 +1,20 @@
+>> agentes burst
+  trained agentes in 1s
+  agentes burst: 65 variants
+>> agentes iot-0
+  agentes iot-0: 99 variants
+>> ghcnd burst
+  trained ghcnd in 1s
+  ghcnd burst: 99 variants
+>> ghcnd iot-0
+  ghcnd iot-0: 99 variants
+>> casas burst
+  trained casas in 15s
+  casas burst: 99 variants
+>> casas iot-0
+  casas iot-0: 99 variants
+>> lote burst
+  trained lote in 5s
+  lote burst: 99 variants
+>> lote iot-0
+  lote iot-0: 99 variants

@@ -1,0 +1,24 @@
+%% Configuração das Citações
+
+%% Estilo
+%\usepackage[num]{abntex2cite}			% Citações numéricas
+\usepackage[alf, 
+ versalete, 
+ abnt-emphasize = bf, 
+abnt-etal-list = 3,
+abnt-etal-text = it, 
+abnt-and-type = e, 
+abnt-last-names = bibtex, 
+abnt-repeated-author-omit = no]{abntex2cite}			% Citações "AUTOR, ano"
+
+% Definição do negrito
+
+%% Colocar entre parênteses ou colchetes?
+%% Padrão: Parênteses
+%% * Fica mais agradável usar colchetes quando se usa citações numéricas
+%\citebrackets[]							% Comente essa linha e o documento usará parênteses
+
+
+%% Backref desativado para conformidade estrita com ABNT NBR 6023
+%\renewcommand{\backref}{}
+%\renewcommand*{\backrefalt}[4]{...}

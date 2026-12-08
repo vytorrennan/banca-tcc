@@ -1,0 +1,13 @@
+.pylib/
+stack/.secrets
+stack/ha/.storage/
+stack/ha/*.db*
+stack/ha/*.log*
+stack/ha/.HA_VERSION
+stack/ha/deps/
+stack/ha/tts/
+stack/ha/blueprints/
+stack/ha/.cloud/
+data/raw/
+data/casas/
+runs/
