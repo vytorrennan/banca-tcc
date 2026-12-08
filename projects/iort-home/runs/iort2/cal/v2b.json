@@ -1,0 +1,7949 @@
+{
+ "cells": {
+  "sensor/iot-10/1": {
+   "best": {
+    "profile": "semcom-structured-p8000-r0.05-m1-b1",
+    "n": 2000,
+    "ok": 1989,
+    "uses": 7513.0,
+    "complete": true,
+    "cost": 7515.1,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 2016.38,
+     "complete": true,
+     "cost": 2108.1896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 7515.595,
+     "complete": true,
+     "cost": 7516.795,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 6012.81,
+     "complete": true,
+     "cost": 6014.01,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 4494.99,
+     "complete": true,
+     "cost": 4497.09,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 7485.785,
+     "complete": true,
+     "cost": 7487.885,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 5988.94,
+     "complete": true,
+     "cost": 5991.04,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 4512.855,
+     "complete": true,
+     "cost": 4514.054999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 7217.495,
+     "complete": true,
+     "cost": 7217.5109999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 2995.975,
+     "complete": true,
+     "cost": 2998.075,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 392,
+     "uses": 5777.36,
+     "complete": true,
+     "cost": 5777.375999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 3744.375,
+     "complete": true,
+     "cost": 3746.475,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 5783.26,
+     "complete": true,
+     "cost": 5783.276,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 8664.665,
+     "complete": true,
+     "cost": 8664.681,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 2247.75,
+     "complete": true,
+     "cost": 2249.85,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 390,
+     "uses": 3004.82,
+     "complete": true,
+     "cost": 3006.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 4331.585,
+     "complete": true,
+     "cost": 4331.601,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 5774.47,
+     "complete": true,
+     "cost": 5774.486,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 389,
+     "uses": 3016.6,
+     "complete": true,
+     "cost": 3017.7999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 389,
+     "uses": 3610.805,
+     "complete": true,
+     "cost": 3610.821,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 388,
+     "uses": 2999.0,
+     "complete": true,
+     "cost": 3001.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 387,
+     "uses": 1881.71,
+     "complete": true,
+     "cost": 1882.91,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 387,
+     "uses": 3010.96,
+     "complete": true,
+     "cost": 3012.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 3007.915,
+     "complete": true,
+     "cost": 3009.115,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 1874.185,
+     "complete": true,
+     "cost": 1876.2849999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 2256.64,
+     "complete": true,
+     "cost": 2257.8399999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 3759.29,
+     "complete": true,
+     "cost": 3760.49,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 383,
+     "uses": 2899.48,
+     "complete": true,
+     "cost": 2899.496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 379,
+     "uses": 2181.1,
+     "complete": true,
+     "cost": 2181.116,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 375,
+     "uses": 2891.63,
+     "complete": true,
+     "cost": 2891.646,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 374,
+     "uses": 2888.68,
+     "complete": true,
+     "cost": 2888.696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 367,
+     "uses": 2168.875,
+     "complete": true,
+     "cost": 2168.891,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 366,
+     "uses": 2172.7,
+     "complete": true,
+     "cost": 2172.716,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1978,
+     "uses": 2028.034,
+     "complete": true,
+     "cost": 2119.8436,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1985,
+     "uses": 7540.339,
+     "complete": true,
+     "cost": 7541.539,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1981,
+     "uses": 6032.568,
+     "complete": true,
+     "cost": 6033.768,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1973,
+     "uses": 4511.321,
+     "complete": true,
+     "cost": 4513.421,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1989,
+     "uses": 7513.0,
+     "complete": true,
+     "cost": 7515.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1974,
+     "uses": 6010.718,
+     "complete": true,
+     "cost": 6012.818,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1970,
+     "uses": 4527.707,
+     "complete": true,
+     "cost": 4528.907,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1972,
+     "uses": 7203.559,
+     "complete": true,
+     "cost": 7203.575,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10/3": {
+   "best": {
+    "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+    "n": 2000,
+    "ok": 1995,
+    "uses": 4800.294,
+    "complete": true,
+    "cost": 4801.494,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2224.685,
+     "complete": true,
+     "cost": 2316.4946,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3283.48,
+     "complete": true,
+     "cost": 3284.68,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 3311.31,
+     "complete": true,
+     "cost": 3313.41,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 4018.09,
+     "complete": true,
+     "cost": 4019.29,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3367.06,
+     "complete": true,
+     "cost": 3369.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 4008.9,
+     "complete": true,
+     "cost": 4011.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 4758.105,
+     "complete": true,
+     "cost": 4760.205,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 4809.39,
+     "complete": true,
+     "cost": 4810.59,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1861.17,
+     "complete": true,
+     "cost": 1952.9796000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 3270.02,
+     "complete": true,
+     "cost": 3271.22,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 4723.36,
+     "complete": true,
+     "cost": 4723.375999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 2562.64,
+     "complete": true,
+     "cost": 2563.8399999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 3377.04,
+     "complete": true,
+     "cost": 3378.24,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 4012.595,
+     "complete": true,
+     "cost": 4012.611,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 3337.54,
+     "complete": true,
+     "cost": 3339.64,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 2570.275,
+     "complete": true,
+     "cost": 2572.375,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 1819.845,
+     "complete": true,
+     "cost": 1821.945,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 393,
+     "uses": 1826.68,
+     "complete": true,
+     "cost": 1828.78,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 1835.385,
+     "complete": true,
+     "cost": 1836.585,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 2259.155,
+     "complete": true,
+     "cost": 2260.355,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 3297.93,
+     "complete": true,
+     "cost": 3297.946,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 391,
+     "uses": 1829.8,
+     "complete": true,
+     "cost": 1831.8999999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 3269.78,
+     "complete": true,
+     "cost": 3269.7960000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 2253.96,
+     "complete": true,
+     "cost": 2256.06,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 2171.635,
+     "complete": true,
+     "cost": 2171.6510000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 387,
+     "uses": 2592.12,
+     "complete": true,
+     "cost": 2592.136,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 387,
+     "uses": 2599.76,
+     "complete": true,
+     "cost": 2599.7760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 386,
+     "uses": 3462.58,
+     "complete": true,
+     "cost": 3462.596,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 384,
+     "uses": 1872.3,
+     "complete": true,
+     "cost": 1873.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 383,
+     "uses": 1892.92,
+     "complete": true,
+     "cost": 1894.1200000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 383,
+     "uses": 2686.41,
+     "complete": true,
+     "cost": 2686.426,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 365,
+     "uses": 2016.28,
+     "complete": true,
+     "cost": 2016.296,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1994,
+     "uses": 2250.393,
+     "complete": true,
+     "cost": 2342.2026,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 2000,
+     "ok": 1990,
+     "uses": 3336.208,
+     "complete": true,
+     "cost": 3337.408,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1992,
+     "uses": 3301.158,
+     "complete": true,
+     "cost": 3303.258,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1993,
+     "uses": 4083.854,
+     "complete": true,
+     "cost": 4085.0539999999996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1990,
+     "uses": 3342.076,
+     "complete": true,
+     "cost": 3344.176,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1992,
+     "uses": 4055.486,
+     "complete": true,
+     "cost": 4057.586,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 4801.008,
+     "complete": true,
+     "cost": 4803.108,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 4800.294,
+     "complete": true,
+     "cost": 4801.494,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10-perda10/1": {
+   "best": {
+    "profile": "semcom-structured-p0-r0.125-m1-b4",
+    "n": 2000,
+    "ok": 1954,
+    "uses": 5772.256,
+    "complete": true,
+    "cost": 5772.272,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 5783.26,
+     "complete": true,
+     "cost": 5783.276,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 390,
+     "uses": 5777.36,
+     "complete": true,
+     "cost": 5777.375999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 389,
+     "uses": 3004.82,
+     "complete": true,
+     "cost": 3006.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 388,
+     "uses": 2999.0,
+     "complete": true,
+     "cost": 3001.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 388,
+     "uses": 3016.6,
+     "complete": true,
+     "cost": 3017.7999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 384,
+     "uses": 3010.96,
+     "complete": true,
+     "cost": 3012.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 380,
+     "uses": 2891.63,
+     "complete": true,
+     "cost": 2891.646,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 377,
+     "uses": 2899.48,
+     "complete": true,
+     "cost": 2899.496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 372,
+     "uses": 2181.1,
+     "complete": true,
+     "cost": 2181.116,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 4494.99,
+     "complete": true,
+     "cost": 4497.09,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 367,
+     "uses": 8664.665,
+     "complete": true,
+     "cost": 8664.681,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 5774.47,
+     "complete": true,
+     "cost": 5774.486,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 362,
+     "uses": 6012.81,
+     "complete": true,
+     "cost": 6014.01,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 361,
+     "uses": 2016.38,
+     "complete": true,
+     "cost": 2108.1896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 360,
+     "uses": 2172.7,
+     "complete": true,
+     "cost": 2172.716,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 3744.375,
+     "complete": true,
+     "cost": 3746.475,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 4512.855,
+     "complete": true,
+     "cost": 4514.054999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 357,
+     "uses": 3759.29,
+     "complete": true,
+     "cost": 3760.49,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 357,
+     "uses": 5988.94,
+     "complete": true,
+     "cost": 5991.04,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 356,
+     "uses": 7217.495,
+     "complete": true,
+     "cost": 7217.5109999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 4331.585,
+     "complete": true,
+     "cost": 4331.601,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 7485.785,
+     "complete": true,
+     "cost": 7487.885,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 353,
+     "uses": 2168.875,
+     "complete": true,
+     "cost": 2168.891,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 353,
+     "uses": 2888.68,
+     "complete": true,
+     "cost": 2888.696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 353,
+     "uses": 7515.595,
+     "complete": true,
+     "cost": 7516.795,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 352,
+     "uses": 2247.75,
+     "complete": true,
+     "cost": 2249.85,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 347,
+     "uses": 1881.71,
+     "complete": true,
+     "cost": 1882.91,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 347,
+     "uses": 3007.915,
+     "complete": true,
+     "cost": 3009.115,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 344,
+     "uses": 1874.185,
+     "complete": true,
+     "cost": 1876.2849999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 344,
+     "uses": 2995.975,
+     "complete": true,
+     "cost": 2998.075,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 339,
+     "uses": 3610.805,
+     "complete": true,
+     "cost": 3610.821,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 328,
+     "uses": 2256.64,
+     "complete": true,
+     "cost": 2257.8399999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1954,
+     "uses": 5772.256,
+     "complete": true,
+     "cost": 5772.272,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1922,
+     "uses": 5766.286,
+     "complete": true,
+     "cost": 5766.302,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1941,
+     "uses": 3015.664,
+     "complete": true,
+     "cost": 3017.764,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1926,
+     "uses": 3009.922,
+     "complete": true,
+     "cost": 3012.022,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1946,
+     "uses": 3026.516,
+     "complete": true,
+     "cost": 3027.716,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1920,
+     "uses": 3020.84,
+     "complete": true,
+     "cost": 3022.04,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 2000,
+     "ok": 1882,
+     "uses": 2886.128,
+     "complete": true,
+     "cost": 2886.1440000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1894,
+     "uses": 2893.964,
+     "complete": true,
+     "cost": 2893.98,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10-perda10/3": {
+   "best": {
+    "profile": "semcom-structured-p0-r0.125-m1-b4",
+    "n": 2000,
+    "ok": 1996,
+    "uses": 6089.58,
+    "complete": true,
+    "cost": 6089.596,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2454.41,
+     "complete": true,
+     "cost": 2546.2196,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 6049.94,
+     "complete": true,
+     "cost": 6049.955999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 6383.37,
+     "complete": true,
+     "cost": 6383.3859999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 7022.3,
+     "complete": true,
+     "cost": 7024.400000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3370.6,
+     "complete": true,
+     "cost": 3371.7999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 4446.72,
+     "complete": true,
+     "cost": 4448.820000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 4620.965,
+     "complete": true,
+     "cost": 4622.165,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 5229.125,
+     "complete": true,
+     "cost": 5229.141,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 5303.625,
+     "complete": true,
+     "cost": 5304.825,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 6782.87,
+     "complete": true,
+     "cost": 6782.8859999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 3662.72,
+     "complete": true,
+     "cost": 3664.8199999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 5208.445,
+     "complete": true,
+     "cost": 5210.545,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 6925.86,
+     "complete": true,
+     "cost": 6927.0599999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 1993.57,
+     "complete": true,
+     "cost": 2085.3795999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 2801.9,
+     "complete": true,
+     "cost": 2804.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 3359.05,
+     "complete": true,
+     "cost": 3361.15,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 3386.46,
+     "complete": true,
+     "cost": 3387.66,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 396,
+     "uses": 3327.5,
+     "complete": true,
+     "cost": 3329.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 4493.455,
+     "complete": true,
+     "cost": 4493.471,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 395,
+     "uses": 3350.06,
+     "complete": true,
+     "cost": 3350.076,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 3608.205,
+     "complete": true,
+     "cost": 3609.4049999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 2912.49,
+     "complete": true,
+     "cost": 2913.6899999999996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 2439.685,
+     "complete": true,
+     "cost": 2440.8849999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 2440.155,
+     "complete": true,
+     "cost": 2442.255,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 388,
+     "uses": 3354.14,
+     "complete": true,
+     "cost": 3354.156,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 387,
+     "uses": 2652.26,
+     "complete": true,
+     "cost": 2652.2760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 387,
+     "uses": 2695.6,
+     "complete": true,
+     "cost": 2695.616,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 387,
+     "uses": 3751.335,
+     "complete": true,
+     "cost": 3751.351,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 386,
+     "uses": 2749.72,
+     "complete": true,
+     "cost": 2749.736,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 2394.605,
+     "complete": true,
+     "cost": 2394.621,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 381,
+     "uses": 1928.04,
+     "complete": true,
+     "cost": 1929.24,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 2517.825,
+     "complete": true,
+     "cost": 2609.6346,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 6089.58,
+     "complete": true,
+     "cost": 6089.596,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 6213.632,
+     "complete": true,
+     "cost": 6213.647999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1994,
+     "uses": 7052.526,
+     "complete": true,
+     "cost": 7054.626,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1993,
+     "uses": 3356.824,
+     "complete": true,
+     "cost": 3358.024,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1988,
+     "uses": 4486.453,
+     "complete": true,
+     "cost": 4488.553000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 4552.539,
+     "complete": true,
+     "cost": 4553.739,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 2000,
+     "ok": 1990,
+     "uses": 5189.974,
+     "complete": true,
+     "cost": 5189.99,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-20/1": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.1-m1-b1",
+    "n": 2000,
+    "ok": 1999,
+    "uses": 1015.482,
+    "complete": true,
+    "cost": 1107.2916,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 506.845,
+     "complete": true,
+     "cost": 598.6546000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 808.22,
+     "complete": true,
+     "cost": 900.0296000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 811.22,
+     "complete": true,
+     "cost": 903.0296000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1009.635,
+     "complete": true,
+     "cost": 1101.4446,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1131.38,
+     "complete": true,
+     "cost": 1132.5800000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 1135.52,
+     "complete": true,
+     "cost": 1136.72,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 1143.52,
+     "complete": true,
+     "cost": 1144.72,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1213.335,
+     "complete": true,
+     "cost": 1305.1446,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 757.81,
+     "complete": true,
+     "cost": 759.01,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 816.5,
+     "complete": true,
+     "cost": 908.3096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1126.995,
+     "complete": true,
+     "cost": 1129.0949999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 538.315,
+     "complete": true,
+     "cost": 540.4150000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 606.94,
+     "complete": true,
+     "cost": 698.7496000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 754.71,
+     "complete": true,
+     "cost": 756.8100000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 397,
+     "uses": 1139.18,
+     "complete": true,
+     "cost": 1141.28,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 1206.22,
+     "complete": true,
+     "cost": 1206.236,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 754.15,
+     "complete": true,
+     "cost": 755.35,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 905.775,
+     "complete": true,
+     "cost": 905.7909999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 629.87,
+     "complete": true,
+     "cost": 631.07,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 395,
+     "uses": 762.66,
+     "complete": true,
+     "cost": 764.76,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 395,
+     "uses": 766.0,
+     "complete": true,
+     "cost": 767.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 942.885,
+     "complete": true,
+     "cost": 944.085,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 1131.12,
+     "complete": true,
+     "cost": 1133.2199999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 751.205,
+     "complete": true,
+     "cost": 753.3050000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 939.135,
+     "complete": true,
+     "cost": 941.235,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 1034.615,
+     "complete": true,
+     "cost": 1034.631,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 540.42,
+     "complete": true,
+     "cost": 541.62,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 627.34,
+     "complete": true,
+     "cost": 629.44,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.8-m1-b1",
+     "n": 400,
+     "ok": 389,
+     "uses": 905.775,
+     "complete": true,
+     "cost": 905.7909999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 724.87,
+     "complete": true,
+     "cost": 724.886,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m4-b1",
+     "n": 400,
+     "ok": 379,
+     "uses": 605.22,
+     "complete": true,
+     "cost": 605.236,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m4-b1",
+     "n": 400,
+     "ok": 372,
+     "uses": 519.24,
+     "complete": true,
+     "cost": 519.256,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 509.743,
+     "complete": true,
+     "cost": 601.5526,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 2000,
+     "ok": 1997,
+     "uses": 812.861,
+     "complete": true,
+     "cost": 904.6706,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1993,
+     "uses": 815.884,
+     "complete": true,
+     "cost": 907.6936000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 1015.482,
+     "complete": true,
+     "cost": 1107.2916,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "n": 2000,
+     "ok": 1991,
+     "uses": 1135.14,
+     "complete": true,
+     "cost": 1136.3400000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 2000,
+     "ok": 1982,
+     "uses": 1139.32,
+     "complete": true,
+     "cost": 1140.52,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1992,
+     "uses": 1147.236,
+     "complete": true,
+     "cost": 1148.4360000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1998,
+     "uses": 1220.336,
+     "complete": true,
+     "cost": 1312.1456,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-20/3": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.2-m1-b1",
+    "n": 2000,
+    "ok": 2000,
+    "uses": 702.08,
+    "complete": true,
+    "cost": 793.8896000000001,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 698.845,
+     "complete": true,
+     "cost": 790.6546000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 798.94,
+     "complete": true,
+     "cost": 890.7496000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1000.22,
+     "complete": true,
+     "cost": 1092.0296,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 1013.26,
+     "complete": true,
+     "cost": 1105.0696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 611.88,
+     "complete": true,
+     "cost": 703.6896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 737.665,
+     "complete": true,
+     "cost": 739.765,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 956.4,
+     "complete": true,
+     "cost": 958.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 1008.34,
+     "complete": true,
+     "cost": 1100.1496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1140.885,
+     "complete": true,
+     "cost": 1142.085,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1141.015,
+     "complete": true,
+     "cost": 1143.115,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 954.77,
+     "complete": true,
+     "cost": 956.87,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 960.68,
+     "complete": true,
+     "cost": 961.88,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 968.6,
+     "complete": true,
+     "cost": 969.8000000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 609.23,
+     "complete": true,
+     "cost": 701.0396000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 836.23,
+     "complete": true,
+     "cost": 837.4300000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 749.4,
+     "complete": true,
+     "cost": 750.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 836.55,
+     "complete": true,
+     "cost": 838.65,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 396,
+     "uses": 978.94,
+     "complete": true,
+     "cost": 981.0400000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 396,
+     "uses": 985.16,
+     "complete": true,
+     "cost": 986.36,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 956.42,
+     "complete": true,
+     "cost": 956.4359999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.8-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 1161.55,
+     "complete": true,
+     "cost": 1161.566,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 1147.385,
+     "complete": true,
+     "cost": 1147.401,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m4-b1",
+     "n": 400,
+     "ok": 386,
+     "uses": 871.125,
+     "complete": true,
+     "cost": 871.141,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m4-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 772.025,
+     "complete": true,
+     "cost": 772.0409999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 702.08,
+     "complete": true,
+     "cost": 793.8896000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 804.378,
+     "complete": true,
+     "cost": 896.1876000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 1008.829,
+     "complete": true,
+     "cost": 1100.6386,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1016.028,
+     "complete": true,
+     "cost": 1107.8376,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1993,
+     "uses": 614.456,
+     "complete": true,
+     "cost": 706.2656000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.7-m1-b1",
+     "n": 2000,
+     "ok": 1983,
+     "uses": 748.77,
+     "complete": true,
+     "cost": 750.87,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 2000,
+     "ok": 1987,
+     "uses": 966.15,
+     "complete": true,
+     "cost": 968.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 1012.272,
+     "complete": true,
+     "cost": 1104.0816,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-5/1": {
+   "best": {
+    "profile": "semcom-structured-p8000-r0.05-m1-b1",
+    "n": 2000,
+    "ok": 1935,
+    "uses": 7513.0,
+    "complete": true,
+    "cost": 7515.1,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 2016.38,
+     "complete": true,
+     "cost": 2108.1896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 5988.94,
+     "complete": true,
+     "cost": 5991.04,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 7485.785,
+     "complete": true,
+     "cost": 7487.885,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 7515.595,
+     "complete": true,
+     "cost": 7516.795,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 383,
+     "uses": 4494.99,
+     "complete": true,
+     "cost": 4497.09,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 383,
+     "uses": 6012.81,
+     "complete": true,
+     "cost": 6014.01,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 379,
+     "uses": 3744.375,
+     "complete": true,
+     "cost": 3746.475,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 377,
+     "uses": 5783.26,
+     "complete": true,
+     "cost": 5783.276,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 7217.495,
+     "complete": true,
+     "cost": 7217.5109999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 374,
+     "uses": 8664.665,
+     "complete": true,
+     "cost": 8664.681,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 373,
+     "uses": 3010.96,
+     "complete": true,
+     "cost": 3012.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 372,
+     "uses": 3004.82,
+     "complete": true,
+     "cost": 3006.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 372,
+     "uses": 4512.855,
+     "complete": true,
+     "cost": 4514.054999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 2247.75,
+     "complete": true,
+     "cost": 2249.85,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 3007.915,
+     "complete": true,
+     "cost": 3009.115,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 5774.47,
+     "complete": true,
+     "cost": 5774.486,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 366,
+     "uses": 3016.6,
+     "complete": true,
+     "cost": 3017.7999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 365,
+     "uses": 5777.36,
+     "complete": true,
+     "cost": 5777.375999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 364,
+     "uses": 2256.64,
+     "complete": true,
+     "cost": 2257.8399999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 2995.975,
+     "complete": true,
+     "cost": 2998.075,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 363,
+     "uses": 2999.0,
+     "complete": true,
+     "cost": 3001.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 3759.29,
+     "complete": true,
+     "cost": 3760.49,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 4331.585,
+     "complete": true,
+     "cost": 4331.601,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 349,
+     "uses": 1881.71,
+     "complete": true,
+     "cost": 1882.91,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 349,
+     "uses": 2891.63,
+     "complete": true,
+     "cost": 2891.646,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 348,
+     "uses": 1874.185,
+     "complete": true,
+     "cost": 1876.2849999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 340,
+     "uses": 2899.48,
+     "complete": true,
+     "cost": 2899.496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 340,
+     "uses": 3610.805,
+     "complete": true,
+     "cost": 3610.821,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 338,
+     "uses": 2888.68,
+     "complete": true,
+     "cost": 2888.696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 331,
+     "uses": 2168.875,
+     "complete": true,
+     "cost": 2168.891,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 329,
+     "uses": 2181.1,
+     "complete": true,
+     "cost": 2181.116,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 325,
+     "uses": 2172.7,
+     "complete": true,
+     "cost": 2172.716,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1927,
+     "uses": 2028.034,
+     "complete": true,
+     "cost": 2119.8436,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1905,
+     "uses": 6010.718,
+     "complete": true,
+     "cost": 6012.818,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1935,
+     "uses": 7513.0,
+     "complete": true,
+     "cost": 7515.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1929,
+     "uses": 7540.339,
+     "complete": true,
+     "cost": 7541.539,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1876,
+     "uses": 4511.321,
+     "complete": true,
+     "cost": 4513.421,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1901,
+     "uses": 6032.568,
+     "complete": true,
+     "cost": 6033.768,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 1858,
+     "uses": 3757.994,
+     "complete": true,
+     "cost": 3760.094,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1866,
+     "uses": 5772.256,
+     "complete": true,
+     "cost": 5772.272,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-5/3": {
+   "best": {
+    "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+    "n": 1000,
+    "ok": 998,
+    "uses": 6568.55,
+    "complete": true,
+    "cost": 6570.650000000001,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 6499.605,
+     "complete": true,
+     "cost": 6501.705,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 8035.49,
+     "complete": true,
+     "cost": 8036.69,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 9525.015,
+     "complete": true,
+     "cost": 9525.030999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 8144.445,
+     "complete": true,
+     "cost": 8146.545,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 6559.085,
+     "complete": true,
+     "cost": 6560.285,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 5058.905,
+     "complete": true,
+     "cost": 5061.005,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 2334.765,
+     "complete": true,
+     "cost": 2426.5746,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 6596.66,
+     "complete": true,
+     "cost": 6596.6759999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 393,
+     "uses": 6579.2,
+     "complete": true,
+     "cost": 6579.215999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 393,
+     "uses": 6581.95,
+     "complete": true,
+     "cost": 6581.965999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 8113.88,
+     "complete": true,
+     "cost": 8113.896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 4325.365,
+     "complete": true,
+     "cost": 4326.565,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 5229.2,
+     "complete": true,
+     "cost": 5230.4,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 389,
+     "uses": 3527.86,
+     "complete": true,
+     "cost": 3529.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 3598.345,
+     "complete": true,
+     "cost": 3600.4449999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 3634.88,
+     "complete": true,
+     "cost": 3636.08,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 385,
+     "uses": 3689.08,
+     "complete": true,
+     "cost": 3690.2799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 384,
+     "uses": 5365.71,
+     "complete": true,
+     "cost": 5365.726,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 383,
+     "uses": 3724.94,
+     "complete": true,
+     "cost": 3726.14,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 381,
+     "uses": 4627.755,
+     "complete": true,
+     "cost": 4629.8550000000005,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 380,
+     "uses": 2834.5,
+     "complete": true,
+     "cost": 2835.7,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 379,
+     "uses": 3771.11,
+     "complete": true,
+     "cost": 3773.21,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 378,
+     "uses": 4494.18,
+     "complete": true,
+     "cost": 4494.196,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 377,
+     "uses": 2482.2,
+     "complete": true,
+     "cost": 2483.3999999999996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 2839.14,
+     "complete": true,
+     "cost": 2841.24,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 371,
+     "uses": 3779.23,
+     "complete": true,
+     "cost": 3779.246,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 3815.725,
+     "complete": true,
+     "cost": 3815.741,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 366,
+     "uses": 2547.645,
+     "complete": true,
+     "cost": 2549.745,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 363,
+     "uses": 3855.42,
+     "complete": true,
+     "cost": 3855.436,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 350,
+     "uses": 3148.13,
+     "complete": true,
+     "cost": 3148.146,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 348,
+     "uses": 3148.855,
+     "complete": true,
+     "cost": 3148.871,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 345,
+     "uses": 3185.06,
+     "complete": true,
+     "cost": 3185.076,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1987,
+     "uses": 6600.646,
+     "complete": true,
+     "cost": 6602.746,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1994,
+     "uses": 8050.898,
+     "complete": true,
+     "cost": 8052.098,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1989,
+     "uses": 9427.987,
+     "complete": true,
+     "cost": 9428.002999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 8050.661,
+     "complete": true,
+     "cost": 8052.761,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 2000,
+     "ok": 1988,
+     "uses": 6599.653,
+     "complete": true,
+     "cost": 6600.853,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 2000,
+     "ok": 1957,
+     "uses": 5205.709,
+     "complete": true,
+     "cost": 5207.809,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 2000,
+     "ok": 1959,
+     "uses": 2373.469,
+     "complete": true,
+     "cost": 2465.2786,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 2000,
+     "ok": 1965,
+     "uses": 6724.968,
+     "complete": true,
+     "cost": 6724.9839999999995,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10/1": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.05-m1-b1",
+    "n": 1000,
+    "ok": 991,
+    "uses": 2892.898,
+    "complete": true,
+    "cost": 2984.7076,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 2628.27,
+     "complete": true,
+     "cost": 2629.47,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 3864.68,
+     "complete": true,
+     "cost": 3866.7799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 2781.925,
+     "complete": true,
+     "cost": 2873.7346000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 4833.82,
+     "complete": true,
+     "cost": 4835.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 394,
+     "uses": 1934.15,
+     "complete": true,
+     "cost": 1936.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 2901.125,
+     "complete": true,
+     "cost": 2903.225,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 4203.21,
+     "complete": true,
+     "cost": 4204.41,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 2225.89,
+     "complete": true,
+     "cost": 2317.6996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 3156.05,
+     "complete": true,
+     "cost": 3157.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 393,
+     "uses": 7147.92,
+     "complete": true,
+     "cost": 7147.936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 5258.48,
+     "complete": true,
+     "cost": 5259.679999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 7138.79,
+     "complete": true,
+     "cost": 7138.806,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 2415.845,
+     "complete": true,
+     "cost": 2417.9449999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 2101.06,
+     "complete": true,
+     "cost": 2102.2599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 8925.465,
+     "complete": true,
+     "cost": 8925.481,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 389,
+     "uses": 1940.28,
+     "complete": true,
+     "cost": 1942.3799999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 389,
+     "uses": 7141.75,
+     "complete": true,
+     "cost": 7141.766,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 1672.685,
+     "complete": true,
+     "cost": 1764.4946,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 388,
+     "uses": 2109.9,
+     "complete": true,
+     "cost": 2111.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 387,
+     "uses": 5354.85,
+     "complete": true,
+     "cost": 5354.866,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 4463.52,
+     "complete": true,
+     "cost": 4463.536,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 383,
+     "uses": 2104.0,
+     "complete": true,
+     "cost": 2105.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 382,
+     "uses": 3570.875,
+     "complete": true,
+     "cost": 3570.891,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 381,
+     "uses": 3580.98,
+     "complete": true,
+     "cost": 3580.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 377,
+     "uses": 2233.83,
+     "complete": true,
+     "cost": 2233.846,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 377,
+     "uses": 2684.33,
+     "complete": true,
+     "cost": 2684.346,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 377,
+     "uses": 3573.96,
+     "complete": true,
+     "cost": 3573.976,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 2680.56,
+     "complete": true,
+     "cost": 2680.576,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 373,
+     "uses": 1786.98,
+     "complete": true,
+     "cost": 1786.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 372,
+     "uses": 2693.78,
+     "complete": true,
+     "cost": 2693.7960000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 360,
+     "uses": 1797.4,
+     "complete": true,
+     "cost": 1797.4160000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 359,
+     "uses": 1790.49,
+     "complete": true,
+     "cost": 1790.506,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 1575,
+     "ok": 1536,
+     "uses": 2730.4304761904764,
+     "complete": true,
+     "cost": 2731.630476190476,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1551,
+     "uses": 4034.1130158730157,
+     "complete": true,
+     "cost": 4036.2130158730156,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1559,
+     "uses": 2899.3155555555554,
+     "complete": true,
+     "cost": 2991.1251555555555,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1557,
+     "uses": 5049.947936507937,
+     "complete": true,
+     "cost": 5052.047936507937,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1540,
+     "uses": 2016.7111111111112,
+     "complete": true,
+     "cost": 2018.8111111111111,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 1575,
+     "ok": 1545,
+     "uses": 3027.4831746031746,
+     "complete": true,
+     "cost": 3029.5831746031745,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1556,
+     "uses": 4368.39873015873,
+     "complete": true,
+     "cost": 4369.59873015873,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1551,
+     "uses": 2318.3961904761904,
+     "complete": true,
+     "cost": 2410.2057904761905,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10/3": {
+   "best": {
+    "profile": "semcom-structured-p8000-r0.05-m1-b1",
+    "n": 1575,
+    "ok": 1568,
+    "uses": 5127.711746031746,
+    "complete": true,
+    "cost": 5129.811746031746,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 4936.595,
+     "complete": true,
+     "cost": 4938.695000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 7254.365,
+     "complete": true,
+     "cost": 7254.380999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 397,
+     "uses": 2228.44,
+     "complete": true,
+     "cost": 2229.64,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 2289.6,
+     "complete": true,
+     "cost": 2381.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 2848.655,
+     "complete": true,
+     "cost": 2940.4646000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 4285.25,
+     "complete": true,
+     "cost": 4286.45,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 5310.8,
+     "complete": true,
+     "cost": 5312.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 2481.125,
+     "complete": true,
+     "cost": 2483.225,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 7227.04,
+     "complete": true,
+     "cost": 7227.056,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 8977.785,
+     "complete": true,
+     "cost": 8977.801,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 3223.555,
+     "complete": true,
+     "cost": 3224.7549999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 3917.0,
+     "complete": true,
+     "cost": 3919.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 393,
+     "uses": 2210.08,
+     "complete": true,
+     "cost": 2211.2799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 2977.155,
+     "complete": true,
+     "cost": 2979.255,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 393,
+     "uses": 7237.38,
+     "complete": true,
+     "cost": 7237.396,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 392,
+     "uses": 2022.76,
+     "complete": true,
+     "cost": 2024.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 2695.53,
+     "complete": true,
+     "cost": 2696.73,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 5491.285,
+     "complete": true,
+     "cost": 5491.3009999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 391,
+     "uses": 2199.365,
+     "complete": true,
+     "cost": 2200.5649999999996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 1764.83,
+     "complete": true,
+     "cost": 1856.6396,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 390,
+     "uses": 4515.84,
+     "complete": true,
+     "cost": 4515.856,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 3728.905,
+     "complete": true,
+     "cost": 3728.9210000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 387,
+     "uses": 2817.89,
+     "complete": true,
+     "cost": 2817.906,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 387,
+     "uses": 3722.56,
+     "complete": true,
+     "cost": 3722.576,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 386,
+     "uses": 2769.55,
+     "complete": true,
+     "cost": 2769.5660000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 383,
+     "uses": 2016.25,
+     "complete": true,
+     "cost": 2018.35,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 380,
+     "uses": 3722.5,
+     "complete": true,
+     "cost": 3722.516,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 374,
+     "uses": 2892.74,
+     "complete": true,
+     "cost": 2892.756,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 370,
+     "uses": 1921.51,
+     "complete": true,
+     "cost": 1921.526,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 367,
+     "uses": 1956.745,
+     "complete": true,
+     "cost": 1956.761,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 362,
+     "uses": 1942.94,
+     "complete": true,
+     "cost": 1942.9560000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 361,
+     "uses": 2417.7,
+     "complete": true,
+     "cost": 2417.716,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1568,
+     "uses": 5127.711746031746,
+     "complete": true,
+     "cost": 5129.811746031746,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 1575,
+     "ok": 1551,
+     "uses": 7289.709206349206,
+     "complete": true,
+     "cost": 7289.725206349206,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1547,
+     "uses": 2277.4298412698413,
+     "complete": true,
+     "cost": 2278.629841269841,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1560,
+     "uses": 2380.073650793651,
+     "complete": true,
+     "cost": 2471.883250793651,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1559,
+     "uses": 2961.160634920635,
+     "complete": true,
+     "cost": 3052.970234920635,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1561,
+     "uses": 4454.80380952381,
+     "complete": true,
+     "cost": 4456.00380952381,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1556,
+     "uses": 5520.182857142857,
+     "complete": true,
+     "cost": 5521.382857142857,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 1575,
+     "ok": 1554,
+     "uses": 2610.5003174603175,
+     "complete": true,
+     "cost": 2612.6003174603175,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10-perda10/1": {
+   "best": {
+    "profile": "semcom-structured-p0-r0.125-m1-b4",
+    "n": 600,
+    "ok": 588,
+    "uses": 7173.56,
+    "complete": true,
+    "cost": 7173.576,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 7147.92,
+     "complete": true,
+     "cost": 7147.936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 388,
+     "uses": 1940.28,
+     "complete": true,
+     "cost": 1942.3799999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 387,
+     "uses": 1934.15,
+     "complete": true,
+     "cost": 1936.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 387,
+     "uses": 2109.9,
+     "complete": true,
+     "cost": 2111.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 386,
+     "uses": 7141.75,
+     "complete": true,
+     "cost": 7141.766,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 383,
+     "uses": 2104.0,
+     "complete": true,
+     "cost": 2105.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 375,
+     "uses": 2693.78,
+     "complete": true,
+     "cost": 2693.7960000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 373,
+     "uses": 3580.98,
+     "complete": true,
+     "cost": 3580.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 372,
+     "uses": 2684.33,
+     "complete": true,
+     "cost": 2684.346,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 372,
+     "uses": 3573.96,
+     "complete": true,
+     "cost": 3573.976,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 364,
+     "uses": 2781.925,
+     "complete": true,
+     "cost": 2873.7346000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 364,
+     "uses": 3864.68,
+     "complete": true,
+     "cost": 3866.7799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 361,
+     "uses": 5354.85,
+     "complete": true,
+     "cost": 5354.866,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 4203.21,
+     "complete": true,
+     "cost": 4204.41,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 8925.465,
+     "complete": true,
+     "cost": 8925.481,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 7138.79,
+     "complete": true,
+     "cost": 7138.806,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 354,
+     "uses": 3156.05,
+     "complete": true,
+     "cost": 3157.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 353,
+     "uses": 2225.89,
+     "complete": true,
+     "cost": 2317.6996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 353,
+     "uses": 5258.48,
+     "complete": true,
+     "cost": 5259.679999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 351,
+     "uses": 2628.27,
+     "complete": true,
+     "cost": 2629.47,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 349,
+     "uses": 1672.685,
+     "complete": true,
+     "cost": 1764.4946,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 346,
+     "uses": 2101.06,
+     "complete": true,
+     "cost": 2102.2599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 344,
+     "uses": 2901.125,
+     "complete": true,
+     "cost": 2903.225,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 343,
+     "uses": 4833.82,
+     "complete": true,
+     "cost": 4835.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 342,
+     "uses": 2680.56,
+     "complete": true,
+     "cost": 2680.576,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 342,
+     "uses": 3570.875,
+     "complete": true,
+     "cost": 3570.891,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 341,
+     "uses": 2415.845,
+     "complete": true,
+     "cost": 2417.9449999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 337,
+     "uses": 4463.52,
+     "complete": true,
+     "cost": 4463.536,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 332,
+     "uses": 1797.4,
+     "complete": true,
+     "cost": 1797.4160000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 332,
+     "uses": 2233.83,
+     "complete": true,
+     "cost": 2233.846,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 313,
+     "uses": 1786.98,
+     "complete": true,
+     "cost": 1786.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 291,
+     "uses": 1790.49,
+     "complete": true,
+     "cost": 1790.506,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1541,
+     "uses": 7211.52,
+     "complete": true,
+     "cost": 7211.536,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1532,
+     "uses": 2022.831746031746,
+     "complete": true,
+     "cost": 2024.931746031746,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1530,
+     "uses": 2016.7111111111112,
+     "complete": true,
+     "cost": 2018.8111111111111,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1523,
+     "uses": 2190.232380952381,
+     "complete": true,
+     "cost": 2191.4323809523808,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1527,
+     "uses": 7205.488253968254,
+     "complete": true,
+     "cost": 7205.504253968254,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1515,
+     "uses": 2184.1828571428573,
+     "complete": true,
+     "cost": 2185.382857142857,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 1575,
+     "ok": 1457,
+     "uses": 2717.495873015873,
+     "complete": true,
+     "cost": 2717.511873015873,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 1575,
+     "ok": 1499,
+     "uses": 3612.576507936508,
+     "complete": true,
+     "cost": 3612.592507936508,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10-perda10/3": {
+   "best": {
+    "profile": "semcom-structured-p0-r0.125-m1-b4",
+    "n": 1575,
+    "ok": 1548,
+    "uses": 7325.770158730159,
+    "complete": true,
+    "cost": 7325.786158730159,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 394,
+     "uses": 2248.02,
+     "complete": true,
+     "cost": 2249.22,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 2039.06,
+     "complete": true,
+     "cost": 2041.1599999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 2227.58,
+     "complete": true,
+     "cost": 2228.7799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 7235.22,
+     "complete": true,
+     "cost": 7235.236,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 391,
+     "uses": 7287.99,
+     "complete": true,
+     "cost": 7288.005999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 384,
+     "uses": 3672.65,
+     "complete": true,
+     "cost": 3672.666,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 384,
+     "uses": 3692.82,
+     "complete": true,
+     "cost": 3692.8360000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 375,
+     "uses": 2799.07,
+     "complete": true,
+     "cost": 2799.0860000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 373,
+     "uses": 5283.0,
+     "complete": true,
+     "cost": 5285.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 373,
+     "uses": 5679.74,
+     "complete": true,
+     "cost": 5679.755999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 371,
+     "uses": 2409.98,
+     "complete": true,
+     "cost": 2501.7896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 371,
+     "uses": 5727.74,
+     "complete": true,
+     "cost": 5728.94,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 368,
+     "uses": 2849.64,
+     "complete": true,
+     "cost": 2849.656,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 7687.285,
+     "complete": true,
+     "cost": 7687.3009999999995,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 367,
+     "uses": 2788.205,
+     "complete": true,
+     "cost": 2789.4049999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 366,
+     "uses": 9240.15,
+     "complete": true,
+     "cost": 9240.166,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 365,
+     "uses": 2622.27,
+     "complete": true,
+     "cost": 2624.37,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 3546.015,
+     "complete": true,
+     "cost": 3547.2149999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 4232.935,
+     "complete": true,
+     "cost": 4235.035000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 4724.51,
+     "complete": true,
+     "cost": 4724.526,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 2383.37,
+     "complete": true,
+     "cost": 2384.5699999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 11222.94,
+     "complete": true,
+     "cost": 11222.956,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 3130.52,
+     "complete": true,
+     "cost": 3132.62,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 358,
+     "uses": 2943.195,
+     "complete": true,
+     "cost": 3035.0046,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 356,
+     "uses": 1787.86,
+     "complete": true,
+     "cost": 1879.6696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 3793.735,
+     "complete": true,
+     "cost": 3793.751,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 4442.16,
+     "complete": true,
+     "cost": 4443.36,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 353,
+     "uses": 2014.38,
+     "complete": true,
+     "cost": 2014.3960000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 353,
+     "uses": 2858.525,
+     "complete": true,
+     "cost": 2858.541,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 339,
+     "uses": 2478.735,
+     "complete": true,
+     "cost": 2478.751,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 331,
+     "uses": 1971.14,
+     "complete": true,
+     "cost": 1971.1560000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 305,
+     "uses": 2070.03,
+     "complete": true,
+     "cost": 2070.0460000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1518,
+     "uses": 2321.554285714286,
+     "complete": true,
+     "cost": 2322.7542857142857,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1541,
+     "uses": 2113.3815873015874,
+     "complete": true,
+     "cost": 2115.4815873015873,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1530,
+     "uses": 2294.9841269841268,
+     "complete": true,
+     "cost": 2296.1841269841266,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 1575,
+     "ok": 1548,
+     "uses": 7325.770158730159,
+     "complete": true,
+     "cost": 7325.786158730159,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1534,
+     "uses": 7327.253333333333,
+     "complete": true,
+     "cost": 7327.269333333333,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 1575,
+     "ok": 1505,
+     "uses": 3769.9123809523808,
+     "complete": true,
+     "cost": 3769.928380952381,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 1575,
+     "ok": 1499,
+     "uses": 3728.9396825396825,
+     "complete": true,
+     "cost": 3728.9556825396826,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 1575,
+     "ok": 1459,
+     "uses": 2876.581587301587,
+     "complete": true,
+     "cost": 2876.5975873015873,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-20/1": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+    "n": 1575,
+    "ok": 1574,
+    "uses": 1742.0939682539683,
+    "complete": true,
+    "cost": 1833.9035682539684,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 970.14,
+     "complete": true,
+     "cost": 972.24,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1114.42,
+     "complete": true,
+     "cost": 1206.2296000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1117.38,
+     "complete": true,
+     "cost": 1209.1896000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1392.51,
+     "complete": true,
+     "cost": 1484.3196,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1672.685,
+     "complete": true,
+     "cost": 1764.4946,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 698.275,
+     "complete": true,
+     "cost": 790.0846,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 836.605,
+     "complete": true,
+     "cost": 928.4146000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 977.18,
+     "complete": true,
+     "cost": 979.28,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 1063.62,
+     "complete": true,
+     "cost": 1064.82,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1208.715,
+     "complete": true,
+     "cost": 1210.8149999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1314.85,
+     "complete": true,
+     "cost": 1316.05,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1052.0,
+     "complete": true,
+     "cost": 1053.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 1123.9,
+     "complete": true,
+     "cost": 1215.7096000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1576.525,
+     "complete": true,
+     "cost": 1577.7250000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 1934.15,
+     "complete": true,
+     "cost": 1936.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 1940.28,
+     "complete": true,
+     "cost": 1942.3799999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 967.075,
+     "complete": true,
+     "cost": 969.1750000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 1054.95,
+     "complete": true,
+     "cost": 1056.15,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 1449.035,
+     "complete": true,
+     "cost": 1451.135,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 1931.105,
+     "complete": true,
+     "cost": 1933.205,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 1490.46,
+     "complete": true,
+     "cost": 1490.476,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 396,
+     "uses": 1790.49,
+     "complete": true,
+     "cost": 1790.506,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 396,
+     "uses": 1797.4,
+     "complete": true,
+     "cost": 1797.4160000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 1278.255,
+     "complete": true,
+     "cost": 1278.2710000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.8-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 1119.025,
+     "complete": true,
+     "cost": 1119.0410000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 1786.98,
+     "complete": true,
+     "cost": 1786.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "n": 400,
+     "ok": 387,
+     "uses": 1119.025,
+     "complete": true,
+     "cost": 1119.0410000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "n": 400,
+     "ok": 379,
+     "uses": 895.245,
+     "complete": true,
+     "cost": 895.261,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 1575,
+     "ok": 1567,
+     "uses": 1011.0730158730158,
+     "complete": true,
+     "cost": 1013.1730158730159,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 1575,
+     "ok": 1572,
+     "uses": 1160.6895238095237,
+     "complete": true,
+     "cost": 1252.4991238095238,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1572,
+     "uses": 1163.6901587301588,
+     "complete": true,
+     "cost": 1255.4997587301589,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 1575,
+     "ok": 1571,
+     "uses": 1450.3339682539684,
+     "complete": true,
+     "cost": 1542.1435682539684,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 1575,
+     "ok": 1574,
+     "uses": 1742.0939682539683,
+     "complete": true,
+     "cost": 1833.9035682539684,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 1575,
+     "ok": 1572,
+     "uses": 727.1644444444445,
+     "complete": true,
+     "cost": 818.9740444444445,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 1575,
+     "ok": 1570,
+     "uses": 871.2901587301587,
+     "complete": true,
+     "cost": 963.0997587301588,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 1575,
+     "ok": 1568,
+     "uses": 1017.9555555555555,
+     "complete": true,
+     "cost": 1020.0555555555555,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-20/3": {
+   "best": {
+    "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+    "n": 1575,
+    "ok": 1574,
+    "uses": 1561.5669841269842,
+    "complete": true,
+    "cost": 1563.666984126984,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1019.395,
+     "complete": true,
+     "cost": 1021.495,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1109.205,
+     "complete": true,
+     "cost": 1110.405,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1367.17,
+     "complete": true,
+     "cost": 1368.3700000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1501.355,
+     "complete": true,
+     "cost": 1503.455,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1839.3,
+     "complete": true,
+     "cost": 1839.316,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1986.47,
+     "complete": true,
+     "cost": 1988.57,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 750.595,
+     "complete": true,
+     "cost": 842.4046000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 888.925,
+     "complete": true,
+     "cost": 980.7346,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 1028.27,
+     "complete": true,
+     "cost": 1030.37,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 1169.7,
+     "complete": true,
+     "cost": 1261.5096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 1176.22,
+     "complete": true,
+     "cost": 1268.0296,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1444.83,
+     "complete": true,
+     "cost": 1536.6396,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1628.845,
+     "complete": true,
+     "cost": 1630.045,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1725.005,
+     "complete": true,
+     "cost": 1816.8146000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1983.425,
+     "complete": true,
+     "cost": 1985.5249999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 1992.6,
+     "complete": true,
+     "cost": 1994.6999999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 1029.5,
+     "complete": true,
+     "cost": 1031.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 1112.34,
+     "complete": true,
+     "cost": 1113.54,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1166.74,
+     "complete": true,
+     "cost": 1258.5496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1261.035,
+     "complete": true,
+     "cost": 1263.135,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 1842.81,
+     "complete": true,
+     "cost": 1842.826,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 1849.72,
+     "complete": true,
+     "cost": 1849.736,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 397,
+     "uses": 1115.94,
+     "complete": true,
+     "cost": 1117.14,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 1550.6,
+     "complete": true,
+     "cost": 1550.616,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 1336.015,
+     "complete": true,
+     "cost": 1336.0310000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.8-m1-b1",
+     "n": 400,
+     "ok": 394,
+     "uses": 1190.155,
+     "complete": true,
+     "cost": 1190.171,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 1182.265,
+     "complete": true,
+     "cost": 1182.2810000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 955.1,
+     "complete": true,
+     "cost": 955.116,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 1575,
+     "ok": 1573,
+     "uses": 1060.7796825396824,
+     "complete": true,
+     "cost": 1062.8796825396823,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 1575,
+     "ok": 1572,
+     "uses": 1144.2412698412697,
+     "complete": true,
+     "cost": 1145.4412698412698,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 1575,
+     "ok": 1571,
+     "uses": 1415.8209523809523,
+     "complete": true,
+     "cost": 1417.0209523809524,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "n": 1575,
+     "ok": 1574,
+     "uses": 1561.5669841269842,
+     "complete": true,
+     "cost": 1563.666984126984,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 1575,
+     "ok": 1566,
+     "uses": 1864.3492063492063,
+     "complete": true,
+     "cost": 1864.3652063492063,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1573,
+     "uses": 2070.511746031746,
+     "complete": true,
+     "cost": 2072.611746031746,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 1575,
+     "ok": 1570,
+     "uses": 778.2425396825397,
+     "complete": true,
+     "cost": 870.0521396825397,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 1575,
+     "ok": 1570,
+     "uses": 922.368253968254,
+     "complete": true,
+     "cost": 1014.177853968254,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-5/1": {
+   "best": {
+    "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+    "n": 1575,
+    "ok": 1511,
+    "uses": 4368.39873015873,
+    "complete": true,
+    "cost": 4369.59873015873,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 385,
+     "uses": 4833.82,
+     "complete": true,
+     "cost": 4835.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 383,
+     "uses": 5258.48,
+     "complete": true,
+     "cost": 5259.679999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 381,
+     "uses": 2781.925,
+     "complete": true,
+     "cost": 2873.7346000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 380,
+     "uses": 3864.68,
+     "complete": true,
+     "cost": 3866.7799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 380,
+     "uses": 4203.21,
+     "complete": true,
+     "cost": 4204.41,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 378,
+     "uses": 3156.05,
+     "complete": true,
+     "cost": 3157.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 378,
+     "uses": 8925.465,
+     "complete": true,
+     "cost": 8925.481,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 377,
+     "uses": 2628.27,
+     "complete": true,
+     "cost": 2629.47,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 375,
+     "uses": 2109.9,
+     "complete": true,
+     "cost": 2111.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 375,
+     "uses": 2225.89,
+     "complete": true,
+     "cost": 2317.6996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 374,
+     "uses": 1672.685,
+     "complete": true,
+     "cost": 1764.4946,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 372,
+     "uses": 2104.0,
+     "complete": true,
+     "cost": 2105.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 372,
+     "uses": 2415.845,
+     "complete": true,
+     "cost": 2417.9449999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 372,
+     "uses": 2901.125,
+     "complete": true,
+     "cost": 2903.225,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 370,
+     "uses": 2101.06,
+     "complete": true,
+     "cost": 2102.2599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 370,
+     "uses": 7138.79,
+     "complete": true,
+     "cost": 7138.806,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 370,
+     "uses": 7147.92,
+     "complete": true,
+     "cost": 7147.936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 368,
+     "uses": 1934.15,
+     "complete": true,
+     "cost": 1936.25,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 366,
+     "uses": 7141.75,
+     "complete": true,
+     "cost": 7141.766,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 357,
+     "uses": 5354.85,
+     "complete": true,
+     "cost": 5354.866,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 355,
+     "uses": 1940.28,
+     "complete": true,
+     "cost": 1942.3799999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 4463.52,
+     "complete": true,
+     "cost": 4463.536,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 348,
+     "uses": 3573.96,
+     "complete": true,
+     "cost": 3573.976,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 346,
+     "uses": 3580.98,
+     "complete": true,
+     "cost": 3580.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 338,
+     "uses": 2693.78,
+     "complete": true,
+     "cost": 2693.7960000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 336,
+     "uses": 2684.33,
+     "complete": true,
+     "cost": 2684.346,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 335,
+     "uses": 3570.875,
+     "complete": true,
+     "cost": 3570.891,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 328,
+     "uses": 2680.56,
+     "complete": true,
+     "cost": 2680.576,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 314,
+     "uses": 2233.83,
+     "complete": true,
+     "cost": 2233.846,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 295,
+     "uses": 1790.49,
+     "complete": true,
+     "cost": 1790.506,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 292,
+     "uses": 1786.98,
+     "complete": true,
+     "cost": 1786.996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 284,
+     "uses": 1797.4,
+     "complete": true,
+     "cost": 1797.4160000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1509,
+     "uses": 5049.947936507937,
+     "complete": true,
+     "cost": 5052.047936507937,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1505,
+     "uses": 5469.104761904762,
+     "complete": true,
+     "cost": 5470.304761904762,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1506,
+     "uses": 2899.3155555555554,
+     "complete": true,
+     "cost": 2991.1251555555555,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1505,
+     "uses": 4034.1130158730157,
+     "complete": true,
+     "cost": 4036.2130158730156,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1511,
+     "uses": 4368.39873015873,
+     "complete": true,
+     "cost": 4369.59873015873,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 1575,
+     "ok": 1460,
+     "uses": 3279.192380952381,
+     "complete": true,
+     "cost": 3280.392380952381,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 1575,
+     "ok": 1478,
+     "uses": 9007.964444444444,
+     "complete": true,
+     "cost": 9007.980444444443,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 1575,
+     "ok": 1477,
+     "uses": 2730.4304761904764,
+     "complete": true,
+     "cost": 2731.630476190476,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-5/3": {
+   "best": {
+    "profile": "semcom-structured-p8000-r0.05-m1-b1",
+    "n": 1575,
+    "ok": 1532,
+    "uses": 5170.87492063492,
+    "complete": true,
+    "cost": 5172.974920634921,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 4960.83,
+     "complete": true,
+     "cost": 4962.93,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 400,
+     "ok": 389,
+     "uses": 2893.965,
+     "complete": true,
+     "cost": 2985.7746,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 4008.06,
+     "complete": true,
+     "cost": 4010.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 400,
+     "ok": 388,
+     "uses": 5439.975,
+     "complete": true,
+     "cost": 5441.175,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 386,
+     "uses": 2091.83,
+     "complete": true,
+     "cost": 2093.93,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 382,
+     "uses": 3234.045,
+     "complete": true,
+     "cost": 3236.145,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 400,
+     "ok": 381,
+     "uses": 2385.08,
+     "complete": true,
+     "cost": 2386.2799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 400,
+     "ok": 381,
+     "uses": 9137.45,
+     "complete": true,
+     "cost": 9137.466,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 380,
+     "uses": 1768.315,
+     "complete": true,
+     "cost": 1860.1246,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 379,
+     "uses": 2181.54,
+     "complete": true,
+     "cost": 2183.64,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "n": 400,
+     "ok": 379,
+     "uses": 7433.02,
+     "complete": true,
+     "cost": 7433.036,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 378,
+     "uses": 3270.625,
+     "complete": true,
+     "cost": 3271.825,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 378,
+     "uses": 4407.0,
+     "complete": true,
+     "cost": 4408.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 2328.58,
+     "complete": true,
+     "cost": 2420.3896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 2575.79,
+     "complete": true,
+     "cost": 2577.89,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.1-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 2899.39,
+     "complete": true,
+     "cost": 2900.5899999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b2",
+     "n": 400,
+     "ok": 376,
+     "uses": 7389.58,
+     "complete": true,
+     "cost": 7389.596,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b4",
+     "n": 400,
+     "ok": 373,
+     "uses": 2276.96,
+     "complete": true,
+     "cost": 2278.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b1",
+     "n": 400,
+     "ok": 370,
+     "uses": 2350.56,
+     "complete": true,
+     "cost": 2351.7599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.125-m1-b1",
+     "n": 400,
+     "ok": 370,
+     "uses": 7412.025,
+     "complete": true,
+     "cost": 7412.040999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 365,
+     "uses": 5636.29,
+     "complete": true,
+     "cost": 5636.306,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 4762.415,
+     "complete": true,
+     "cost": 4762.431,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b2",
+     "n": 400,
+     "ok": 356,
+     "uses": 3935.31,
+     "complete": true,
+     "cost": 3935.326,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b4",
+     "n": 400,
+     "ok": 350,
+     "uses": 3917.06,
+     "complete": true,
+     "cost": 3917.076,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.25-m1-b1",
+     "n": 400,
+     "ok": 341,
+     "uses": 3806.235,
+     "complete": true,
+     "cost": 3806.251,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 337,
+     "uses": 3087.12,
+     "complete": true,
+     "cost": 3087.136,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 323,
+     "uses": 2524.8,
+     "complete": true,
+     "cost": 2524.8160000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 322,
+     "uses": 2983.55,
+     "complete": true,
+     "cost": 2983.5660000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 320,
+     "uses": 2960.44,
+     "complete": true,
+     "cost": 2960.456,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 306,
+     "uses": 2127.36,
+     "complete": true,
+     "cost": 2127.376,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 298,
+     "uses": 2175.505,
+     "complete": true,
+     "cost": 2175.521,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 295,
+     "uses": 2151.5,
+     "complete": true,
+     "cost": 2151.516,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1532,
+     "uses": 5170.87492063492,
+     "complete": true,
+     "cost": 5172.974920634921,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1529,
+     "uses": 2996.7555555555555,
+     "complete": true,
+     "cost": 3088.5651555555555,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "n": 1575,
+     "ok": 1519,
+     "uses": 4159.409523809524,
+     "complete": true,
+     "cost": 4161.509523809525,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "n": 1575,
+     "ok": 1523,
+     "uses": 5649.086984126984,
+     "complete": true,
+     "cost": 5650.286984126984,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1474,
+     "uses": 2231.2279365079366,
+     "complete": true,
+     "cost": 2233.3279365079366,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.0833-m1-b1",
+     "n": 1575,
+     "ok": 1507,
+     "uses": 3251.448888888889,
+     "complete": true,
+     "cost": 3253.548888888889,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.125-m1-b2",
+     "n": 1575,
+     "ok": 1477,
+     "uses": 2384.553650793651,
+     "complete": true,
+     "cost": 2385.7536507936506,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "n": 1575,
+     "ok": 1497,
+     "uses": 9240.33015873016,
+     "complete": true,
+     "cost": 9240.346158730159,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10/1": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+    "n": 2000,
+    "ok": 2000,
+    "uses": 984.64,
+    "complete": true,
+    "cost": 1076.4496,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1000.4,
+     "complete": true,
+     "cost": 1092.2096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1014.4,
+     "complete": true,
+     "cost": 1106.2096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.8-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1116.4,
+     "complete": true,
+     "cost": 1117.6000000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m4-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1148.0,
+     "complete": true,
+     "cost": 1150.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1224.0,
+     "complete": true,
+     "cost": 1225.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1276.4,
+     "complete": true,
+     "cost": 1278.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1195.2,
+     "complete": true,
+     "cost": 1287.0096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1244.8,
+     "complete": true,
+     "cost": 1336.6096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1405.6,
+     "complete": true,
+     "cost": 1406.8,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 1404.8,
+     "complete": true,
+     "cost": 1496.6096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1480.0,
+     "complete": true,
+     "cost": 1571.8096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1506.0,
+     "complete": true,
+     "cost": 1597.8096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1652.0,
+     "complete": true,
+     "cost": 1653.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 1593.6,
+     "complete": true,
+     "cost": 1685.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1717.2,
+     "complete": true,
+     "cost": 1719.3,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1842.4,
+     "complete": true,
+     "cost": 1843.6000000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1771.2,
+     "complete": true,
+     "cost": 1863.0096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1902.4,
+     "complete": true,
+     "cost": 1904.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2013.2,
+     "complete": true,
+     "cost": 2014.4,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2086.0,
+     "complete": true,
+     "cost": 2088.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2028.8,
+     "complete": true,
+     "cost": 2120.6096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m4-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1116.4,
+     "complete": true,
+     "cost": 1117.6000000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1450.4,
+     "complete": true,
+     "cost": 1452.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1768.4,
+     "complete": true,
+     "cost": 1768.4160000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 2082.4,
+     "complete": true,
+     "cost": 2082.416,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.8-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1568.0,
+     "complete": true,
+     "cost": 1568.016,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1568.0,
+     "complete": true,
+     "cost": 1568.016,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.8-m1-b1",
+     "n": 400,
+     "ok": 397,
+     "uses": 1148.0,
+     "complete": true,
+     "cost": 1150.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 1306.8,
+     "complete": true,
+     "cost": 1306.816,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m4-b1",
+     "n": 400,
+     "ok": 367,
+     "uses": 1111.2,
+     "complete": true,
+     "cost": 1111.2160000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 984.64,
+     "complete": true,
+     "cost": 1076.4496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1010.72,
+     "complete": true,
+     "cost": 1102.5296,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.8-m1-b1",
+     "n": 2000,
+     "ok": 1992,
+     "uses": 1092.32,
+     "complete": true,
+     "cost": 1093.52,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m4-b1",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 1127.68,
+     "complete": true,
+     "cost": 1129.78,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.7-m1-b1",
+     "n": 2000,
+     "ok": 1997,
+     "uses": 1202.72,
+     "complete": true,
+     "cost": 1203.92,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.7-m1-b1",
+     "n": 2000,
+     "ok": 1997,
+     "uses": 1257.52,
+     "complete": true,
+     "cost": 1259.62,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1176.48,
+     "complete": true,
+     "cost": 1268.2896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1224.8,
+     "complete": true,
+     "cost": 1316.6096,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10/3": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+    "n": 2000,
+    "ok": 2000,
+    "uses": 988.384,
+    "complete": true,
+    "cost": 1080.1936,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1003.76,
+     "complete": true,
+     "cost": 1095.5696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1017.76,
+     "complete": true,
+     "cost": 1109.5696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1198.56,
+     "complete": true,
+     "cost": 1290.3696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1248.16,
+     "complete": true,
+     "cost": 1339.9696000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1408.96,
+     "complete": true,
+     "cost": 1410.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 1408.16,
+     "complete": true,
+     "cost": 1499.9696000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1483.36,
+     "complete": true,
+     "cost": 1575.1696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1509.36,
+     "complete": true,
+     "cost": 1601.1696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1655.36,
+     "complete": true,
+     "cost": 1656.56,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 1596.96,
+     "complete": true,
+     "cost": 1688.7696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1720.56,
+     "complete": true,
+     "cost": 1722.6599999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.7-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1771.76,
+     "complete": true,
+     "cost": 1771.776,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 1845.76,
+     "complete": true,
+     "cost": 1846.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 1774.56,
+     "complete": true,
+     "cost": 1866.3696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2016.56,
+     "complete": true,
+     "cost": 2017.76,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2085.76,
+     "complete": true,
+     "cost": 2085.7760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2089.36,
+     "complete": true,
+     "cost": 2091.46,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2032.16,
+     "complete": true,
+     "cost": 2123.9696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.8-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1119.76,
+     "complete": true,
+     "cost": 1120.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m4-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1119.76,
+     "complete": true,
+     "cost": 1120.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1227.36,
+     "complete": true,
+     "cost": 1228.56,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.6-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 1453.76,
+     "complete": true,
+     "cost": 1455.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 1905.76,
+     "complete": true,
+     "cost": 1907.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.8-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1151.36,
+     "complete": true,
+     "cost": 1153.4599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.7-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1279.76,
+     "complete": true,
+     "cost": 1281.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.8-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1571.36,
+     "complete": true,
+     "cost": 1571.376,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 1571.36,
+     "complete": true,
+     "cost": 1571.376,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m4-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 1151.36,
+     "complete": true,
+     "cost": 1153.4599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "n": 400,
+     "ok": 392,
+     "uses": 1310.16,
+     "complete": true,
+     "cost": 1310.1760000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m4-b1",
+     "n": 400,
+     "ok": 366,
+     "uses": 1114.56,
+     "complete": true,
+     "cost": 1114.576,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 988.384,
+     "complete": true,
+     "cost": 1080.1936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1014.464,
+     "complete": true,
+     "cost": 1106.2736,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1180.224,
+     "complete": true,
+     "cost": 1272.0336,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1228.544,
+     "complete": true,
+     "cost": 1320.3536000000001,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "n": 2000,
+     "ok": 1997,
+     "uses": 1382.464,
+     "complete": true,
+     "cost": 1383.664,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.5-m1-b4",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 1396.704,
+     "complete": true,
+     "cost": 1488.5136,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1468.864,
+     "complete": true,
+     "cost": 1560.6736,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 1485.424,
+     "complete": true,
+     "cost": 1577.2336,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10-perda10/1": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.125-m1-b4",
+    "n": 2000,
+    "ok": 1999,
+    "uses": 2930.24,
+    "complete": true,
+    "cost": 3022.0496,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2028.8,
+     "complete": true,
+     "cost": 2120.6096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 3006.4,
+     "complete": true,
+     "cost": 3007.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2960.0,
+     "complete": true,
+     "cost": 3051.8096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3131.2,
+     "complete": true,
+     "cost": 3133.2999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3684.8,
+     "complete": true,
+     "cost": 3686.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 3434.4,
+     "complete": true,
+     "cost": 3436.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 3804.8,
+     "complete": true,
+     "cost": 3806.9,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 4126.4,
+     "complete": true,
+     "cost": 4126.415999999999,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 2489.6,
+     "complete": true,
+     "cost": 2581.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 2680.0,
+     "complete": true,
+     "cost": 2682.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 3768.8,
+     "complete": true,
+     "cost": 3768.8160000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 394,
+     "uses": 3304.0,
+     "complete": true,
+     "cost": 3305.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 393,
+     "uses": 2572.0,
+     "complete": true,
+     "cost": 2573.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 382,
+     "uses": 2385.6,
+     "complete": true,
+     "cost": 2387.7,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 378,
+     "uses": 3006.4,
+     "complete": true,
+     "cost": 3006.416,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 371,
+     "uses": 2329.6,
+     "complete": true,
+     "cost": 2330.7999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 368,
+     "uses": 2324.8,
+     "complete": true,
+     "cost": 2416.6096000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 367,
+     "uses": 2384.8,
+     "complete": true,
+     "cost": 2386.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 2478.8,
+     "complete": true,
+     "cost": 2478.8160000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 3030.4,
+     "complete": true,
+     "cost": 3030.416,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 3305.6,
+     "complete": true,
+     "cost": 3307.7,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 359,
+     "uses": 3611.2,
+     "complete": true,
+     "cost": 3611.216,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 358,
+     "uses": 3174.4,
+     "complete": true,
+     "cost": 3175.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 358,
+     "uses": 3430.4,
+     "complete": true,
+     "cost": 3522.2096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 358,
+     "uses": 4070.4,
+     "complete": true,
+     "cost": 4072.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 357,
+     "uses": 2907.6,
+     "complete": true,
+     "cost": 2999.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 3917.2,
+     "complete": true,
+     "cost": 3918.3999999999996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 350,
+     "uses": 2493.2,
+     "complete": true,
+     "cost": 2495.2999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 335,
+     "uses": 2613.6,
+     "complete": true,
+     "cost": 2613.616,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 2021.44,
+     "complete": true,
+     "cost": 2113.2496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 2966.08,
+     "complete": true,
+     "cost": 2967.2799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 2930.24,
+     "complete": true,
+     "cost": 3022.0496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1991,
+     "uses": 3093.76,
+     "complete": true,
+     "cost": 3095.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1991,
+     "uses": 3632.64,
+     "complete": true,
+     "cost": 3633.8399999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 2000,
+     "ok": 1989,
+     "uses": 3371.68,
+     "complete": true,
+     "cost": 3373.7799999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1989,
+     "uses": 3742.08,
+     "complete": true,
+     "cost": 3744.18,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 4094.72,
+     "complete": true,
+     "cost": 4094.736,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10-perda10/3": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.125-m1-b4",
+    "n": 2000,
+    "ok": 2000,
+    "uses": 2933.984,
+    "complete": true,
+    "cost": 3025.7936,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 3009.76,
+     "complete": true,
+     "cost": 3010.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2963.36,
+     "complete": true,
+     "cost": 3055.1696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 2575.36,
+     "complete": true,
+     "cost": 2576.56,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 2032.16,
+     "complete": true,
+     "cost": 2123.9696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 3688.16,
+     "complete": true,
+     "cost": 3689.3599999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 2492.96,
+     "complete": true,
+     "cost": 2584.7696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 397,
+     "uses": 3134.56,
+     "complete": true,
+     "cost": 3136.66,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 397,
+     "uses": 3437.76,
+     "complete": true,
+     "cost": 3439.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 2683.36,
+     "complete": true,
+     "cost": 2685.46,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 3307.36,
+     "complete": true,
+     "cost": 3308.56,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 389,
+     "uses": 3018.24,
+     "complete": true,
+     "cost": 3018.256,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 384,
+     "uses": 2332.96,
+     "complete": true,
+     "cost": 2334.16,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 380,
+     "uses": 2388.96,
+     "complete": true,
+     "cost": 2391.06,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 366,
+     "uses": 3315.84,
+     "complete": true,
+     "cost": 3317.94,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 365,
+     "uses": 2085.76,
+     "complete": true,
+     "cost": 2085.7760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 365,
+     "uses": 2089.36,
+     "complete": true,
+     "cost": 2091.46,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 365,
+     "uses": 3433.76,
+     "complete": true,
+     "cost": 3525.5696000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 363,
+     "uses": 2388.16,
+     "complete": true,
+     "cost": 2389.3599999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 362,
+     "uses": 2482.16,
+     "complete": true,
+     "cost": 2482.176,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 362,
+     "uses": 3177.76,
+     "complete": true,
+     "cost": 3178.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 361,
+     "uses": 2496.56,
+     "complete": true,
+     "cost": 2498.66,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 360,
+     "uses": 2925.6,
+     "complete": true,
+     "cost": 3017.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 357,
+     "uses": 3633.92,
+     "complete": true,
+     "cost": 3633.936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1667-m1-b1",
+     "n": 400,
+     "ok": 356,
+     "uses": 1774.56,
+     "complete": true,
+     "cost": 1866.3696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 355,
+     "uses": 2016.56,
+     "complete": true,
+     "cost": 2017.76,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 354,
+     "uses": 2336.32,
+     "complete": true,
+     "cost": 2428.1296,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 352,
+     "uses": 3041.84,
+     "complete": true,
+     "cost": 3041.856,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 325,
+     "uses": 1923.68,
+     "complete": true,
+     "cost": 1925.78,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 325,
+     "uses": 2616.96,
+     "complete": true,
+     "cost": 2616.976,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1993,
+     "uses": 2969.824,
+     "complete": true,
+     "cost": 2971.024,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2933.984,
+     "complete": true,
+     "cost": 3025.7936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 2000,
+     "ok": 1987,
+     "uses": 2524.544,
+     "complete": true,
+     "cost": 2525.7439999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1993,
+     "uses": 2025.184,
+     "complete": true,
+     "cost": 2116.9936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1992,
+     "uses": 3636.384,
+     "complete": true,
+     "cost": 3637.584,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 1985,
+     "uses": 2453.344,
+     "complete": true,
+     "cost": 2545.1536,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1988,
+     "uses": 3097.504,
+     "complete": true,
+     "cost": 3099.604,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 2000,
+     "ok": 1982,
+     "uses": 3375.424,
+     "complete": true,
+     "cost": 3377.524,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-5/1": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.125-m1-b1",
+    "n": 2000,
+    "ok": 2000,
+    "uses": 2284.48,
+    "complete": true,
+    "cost": 2376.2896,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2028.8,
+     "complete": true,
+     "cost": 2120.6096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2324.8,
+     "complete": true,
+     "cost": 2416.6096000000002,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 2489.6,
+     "complete": true,
+     "cost": 2581.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2907.6,
+     "complete": true,
+     "cost": 2999.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2960.0,
+     "complete": true,
+     "cost": 3051.8096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3174.4,
+     "complete": true,
+     "cost": 3175.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 3304.0,
+     "complete": true,
+     "cost": 3305.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 3434.4,
+     "complete": true,
+     "cost": 3436.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3430.4,
+     "complete": true,
+     "cost": 3522.2096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3611.2,
+     "complete": true,
+     "cost": 3611.216,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 3684.8,
+     "complete": true,
+     "cost": 3686.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 3768.8,
+     "complete": true,
+     "cost": 3768.8160000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 2013.2,
+     "complete": true,
+     "cost": 2014.4,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 2384.8,
+     "complete": true,
+     "cost": 2386.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 3030.4,
+     "complete": true,
+     "cost": 3030.416,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3131.2,
+     "complete": true,
+     "cost": 3133.2999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 3305.6,
+     "complete": true,
+     "cost": 3307.7,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3804.8,
+     "complete": true,
+     "cost": 3806.9,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 3917.2,
+     "complete": true,
+     "cost": 3918.3999999999996,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 2493.2,
+     "complete": true,
+     "cost": 2495.2999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 2572.0,
+     "complete": true,
+     "cost": 2573.2,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 398,
+     "uses": 2680.0,
+     "complete": true,
+     "cost": 2682.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 398,
+     "uses": 3006.4,
+     "complete": true,
+     "cost": 3007.6,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 396,
+     "uses": 2086.0,
+     "complete": true,
+     "cost": 2088.1,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 395,
+     "uses": 2613.6,
+     "complete": true,
+     "cost": 2613.616,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 393,
+     "uses": 2478.8,
+     "complete": true,
+     "cost": 2478.8160000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 392,
+     "uses": 2385.6,
+     "complete": true,
+     "cost": 2387.7,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 391,
+     "uses": 3006.4,
+     "complete": true,
+     "cost": 3006.416,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 390,
+     "uses": 2329.6,
+     "complete": true,
+     "cost": 2330.7999999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 387,
+     "uses": 1902.4,
+     "complete": true,
+     "cost": 1904.5,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 386,
+     "uses": 2082.4,
+     "complete": true,
+     "cost": 2082.416,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 2021.44,
+     "complete": true,
+     "cost": 2113.2496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2284.48,
+     "complete": true,
+     "cost": 2376.2896,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2449.6,
+     "complete": true,
+     "cost": 2541.4096,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2857.76,
+     "complete": true,
+     "cost": 2949.5696000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2930.24,
+     "complete": true,
+     "cost": 3022.0496,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 3114.56,
+     "complete": true,
+     "cost": 3115.7599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 3248.8,
+     "complete": true,
+     "cost": 3250.0,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 2000,
+     "ok": 1997,
+     "uses": 3371.68,
+     "complete": true,
+     "cost": 3373.7799999999997,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-5/3": {
+   "best": {
+    "profile": "semcom-structured-p-1-r0.125-m1-b1",
+    "n": 2000,
+    "ok": 2000,
+    "uses": 2288.224,
+    "complete": true,
+    "cost": 2380.0336,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2089.36,
+     "complete": true,
+     "cost": 2091.46,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2032.16,
+     "complete": true,
+     "cost": 2123.9696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2328.16,
+     "complete": true,
+     "cost": 2419.9696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2496.56,
+     "complete": true,
+     "cost": 2498.66,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 2492.96,
+     "complete": true,
+     "cost": 2584.7696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 2683.36,
+     "complete": true,
+     "cost": 2685.46,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 2910.96,
+     "complete": true,
+     "cost": 3002.7696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 3009.76,
+     "complete": true,
+     "cost": 3010.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3033.76,
+     "complete": true,
+     "cost": 3033.7760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 2963.36,
+     "complete": true,
+     "cost": 3055.1696,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3177.76,
+     "complete": true,
+     "cost": 3178.96,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 3307.36,
+     "complete": true,
+     "cost": 3308.56,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b2",
+     "n": 400,
+     "ok": 400,
+     "uses": 3437.76,
+     "complete": true,
+     "cost": 3439.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3433.76,
+     "complete": true,
+     "cost": 3525.5696000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3614.56,
+     "complete": true,
+     "cost": 3614.576,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 400,
+     "uses": 3688.16,
+     "complete": true,
+     "cost": 3689.3599999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "n": 400,
+     "ok": 400,
+     "uses": 3920.56,
+     "complete": true,
+     "cost": 3921.7599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 2388.16,
+     "complete": true,
+     "cost": 2389.3599999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 2575.36,
+     "complete": true,
+     "cost": 2576.56,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3134.56,
+     "complete": true,
+     "cost": 3136.66,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b1",
+     "n": 400,
+     "ok": 399,
+     "uses": 3308.96,
+     "complete": true,
+     "cost": 3311.06,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "n": 400,
+     "ok": 399,
+     "uses": 3772.16,
+     "complete": true,
+     "cost": 3772.176,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.25-m1-b4",
+     "n": 400,
+     "ok": 399,
+     "uses": 3808.16,
+     "complete": true,
+     "cost": 3810.2599999999998,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "n": 400,
+     "ok": 398,
+     "uses": 2482.16,
+     "complete": true,
+     "cost": 2482.176,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 397,
+     "uses": 2399.52,
+     "complete": true,
+     "cost": 2401.62,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "n": 400,
+     "ok": 395,
+     "uses": 2016.56,
+     "complete": true,
+     "cost": 2017.76,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.5-m1-b2",
+     "n": 400,
+     "ok": 392,
+     "uses": 1905.76,
+     "complete": true,
+     "cost": 1907.86,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "n": 400,
+     "ok": 392,
+     "uses": 2343.52,
+     "complete": true,
+     "cost": 2344.72,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "n": 400,
+     "ok": 392,
+     "uses": 2630.72,
+     "complete": true,
+     "cost": 2630.736,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "n": 400,
+     "ok": 392,
+     "uses": 3009.76,
+     "complete": true,
+     "cost": 3009.7760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "n": 400,
+     "ok": 376,
+     "uses": 2085.76,
+     "complete": true,
+     "cost": 2085.7760000000003,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.4-m1-b1",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 2055.104,
+     "complete": true,
+     "cost": 2057.2039999999997,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.25-m1-b4",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 2025.184,
+     "complete": true,
+     "cost": 2116.9936,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2288.224,
+     "complete": true,
+     "cost": 2380.0336,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b1",
+     "n": 2000,
+     "ok": 1996,
+     "uses": 2451.824,
+     "complete": true,
+     "cost": 2453.924,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.125-m1-b2",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2453.344,
+     "complete": true,
+     "cost": 2545.1536,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p8000-r0.3333-m1-b2",
+     "n": 2000,
+     "ok": 1999,
+     "uses": 2642.464,
+     "complete": true,
+     "cost": 2644.564,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "n": 2000,
+     "ok": 2000,
+     "uses": 2861.504,
+     "complete": true,
+     "cost": 2953.3136,
+     "full": true
+    },
+    {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b4",
+     "n": 2000,
+     "ok": 1995,
+     "uses": 2969.824,
+     "complete": true,
+     "cost": 2971.024,
+     "full": true
+    }
+   ]
+  }
+ }
+}

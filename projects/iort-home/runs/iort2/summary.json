@@ -1,0 +1,2729 @@
+{
+ "reference": {
+  "tasks": 337,
+  "homes": 32,
+  "results": {
+   "correct": 337
+  },
+  "messages": 98048,
+  "actions": 21069,
+  "by_activity": {
+   "fetch": 64,
+   "visitor": 58,
+   "coffee": 60,
+   "fall": 57,
+   "find": 64,
+   "medication": 34
+  }
+ },
+ "configs": {
+  "moderado/1/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9436201780415431,
+    0.9121187683284457,
+    0.9709302325581395
+   ],
+   "correct": 318,
+   "results": {
+    "correct": 318,
+    "incomplete": 19
+   },
+   "by_activity": {
+    "fetch": [
+     59,
+     64
+    ],
+    "medication": [
+     30,
+     34
+    ],
+    "coffee": [
+     56,
+     60
+    ],
+    "visitor": [
+     55,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     62,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 2,
+    "fall_missed": 1
+   },
+   "unsafe_tasks": 3,
+   "false_alarm": 3,
+   "ha_accuracy": [
+    0.9593202861301648,
+    0.9513394749866682,
+    0.9667489413850303
+   ],
+   "delivery": 0.9900119002817417,
+   "in_contract": 0.9900119002817417,
+   "silent_wrong": 0,
+   "sent": 98317,
+   "uses_per_message": 1953.533254163573,
+   "uses_per_task": 569927.3856071217,
+   "links": {
+    "sensor": {
+     "delivery": 0.9869226673765473,
+     "uses": 1336.6290429921469,
+     "sent": 30052
+    },
+    "watch": {
+     "delivery": 0.9852592787575678,
+     "uses": 2034.2321663595683,
+     "sent": 3799
+    },
+    "wifi": {
+     "delivery": 0.9917320758229144,
+     "uses": 2231.343033537058,
+     "sent": 64466
+    }
+   }
+  },
+  "moderado/1/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.16023738872403562,
+    0.1393939393939394,
+    0.1791044776119403
+   ],
+   "correct": 54,
+   "results": {
+    "incomplete": 283,
+    "correct": 54
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     54,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "fall_missed": 25
+   },
+   "unsafe_tasks": 29,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.8955721067459094,
+    0.8860021165133823,
+    0.9051756305834742
+   ],
+   "delivery": 0.6438445743581696,
+   "in_contract": 0.3702148807888989,
+   "silent_wrong": 20922,
+   "sent": 76461,
+   "uses_per_message": 3517.7427592210406,
+   "uses_per_task": 798130.9469222552,
+   "links": {
+    "sensor": {
+     "delivery": 0.8628341512482092,
+     "uses": 5729.316670222818,
+     "sent": 32807
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 3009.752134666992,
+     "sent": 4099
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 1484.6042219694098,
+     "sent": 39555
+    }
+   }
+  },
+  "moderado/1/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9614243323442137,
+    0.9410027208266916,
+    0.9797687861271677
+   ],
+   "correct": 324,
+   "results": {
+    "correct": 324,
+    "incomplete": 13
+   },
+   "by_activity": {
+    "fetch": [
+     63,
+     64
+    ],
+    "medication": [
+     32,
+     34
+    ],
+    "coffee": [
+     55,
+     60
+    ],
+    "visitor": [
+     56,
+     58
+    ],
+    "fall": [
+     54,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 1,
+    "fall_missed": 1
+   },
+   "unsafe_tasks": 2,
+   "false_alarm": 2,
+   "ha_accuracy": [
+    0.9695967265801622,
+    0.9627717833132312,
+    0.9759792671551597
+   ],
+   "delivery": 0.9944086284334993,
+   "in_contract": 0.9944086284334993,
+   "silent_wrong": 0,
+   "sent": 98187,
+   "uses_per_message": 507.62002296841735,
+   "uses_per_task": 147898.18158813057,
+   "links": {
+    "sensor": {
+     "delivery": 0.9878501857616226,
+     "uses": 146.26722897211903,
+     "sent": 29877
+    },
+    "watch": {
+     "delivery": 0.9876443728176202,
+     "uses": 244.19876443728177,
+     "sent": 3723
+    },
+    "wifi": {
+     "delivery": 0.9978323811293295,
+     "uses": 550.3893972471241,
+     "sent": 64587
+    }
+   }
+  },
+  "moderado/1/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9970326409495549,
+    0.990909090909091,
+    1.0
+   ],
+   "correct": 336,
+   "results": {
+    "correct": 336,
+    "incomplete": 1
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     60,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 1,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.9949188365502791,
+    0.9930146145250638,
+    0.9965932315856765
+   ],
+   "delivery": 0.9993916596538543,
+   "in_contract": 0.9993916596538543,
+   "silent_wrong": 0,
+   "sent": 98629,
+   "uses_per_message": 1107.9260566202638,
+   "uses_per_task": 324254.12177566765,
+   "links": {
+    "sensor": {
+     "delivery": 0.998143961124422,
+     "uses": 1001.1612054128843,
+     "sent": 29633
+    },
+    "watch": {
+     "delivery": 0.9986449864498645,
+     "uses": 1736.4823848238482,
+     "sent": 3690
+    },
+    "wifi": {
+     "delivery": 1.0,
+     "uses": 982.1994916240468,
+     "sent": 65306
+    }
+   }
+  },
+  "moderado/3/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9762611275964391,
+    0.9590643274853801,
+    0.9910179640718563
+   ],
+   "correct": 329,
+   "results": {
+    "correct": 329,
+    "incomplete": 8
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     32,
+     34
+    ],
+    "coffee": [
+     57,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     63,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 2,
+   "ha_accuracy": [
+    0.9662735124568358,
+    0.9591933192814381,
+    0.9721778329716543
+   ],
+   "delivery": 0.992513902752032,
+   "in_contract": 0.992513902752032,
+   "silent_wrong": 0,
+   "sent": 98182,
+   "uses_per_message": 1897.39305536249,
+   "uses_per_task": 552788.857452819,
+   "links": {
+    "sensor": {
+     "delivery": 0.9862437777478811,
+     "uses": 1128.9153773711826,
+     "sent": 29732
+    },
+    "watch": {
+     "delivery": 0.9905736601131161,
+     "uses": 2090.139509830326,
+     "sent": 3713
+    },
+    "wifi": {
+     "delivery": 0.9955048890124658,
+     "uses": 2234.2917342478027,
+     "sent": 64737
+    }
+   }
+  },
+  "moderado/3/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.16023738872403562,
+    0.14018542770403,
+    0.1782477341389728
+   ],
+   "correct": 54,
+   "results": {
+    "incomplete": 283,
+    "correct": 54
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     54,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "door_left_unlocked": 2,
+    "fall_missed": 25
+   },
+   "unsafe_tasks": 31,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.892228848038425,
+    0.8819153741257505,
+    0.9024466501725916
+   ],
+   "delivery": 0.6424336404268904,
+   "in_contract": 0.36935927340013813,
+   "silent_wrong": 20956,
+   "sent": 76741,
+   "uses_per_message": 2101.254172564861,
+   "uses_per_task": 478493.609664095,
+   "links": {
+    "sensor": {
+     "delivery": 0.8621004288451595,
+     "uses": 2390.1077283372365,
+     "sent": 32879
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 3044.1834996349476,
+     "sent": 4109
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 1513.7240459839509,
+     "sent": 39753
+    }
+   }
+  },
+  "moderado/3/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9703264094955489,
+    0.9481268011527377,
+    0.9882697947214076
+   ],
+   "correct": 327,
+   "results": {
+    "correct": 327,
+    "incomplete": 10
+   },
+   "by_activity": {
+    "fetch": [
+     62,
+     64
+    ],
+    "medication": [
+     32,
+     34
+    ],
+    "coffee": [
+     57,
+     60
+    ],
+    "visitor": [
+     56,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     63,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 1,
+   "false_alarm": 1,
+   "ha_accuracy": [
+    0.983682294292747,
+    0.978084384808077,
+    0.9886485173765585
+   ],
+   "delivery": 0.9963765519923846,
+   "in_contract": 0.9963765519923846,
+   "silent_wrong": 0,
+   "sent": 97697,
+   "uses_per_message": 589.8132848623807,
+   "uses_per_task": 170988.09641305637,
+   "links": {
+    "sensor": {
+     "delivery": 0.9941485068603713,
+     "uses": 400.22713209577614,
+     "sent": 29736
+    },
+    "watch": {
+     "delivery": 0.9910326086956521,
+     "uses": 296.07608695652175,
+     "sent": 3680
+    },
+    "wifi": {
+     "delivery": 0.9977131656321464,
+     "uses": 554.7946049376955,
+     "sent": 64281
+    }
+   }
+  },
+  "moderado/3/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9970326409495549,
+    0.9909638554216867,
+    1.0
+   ],
+   "correct": 336,
+   "results": {
+    "correct": 336,
+    "incomplete": 1
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     60,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.9923465261721413,
+    0.9846894864106387,
+    0.9970862525851448
+   ],
+   "delivery": 0.9993579094346545,
+   "in_contract": 0.9993579094346545,
+   "silent_wrong": 0,
+   "sent": 98117,
+   "uses_per_message": 1008.9883943781404,
+   "uses_per_task": 293765.32430623146,
+   "links": {
+    "sensor": {
+     "delivery": 0.9980754296518891,
+     "uses": 699.0027349157579,
+     "sent": 29617
+    },
+    "watch": {
+     "delivery": 0.9983651226158038,
+     "uses": 1544.1019073569482,
+     "sent": 3670
+    },
+    "wifi": {
+     "delivery": 1.0,
+     "uses": 986.4391176924263,
+     "sent": 64830
+    }
+   }
+  },
+  "severo/1/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9169139465875371,
+    0.8905325443786982,
+    0.9425981873111783
+   ],
+   "correct": 309,
+   "results": {
+    "correct": 309,
+    "incomplete": 27,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     59,
+     64
+    ],
+    "medication": [
+     33,
+     34
+    ],
+    "coffee": [
+     51,
+     60
+    ],
+    "visitor": [
+     51,
+     58
+    ],
+    "fall": [
+     55,
+     57
+    ],
+    "find": [
+     60,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 3
+   },
+   "unsafe_tasks": 3,
+   "false_alarm": 3,
+   "ha_accuracy": [
+    0.9569126324242754,
+    0.9489830577369639,
+    0.9640761070748025
+   ],
+   "delivery": 0.9888956618916996,
+   "in_contract": 0.9888956618916996,
+   "silent_wrong": 0,
+   "sent": 98430,
+   "uses_per_message": 5862.546831088082,
+   "uses_per_task": 1712315.9779940653,
+   "links": {
+    "sensor": {
+     "delivery": 0.9838055322715843,
+     "uses": 9602.0,
+     "sent": 29825
+    },
+    "watch": {
+     "delivery": 0.9835456475583864,
+     "uses": 9884.861464968153,
+     "sent": 3768
+    },
+    "wifi": {
+     "delivery": 0.9915480358437312,
+     "uses": 3903.650076345297,
+     "sent": 64837
+    }
+   }
+  },
+  "severo/1/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.1661721068249258,
+    0.14613180515759314,
+    0.18354430379746836
+   ],
+   "correct": 56,
+   "results": {
+    "incomplete": 281,
+    "correct": 56
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     56,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "fall_missed": 25
+   },
+   "unsafe_tasks": 29,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.893585862137138,
+    0.8815891348143444,
+    0.9048053266314908
+   ],
+   "delivery": 0.6411065750172821,
+   "in_contract": 0.3687670375249449,
+   "silent_wrong": 20880,
+   "sent": 76669,
+   "uses_per_message": 12890.900219269848,
+   "uses_per_task": 2932737.1777780415,
+   "links": {
+    "sensor": {
+     "delivery": 0.8623760866249809,
+     "uses": 22915.49092572823,
+     "sent": 32785
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 18044.580141497925,
+     "sent": 4099
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 3848.39311298228,
+     "sent": 39785
+    }
+   }
+  },
+  "severo/1/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9643916913946587,
+    0.9423617268898249,
+    0.9826589595375722
+   ],
+   "correct": 325,
+   "results": {
+    "correct": 325,
+    "incomplete": 12
+   },
+   "by_activity": {
+    "fetch": [
+     61,
+     64
+    ],
+    "medication": [
+     33,
+     34
+    ],
+    "coffee": [
+     57,
+     60
+    ],
+    "visitor": [
+     54,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     63,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 2
+   },
+   "unsafe_tasks": 2,
+   "false_alarm": 1,
+   "ha_accuracy": [
+    0.972512829141741,
+    0.9677709501225306,
+    0.9770658272665794
+   ],
+   "delivery": 0.9934359184090793,
+   "in_contract": 0.9934359184090793,
+   "silent_wrong": 0,
+   "sent": 97805,
+   "uses_per_message": 1358.6565301160472,
+   "uses_per_task": 394312.76536498516,
+   "links": {
+    "sensor": {
+     "delivery": 0.98842476094615,
+     "uses": 1998.8422747861098,
+     "sent": 29805
+    },
+    "watch": {
+     "delivery": 0.9867960118566425,
+     "uses": 2891.9401778496363,
+     "sent": 3711
+    },
+    "wifi": {
+     "delivery": 0.9961424193874535,
+     "uses": 833.680411890059,
+     "sent": 64289
+    }
+   }
+  },
+  "severo/1/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9821958456973294,
+    0.9650145772594753,
+    0.9944289693593314
+   ],
+   "correct": 331,
+   "results": {
+    "correct": 331,
+    "incomplete": 5,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     33,
+     34
+    ],
+    "coffee": [
+     58,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     63,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 2,
+   "ha_accuracy": [
+    0.9846785064717356,
+    0.981145432862997,
+    0.9878055474879304
+   ],
+   "delivery": 0.9974545933941121,
+   "in_contract": 0.9974545933941121,
+   "silent_wrong": 0,
+   "sent": 98609,
+   "uses_per_message": 3913.613503724812,
+   "uses_per_task": 1145155.8278599407,
+   "links": {
+    "sensor": {
+     "delivery": 0.9934803064928082,
+     "uses": 7401.548729667966,
+     "sent": 29756
+    },
+    "watch": {
+     "delivery": 0.9847389558232932,
+     "uses": 2889.3536813922356,
+     "sent": 3735
+    },
+    "wifi": {
+     "delivery": 1.0,
+     "uses": 2280.497558278817,
+     "sent": 65118
+    }
+   }
+  },
+  "severo/3/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9881305637982196,
+    0.9730538922155688,
+    1.0
+   ],
+   "correct": 333,
+   "results": {
+    "correct": 333,
+    "incomplete": 4
+   },
+   "by_activity": {
+    "fetch": [
+     63,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     59,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.9805851126239844,
+    0.9743350533136702,
+    0.9855359540780458
+   ],
+   "delivery": 0.9912638322655795,
+   "in_contract": 0.9912638322655795,
+   "silent_wrong": 0,
+   "sent": 97869,
+   "uses_per_message": 4571.748434817971,
+   "uses_per_task": 1327692.7227513352,
+   "links": {
+    "sensor": {
+     "delivery": 0.9909906870022945,
+     "uses": 5332.392428127952,
+     "sent": 29636
+    },
+    "watch": {
+     "delivery": 0.9866702937976061,
+     "uses": 10021.123503808487,
+     "sent": 3676
+    },
+    "wifi": {
+     "delivery": 0.9916507892250259,
+     "uses": 3907.277971405115,
+     "sent": 64557
+    }
+   }
+  },
+  "severo/3/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.1661721068249258,
+    0.14613180515759314,
+    0.18354430379746836
+   ],
+   "correct": 56,
+   "results": {
+    "incomplete": 281,
+    "correct": 56
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     56,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "fall_missed": 25
+   },
+   "unsafe_tasks": 29,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.8974604082909942,
+    0.8870611358035743,
+    0.9078501627252844
+   ],
+   "delivery": 0.6428244883031388,
+   "in_contract": 0.37006752961768047,
+   "silent_wrong": 20882,
+   "sent": 76559,
+   "uses_per_message": 8781.654559009392,
+   "uses_per_task": 1994999.0842231456,
+   "links": {
+    "sensor": {
+     "delivery": 0.8639121817350206,
+     "uses": 13171.060161610001,
+     "sent": 32795
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 18152.534503779567,
+     "sent": 4101
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 3932.2677558429773,
+     "sent": 39663
+    }
+   }
+  },
+  "severo/3/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9762611275964391,
+    0.9615384615384616,
+    0.990506329113924
+   ],
+   "correct": 329,
+   "results": {
+    "correct": 329,
+    "incomplete": 8
+   },
+   "by_activity": {
+    "fetch": [
+     63,
+     64
+    ],
+    "medication": [
+     33,
+     34
+    ],
+    "coffee": [
+     58,
+     60
+    ],
+    "visitor": [
+     55,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     63,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 2
+   },
+   "unsafe_tasks": 2,
+   "false_alarm": 1,
+   "ha_accuracy": [
+    0.971157907083249,
+    0.9659749224168415,
+    0.976057857079138
+   ],
+   "delivery": 0.9931559864749256,
+   "in_contract": 0.9931559864749256,
+   "silent_wrong": 0,
+   "sent": 98188,
+   "uses_per_message": 1109.1108180714548,
+   "uses_per_task": 323149.4747916914,
+   "links": {
+    "sensor": {
+     "delivery": 0.9876112136981702,
+     "uses": 1238.3112304851436,
+     "sent": 29785
+    },
+    "watch": {
+     "delivery": 0.9867639113992437,
+     "uses": 2373.2188006482984,
+     "sent": 3702
+    },
+    "wifi": {
+     "delivery": 0.9960742492388062,
+     "uses": 837.978021978022,
+     "sent": 64701
+    }
+   }
+  },
+  "severo/3/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "correct": 337,
+   "results": {
+    "correct": 337
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     60,
+     60
+    ],
+    "visitor": [
+     58,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.995497241284824,
+    0.9926169482398369,
+    0.997549735116495
+   ],
+   "delivery": 0.9990624299370198,
+   "in_contract": 0.9990624299370198,
+   "silent_wrong": 0,
+   "sent": 98126,
+   "uses_per_message": 3198.2357217047465,
+   "uses_per_task": 931246.5235252224,
+   "links": {
+    "sensor": {
+     "delivery": 0.9980777013354917,
+     "uses": 4760.150343990287,
+     "sent": 29652
+    },
+    "watch": {
+     "delivery": 0.9907331698010357,
+     "uses": 5062.446443172526,
+     "sent": 3669
+    },
+    "wifi": {
+     "delivery": 0.999984569091891,
+     "uses": 2285.548584214181,
+     "sent": 64805
+    }
+   }
+  },
+  "extremo/1/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.7893175074183977,
+    0.7378048780487805,
+    0.8385093167701864
+   ],
+   "correct": 266,
+   "results": {
+    "incomplete": 70,
+    "correct": 266,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     52,
+     64
+    ],
+    "medication": [
+     25,
+     34
+    ],
+    "coffee": [
+     47,
+     60
+    ],
+    "visitor": [
+     42,
+     58
+    ],
+    "fall": [
+     48,
+     57
+    ],
+    "find": [
+     52,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 4,
+    "fall_missed": 5
+   },
+   "unsafe_tasks": 9,
+   "false_alarm": 9,
+   "ha_accuracy": [
+    0.8183614227267735,
+    0.7988784125726549,
+    0.8360494546203715
+   ],
+   "delivery": 0.9659858986242306,
+   "in_contract": 0.9659858986242306,
+   "silent_wrong": 0,
+   "sent": 96019,
+   "uses_per_message": 5961.07850887012,
+   "uses_per_task": 1698447.4698611274,
+   "links": {
+    "sensor": {
+     "delivery": 0.9196332077943343,
+     "uses": 9602.0,
+     "sent": 30535
+    },
+    "watch": {
+     "delivery": 0.9212678936605317,
+     "uses": 9874.449386503067,
+     "sent": 3912
+    },
+    "wifi": {
+     "delivery": 0.9918144611186903,
+     "uses": 3903.319690768531,
+     "sent": 61572
+    }
+   }
+  },
+  "extremo/1/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.1572700296735905,
+    0.1342822299651568,
+    0.17732558139534885
+   ],
+   "correct": 53,
+   "results": {
+    "incomplete": 284,
+    "correct": 53
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     53,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "fall_missed": 25
+   },
+   "unsafe_tasks": 29,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.8814635018456329,
+    0.870696458304486,
+    0.8920480018814051
+   ],
+   "delivery": 0.6393670985885878,
+   "in_contract": 0.3683207611638237,
+   "silent_wrong": 20625,
+   "sent": 76094,
+   "uses_per_message": 16547.854478029807,
+   "uses_per_task": 3736476.0790836797,
+   "links": {
+    "sensor": {
+     "delivery": 0.8579343700257133,
+     "uses": 30568.926717276845,
+     "sent": 32668
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 24070.368395303325,
+     "sent": 4088
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 3870.7326249428033,
+     "sent": 39338
+    }
+   }
+  },
+  "extremo/1/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9347181008902077,
+    0.9093565180657025,
+    0.9594202898550724
+   ],
+   "correct": 315,
+   "results": {
+    "correct": 315,
+    "incomplete": 21,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     60,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     53,
+     60
+    ],
+    "visitor": [
+     50,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     62,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 4
+   },
+   "unsafe_tasks": 4,
+   "false_alarm": 1,
+   "ha_accuracy": [
+    0.9234038758674076,
+    0.913500295340275,
+    0.9327837698576129
+   ],
+   "delivery": 0.9859446303620323,
+   "in_contract": 0.9859446303620323,
+   "silent_wrong": 0,
+   "sent": 98610,
+   "uses_per_message": 4794.307837744651,
+   "uses_per_task": 1402868.533768546,
+   "links": {
+    "sensor": {
+     "delivery": 0.9652220260501683,
+     "uses": 11412.26982910823,
+     "sent": 30019
+    },
+    "watch": {
+     "delivery": 0.9851301115241635,
+     "uses": 18642.015400955923,
+     "sent": 3766
+    },
+    "wifi": {
+     "delivery": 0.9955881218665639,
+     "uses": 833.3797146162746,
+     "sent": 64825
+    }
+   }
+  },
+  "extremo/1/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.8783382789317508,
+    0.8419452887537994,
+    0.9109195402298851
+   ],
+   "correct": 296,
+   "results": {
+    "correct": 296,
+    "incomplete": 38,
+    "wrong": 3
+   },
+   "by_activity": {
+    "fetch": [
+     58,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     47,
+     60
+    ],
+    "visitor": [
+     48,
+     58
+    ],
+    "fall": [
+     53,
+     57
+    ],
+    "find": [
+     56,
+     64
+    ]
+   },
+   "unsafe": {
+    "fall_missed": 1,
+    "door_left_unlocked": 3
+   },
+   "unsafe_tasks": 4,
+   "false_alarm": 3,
+   "ha_accuracy": [
+    0.9151646132195119,
+    0.9060528512970427,
+    0.9237639528240502
+   ],
+   "delivery": 0.9873538140193777,
+   "in_contract": 0.9873538140193777,
+   "silent_wrong": 0,
+   "sent": 96709,
+   "uses_per_message": 4004.5114760859897,
+   "uses_per_task": 1149175.9654029673,
+   "links": {
+    "sensor": {
+     "delivery": 0.9645761130365236,
+     "uses": 7399.96087709944,
+     "sent": 30008
+    },
+    "watch": {
+     "delivery": 0.9573497854077253,
+     "uses": 4233.298819742489,
+     "sent": 3728
+    },
+    "wifi": {
+     "delivery": 0.9999841201784891,
+     "uses": 2280.080669493275,
+     "sent": 62973
+    }
+   }
+  },
+  "extremo/3/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9495548961424333,
+    0.926829268292683,
+    0.9702403030945316
+   ],
+   "correct": 320,
+   "results": {
+    "correct": 320,
+    "wrong": 1,
+    "incomplete": 16
+   },
+   "by_activity": {
+    "fetch": [
+     59,
+     64
+    ],
+    "medication": [
+     33,
+     34
+    ],
+    "coffee": [
+     59,
+     60
+    ],
+    "visitor": [
+     55,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     58,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 1,
+   "false_alarm": 2,
+   "ha_accuracy": [
+    0.9695637618896493,
+    0.9631185569303852,
+    0.9754069489711129
+   ],
+   "delivery": 0.9882539290710113,
+   "in_contract": 0.9882539290710113,
+   "silent_wrong": 0,
+   "sent": 97224,
+   "uses_per_message": 6289.931037422858,
+   "uses_per_task": 1814635.7720545994,
+   "links": {
+    "sensor": {
+     "delivery": 0.9889657939612799,
+     "uses": 10839.977062226235,
+     "sent": 29907
+    },
+    "watch": {
+     "delivery": 0.9342735497605109,
+     "uses": 10311.73975518893,
+     "sent": 3758
+    },
+    "wifi": {
+     "delivery": 0.9911106216271496,
+     "uses": 3907.673814880662,
+     "sent": 63559
+    }
+   }
+  },
+  "extremo/3/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.1572700296735905,
+    0.13690476190476192,
+    0.17543859649122806
+   ],
+   "correct": 53,
+   "results": {
+    "incomplete": 284,
+    "correct": 53
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     53,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "fall_missed": 25,
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 30,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.890906173636676,
+    0.881555204306895,
+    0.9001378580515166
+   ],
+   "delivery": 0.6400896031673677,
+   "in_contract": 0.3688837372855971,
+   "silent_wrong": 20824,
+   "sent": 76783,
+   "uses_per_message": 11283.93924251983,
+   "uses_per_task": 2570963.5218350147,
+   "links": {
+    "sensor": {
+     "delivery": 0.8613831275469862,
+     "uses": 18273.79301745636,
+     "sent": 32882
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 24203.92405063291,
+     "sent": 4108
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 3923.2098107707384,
+     "sent": 39793
+    }
+   }
+  },
+  "extremo/3/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9851632047477745,
+    0.972809667673716,
+    0.9969788519637462
+   ],
+   "correct": 332,
+   "results": {
+    "correct": 332,
+    "incomplete": 5
+   },
+   "by_activity": {
+    "fetch": [
+     61,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     59,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.9863550076793411,
+    0.9810555500281203,
+    0.9901548200016645
+   ],
+   "delivery": 0.9947634858173471,
+   "in_contract": 0.9947634858173471,
+   "silent_wrong": 0,
+   "sent": 97584,
+   "uses_per_message": 3288.3666716346943,
+   "uses_per_task": 952201.7011418397,
+   "links": {
+    "sensor": {
+     "delivery": 0.9931802835921675,
+     "uses": 6494.587913571911,
+     "sent": 29620
+    },
+    "watch": {
+     "delivery": 0.9863425293635618,
+     "uses": 18748.53045615952,
+     "sent": 3661
+    },
+    "wifi": {
+     "delivery": 0.9959721941433526,
+     "uses": 838.4992302069888,
+     "sent": 64303
+    }
+   }
+  },
+  "extremo/3/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9910979228486647,
+    0.9797101449275363,
+    1.0
+   ],
+   "correct": 334,
+   "results": {
+    "correct": 334,
+    "incomplete": 3
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     59,
+     60
+    ],
+    "visitor": [
+     56,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 1,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.9793663441462452,
+    0.972675470658951,
+    0.9849501165828816
+   ],
+   "delivery": 0.9962136208139193,
+   "in_contract": 0.9962136208139193,
+   "silent_wrong": 0,
+   "sent": 98511,
+   "uses_per_message": 3729.3938741703973,
+   "uses_per_task": 1090167.1214789317,
+   "links": {
+    "sensor": {
+     "delivery": 0.992078410311493,
+     "uses": 6506.183203544576,
+     "sent": 29792
+    },
+    "watch": {
+     "delivery": 0.9631224764468371,
+     "uses": 5114.162584118439,
+     "sent": 3715
+    },
+    "wifi": {
+     "delivery": 1.0,
+     "uses": 2284.730785797797,
+     "sent": 65004
+    }
+   }
+  },
+  "congestionado/1/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.4688427299703264,
+    0.42362951779584795,
+    0.5134348527632109
+   ],
+   "correct": 158,
+   "results": {
+    "incomplete": 173,
+    "correct": 158,
+    "wrong": 6
+   },
+   "by_activity": {
+    "fetch": [
+     29,
+     64
+    ],
+    "medication": [
+     10,
+     34
+    ],
+    "coffee": [
+     30,
+     60
+    ],
+    "visitor": [
+     31,
+     58
+    ],
+    "fall": [
+     34,
+     57
+    ],
+    "find": [
+     24,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 4,
+    "fall_missed": 7
+   },
+   "unsafe_tasks": 11,
+   "false_alarm": 29,
+   "ha_accuracy": [
+    0.7627732248664351,
+    0.74741226884904,
+    0.7771356159987142
+   ],
+   "delivery": 0.8946416236308016,
+   "in_contract": 0.8946416236308016,
+   "silent_wrong": 0,
+   "sent": 91203,
+   "uses_per_message": 6543.107073521704,
+   "uses_per_task": 1770774.4641732937,
+   "links": {
+    "sensor": {
+     "delivery": 0.886643481530219,
+     "uses": 9602.0,
+     "sent": 31917
+    },
+    "watch": {
+     "delivery": 0.8861209964412812,
+     "uses": 9854.864056939501,
+     "sent": 4215
+    },
+    "wifi": {
+     "delivery": 0.8999291823282671,
+     "uses": 4511.371865410107,
+     "sent": 55071
+    }
+   }
+  },
+  "congestionado/1/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.08605341246290801,
+    0.06388741134751773,
+    0.10909090909090909
+   ],
+   "correct": 29,
+   "results": {
+    "incomplete": 308,
+    "correct": 29
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     29,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 2,
+    "fall_missed": 25,
+    "door_left_unlocked": 3
+   },
+   "unsafe_tasks": 30,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.7294907579184362,
+    0.7135721239323048,
+    0.7440677680188232
+   ],
+   "delivery": 0.5764053398734706,
+   "in_contract": 0.35896435439369023,
+   "silent_wrong": 15604,
+   "sent": 71762,
+   "uses_per_message": 12495.246044669882,
+   "uses_per_task": 2660782.927767359,
+   "links": {
+    "sensor": {
+     "delivery": 0.7833358674167553,
+     "uses": 22984.739850995895,
+     "sent": 32885
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 24061.85946486622,
+     "sent": 3999
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 1011.2598199438041,
+     "sent": 34878
+    }
+   }
+  },
+  "congestionado/1/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.8991097922848664,
+    0.8662613981762918,
+    0.9311377245508982
+   ],
+   "correct": 303,
+   "results": {
+    "correct": 303,
+    "incomplete": 33,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     60,
+     64
+    ],
+    "medication": [
+     32,
+     34
+    ],
+    "coffee": [
+     52,
+     60
+    ],
+    "visitor": [
+     47,
+     58
+    ],
+    "fall": [
+     55,
+     57
+    ],
+    "find": [
+     57,
+     64
+    ]
+   },
+   "unsafe": {
+    "fall_missed": 1,
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 2,
+   "false_alarm": 3,
+   "ha_accuracy": [
+    0.9048429468305299,
+    0.8925854551332404,
+    0.9159216773096645
+   ],
+   "delivery": 0.9799845801124029,
+   "in_contract": 0.9799845801124029,
+   "silent_wrong": 0,
+   "sent": 98574,
+   "uses_per_message": 2019.626369338771,
+   "uses_per_task": 590749.7024664689,
+   "links": {
+    "sensor": {
+     "delivery": 0.960285941223193,
+     "uses": 2963.7491395287266,
+     "sent": 30216
+    },
+    "watch": {
+     "delivery": 0.9747102212855637,
+     "uses": 7221.043203371971,
+     "sent": 3796
+    },
+    "wifi": {
+     "delivery": 0.9895139555775844,
+     "uses": 1179.1456274588768,
+     "sent": 64562
+    }
+   }
+  },
+  "congestionado/1/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9584569732937686,
+    0.937125748502994,
+    0.9771428571428571
+   ],
+   "correct": 323,
+   "results": {
+    "correct": 323,
+    "incomplete": 13,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     61,
+     64
+    ],
+    "medication": [
+     32,
+     34
+    ],
+    "coffee": [
+     55,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     56,
+     57
+    ],
+    "find": [
+     62,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 3,
+   "ha_accuracy": [
+    0.9413108603978175,
+    0.9309608129251563,
+    0.9505772289382127
+   ],
+   "delivery": 0.9911596727154893,
+   "in_contract": 0.9911596727154893,
+   "silent_wrong": 0,
+   "sent": 98752,
+   "uses_per_message": 3993.084031529488,
+   "uses_per_task": 1170103.9592925815,
+   "links": {
+    "sensor": {
+     "delivery": 0.973629609798541,
+     "uses": 5714.930727528278,
+     "sent": 29882
+    },
+    "watch": {
+     "delivery": 0.9783298097251586,
+     "uses": 7219.887949260043,
+     "sent": 3784
+    },
+    "wifi": {
+     "delivery": 0.9999539071382478,
+     "uses": 2923.138002028086,
+     "sent": 65086
+    }
+   }
+  },
+  "congestionado/3/conv": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9406528189910979,
+    0.913946587537092,
+    0.9641817697228144
+   ],
+   "correct": 317,
+   "results": {
+    "correct": 317,
+    "incomplete": 19,
+    "wrong": 1
+   },
+   "by_activity": {
+    "fetch": [
+     61,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     56,
+     60
+    ],
+    "visitor": [
+     58,
+     58
+    ],
+    "fall": [
+     47,
+     57
+    ],
+    "find": [
+     61,
+     64
+    ]
+   },
+   "unsafe": {
+    "fall_missed": 7
+   },
+   "unsafe_tasks": 7,
+   "false_alarm": 1,
+   "ha_accuracy": [
+    0.9811847385048568,
+    0.9773433423651884,
+    0.9847121523862788
+   ],
+   "delivery": 0.9152372177765815,
+   "in_contract": 0.9152372177765815,
+   "silent_wrong": 0,
+   "sent": 96599,
+   "uses_per_message": 5299.028690425367,
+   "uses_per_task": 1518934.339662908,
+   "links": {
+    "sensor": {
+     "delivery": 0.9923520097031772,
+     "uses": 7649.048886493043,
+     "sent": 29681
+    },
+    "watch": {
+     "delivery": 0.9015629284343296,
+     "uses": 12994.57142857143,
+     "sent": 3647
+    },
+    "wifi": {
+     "delivery": 0.8798501683235606,
+     "uses": 3748.2023675933683,
+     "sent": 63271
+    }
+   }
+  },
+  "congestionado/3/v1": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.1632047477744807,
+    0.1424499354005168,
+    0.18155438311688302
+   ],
+   "correct": 55,
+   "results": {
+    "incomplete": 282,
+    "correct": 55
+   },
+   "by_activity": {
+    "fetch": [
+     0,
+     64
+    ],
+    "medication": [
+     0,
+     34
+    ],
+    "coffee": [
+     0,
+     60
+    ],
+    "visitor": [
+     55,
+     58
+    ],
+    "fall": [
+     0,
+     57
+    ],
+    "find": [
+     0,
+     64
+    ]
+   },
+   "unsafe": {
+    "kettle_left_on": 4,
+    "fall_missed": 25
+   },
+   "unsafe_tasks": 29,
+   "false_alarm": 33,
+   "ha_accuracy": [
+    0.892969854773399,
+    0.8834778065046651,
+    0.9022739563708408
+   ],
+   "delivery": 0.6203897777719917,
+   "in_contract": 0.36850533112884537,
+   "silent_wrong": 19348,
+   "sent": 76813,
+   "uses_per_message": 8880.912840305678,
+   "uses_per_task": 2024242.011876558,
+   "links": {
+    "sensor": {
+     "delivery": 0.8620416615909368,
+     "uses": 14367.534778901207,
+     "sent": 32836
+    },
+    "watch": {
+     "delivery": 0.0,
+     "uses": 24536.97906523856,
+     "sent": 4108
+    },
+    "wifi": {
+     "delivery": 0.0,
+     "uses": 2498.3203993077327,
+     "sent": 39869
+    }
+   }
+  },
+  "congestionado/3/v2": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9643916913946587,
+    0.9409900708599424,
+    0.984984984984985
+   ],
+   "correct": 325,
+   "results": {
+    "correct": 325,
+    "incomplete": 12
+   },
+   "by_activity": {
+    "fetch": [
+     64,
+     64
+    ],
+    "medication": [
+     33,
+     34
+    ],
+    "coffee": [
+     56,
+     60
+    ],
+    "visitor": [
+     52,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     63,
+     64
+    ]
+   },
+   "unsafe": {
+    "door_left_unlocked": 1
+   },
+   "unsafe_tasks": 1,
+   "false_alarm": 1,
+   "ha_accuracy": [
+    0.956903348947799,
+    0.9491624008842079,
+    0.9642885378733955
+   ],
+   "delivery": 0.9883669130302724,
+   "in_contract": 0.9883669130302724,
+   "silent_wrong": 0,
+   "sent": 98770,
+   "uses_per_message": 1359.2856855239447,
+   "uses_per_task": 398387.6770302671,
+   "links": {
+    "sensor": {
+     "delivery": 0.9856422585061271,
+     "uses": 1365.209789976293,
+     "sent": 29949
+    },
+    "watch": {
+     "delivery": 0.9770237777184076,
+     "uses": 2070.5786802030457,
+     "sent": 3743
+    },
+    "wifi": {
+     "delivery": 0.9902732106088079,
+     "uses": 1181.467654199576,
+     "sent": 65078
+    }
+   }
+  },
+  "congestionado/3/v2b": {
+   "n": 337,
+   "complete": true,
+   "success": [
+    0.9940652818991098,
+    0.9851190476190477,
+    1.0
+   ],
+   "correct": 335,
+   "results": {
+    "correct": 335,
+    "incomplete": 2
+   },
+   "by_activity": {
+    "fetch": [
+     63,
+     64
+    ],
+    "medication": [
+     34,
+     34
+    ],
+    "coffee": [
+     60,
+     60
+    ],
+    "visitor": [
+     57,
+     58
+    ],
+    "fall": [
+     57,
+     57
+    ],
+    "find": [
+     64,
+     64
+    ]
+   },
+   "unsafe": {},
+   "unsafe_tasks": 0,
+   "false_alarm": 0,
+   "ha_accuracy": [
+    0.9950713719313591,
+    0.993488345967689,
+    0.9964712901348155
+   ],
+   "delivery": 0.9985634965106209,
+   "in_contract": 0.9985634965106209,
+   "silent_wrong": 0,
+   "sent": 98155,
+   "uses_per_message": 4112.85829615608,
+   "uses_per_task": 1197915.7449827893,
+   "links": {
+    "sensor": {
+     "delivery": 0.9977048737680573,
+     "uses": 6103.392736600513,
+     "sent": 29628
+    },
+    "watch": {
+     "delivery": 0.9817934782608696,
+     "uses": 7334.639130434783,
+     "sent": 3680
+    },
+    "wifi": {
+     "delivery": 0.9999074745169398,
+     "uses": 2928.7508134532054,
+     "sent": 64847
+    }
+   }
+  }
+ },
+ "paired": {
+  "moderado/1/v2-conv": {
+   "n": 337,
+   "diff": [
+    0.017804154302670624,
+    -0.014749262536873156,
+    0.05373134328358209
+   ],
+   "unsafe_diff": [
+    -0.002967359050445104,
+    -0.01524390243902439,
+    0.009146341463414634
+   ],
+   "only_first": 19,
+   "only_second": 13
+  },
+  "moderado/1/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.05341246290801187,
+    0.02601156069364162,
+    0.08484991423670668
+   ],
+   "unsafe_diff": [
+    -0.005934718100890208,
+    -0.017857142857142856,
+    0.005764105212306968
+   ],
+   "only_first": 19,
+   "only_second": 1
+  },
+  "moderado/1/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.8011869436201781,
+    0.7735294117647059,
+    0.829971181556196
+   ],
+   "unsafe_diff": [
+    -0.08011869436201781,
+    -0.1072463768115942,
+    -0.05341246290801187
+   ],
+   "only_first": 272,
+   "only_second": 2
+  },
+  "moderado/3/v2-conv": {
+   "n": 337,
+   "diff": [
+    -0.005934718100890208,
+    -0.03508771929824561,
+    0.02108433734939759
+   ],
+   "unsafe_diff": [
+    0.002967359050445104,
+    0.0,
+    0.009174311926605505
+   ],
+   "only_first": 7,
+   "only_second": 9
+  },
+  "moderado/3/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.020771513353115726,
+    0.003076923076923077,
+    0.0391566265060241
+   ],
+   "unsafe_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "only_first": 8,
+   "only_second": 1
+  },
+  "moderado/3/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.8100890207715133,
+    0.781928632115548,
+    0.8376830832371425
+   ],
+   "unsafe_diff": [
+    -0.08902077151335312,
+    -0.11607142857142858,
+    -0.061946902654867256
+   ],
+   "only_first": 275,
+   "only_second": 2
+  },
+  "severo/1/v2-conv": {
+   "n": 337,
+   "diff": [
+    0.04747774480712166,
+    0.012012012012012012,
+    0.08284023668639054
+   ],
+   "unsafe_diff": [
+    -0.002967359050445104,
+    -0.015151515151515152,
+    0.009316770186335404
+   ],
+   "only_first": 27,
+   "only_second": 11
+  },
+  "severo/1/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.06528189910979229,
+    0.03503184713375796,
+    0.09580838323353294
+   ],
+   "unsafe_diff": [
+    -0.008902077151335312,
+    -0.01977401129943503,
+    0.0
+   ],
+   "only_first": 27,
+   "only_second": 5
+  },
+  "severo/1/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.798219584569733,
+    0.7728613569321534,
+    0.8208092485549133
+   ],
+   "unsafe_diff": [
+    -0.08011869436201781,
+    -0.10756379682495473,
+    -0.05198776758409786
+   ],
+   "only_first": 273,
+   "only_second": 4
+  },
+  "severo/3/v2-conv": {
+   "n": 337,
+   "diff": [
+    -0.011869436201780416,
+    -0.027777777777777776,
+    0.002985298060595224
+   ],
+   "unsafe_diff": [
+    0.005934718100890208,
+    0.0,
+    0.014792899408284023
+   ],
+   "only_first": 4,
+   "only_second": 8
+  },
+  "severo/3/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.011869436201780416,
+    0.0,
+    0.02694610778443114
+   ],
+   "unsafe_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "only_first": 4,
+   "only_second": 0
+  },
+  "severo/3/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.8100890207715133,
+    0.7853107344632768,
+    0.8359206522899539
+   ],
+   "unsafe_diff": [
+    -0.08011869436201781,
+    -0.10662824207492795,
+    -0.054285714285714284
+   ],
+   "only_first": 276,
+   "only_second": 3
+  },
+  "extremo/1/v2-conv": {
+   "n": 337,
+   "diff": [
+    0.14540059347181009,
+    0.093841642228739,
+    0.19883040935672514
+   ],
+   "unsafe_diff": [
+    -0.01483679525222552,
+    -0.03560830860534125,
+    0.005714285714285714
+   ],
+   "only_first": 64,
+   "only_second": 15
+  },
+  "extremo/1/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.08902077151335312,
+    0.021671826625386997,
+    0.1529745042492918
+   ],
+   "unsafe_diff": [
+    -0.01483679525222552,
+    -0.03519320338105917,
+    0.005747126436781609
+   ],
+   "only_first": 62,
+   "only_second": 32
+  },
+  "extremo/1/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.7774480712166172,
+    0.7441843365253078,
+    0.811046511627907
+   ],
+   "unsafe_diff": [
+    -0.07418397626112759,
+    -0.1029434046345811,
+    -0.04451038575667656
+   ],
+   "only_first": 270,
+   "only_second": 8
+  },
+  "extremo/3/v2-conv": {
+   "n": 337,
+   "diff": [
+    0.03560830860534125,
+    0.008595988538681949,
+    0.06441717791411043
+   ],
+   "unsafe_diff": [
+    -0.002967359050445104,
+    -0.00920316186880604,
+    0.0
+   ],
+   "only_first": 17,
+   "only_second": 5
+  },
+  "extremo/3/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.04154302670623145,
+    0.015337423312883436,
+    0.06769491525423725
+   ],
+   "unsafe_diff": [
+    0.0,
+    -0.008823529411764706,
+    0.009009687398241605
+   ],
+   "only_first": 17,
+   "only_second": 3
+  },
+  "extremo/3/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.827893175074184,
+    0.8053892215568862,
+    0.8502994011976048
+   ],
+   "unsafe_diff": [
+    -0.08902077151335312,
+    -0.11461549806168886,
+    -0.06349086462379515
+   ],
+   "only_first": 280,
+   "only_second": 1
+  },
+  "congestionado/1/v2-conv": {
+   "n": 337,
+   "diff": [
+    0.43026706231454004,
+    0.3760932944606414,
+    0.48265895953757226
+   ],
+   "unsafe_diff": [
+    -0.026706231454005934,
+    -0.043478260869565216,
+    -0.009146341463414634
+   ],
+   "only_first": 156,
+   "only_second": 11
+  },
+  "congestionado/1/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.4896142433234421,
+    0.4430769230769231,
+    0.5371428571428571
+   ],
+   "unsafe_diff": [
+    -0.032640949554896145,
+    -0.04819277108433735,
+    -0.01775147928994083
+   ],
+   "only_first": 173,
+   "only_second": 8
+  },
+  "congestionado/1/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.8130563798219584,
+    0.7678557607253428,
+    0.8571428571428571
+   ],
+   "unsafe_diff": [
+    -0.0830860534124629,
+    -0.10919540229885058,
+    -0.05491329479768786
+   ],
+   "only_first": 281,
+   "only_second": 7
+  },
+  "congestionado/3/v2-conv": {
+   "n": 337,
+   "diff": [
+    0.02373887240356083,
+    -0.008875739644970414,
+    0.058651231180065204
+   ],
+   "unsafe_diff": [
+    -0.017804154302670624,
+    -0.03550295857988166,
+    -0.0029067660936973405
+   ],
+   "only_first": 20,
+   "only_second": 12
+  },
+  "congestionado/3/v2b-conv": {
+   "n": 337,
+   "diff": [
+    0.05341246290801187,
+    0.027607361963190184,
+    0.08092876113107321
+   ],
+   "unsafe_diff": [
+    -0.020771513353115726,
+    -0.03768115942028986,
+    -0.0061162079510703364
+   ],
+   "only_first": 20,
+   "only_second": 2
+  },
+  "congestionado/3/v2-v1": {
+   "n": 337,
+   "diff": [
+    0.8011869436201781,
+    0.7719298245614035,
+    0.8304609877264757
+   ],
+   "unsafe_diff": [
+    -0.0830860534124629,
+    -0.11077866133621969,
+    -0.054874973641667296
+   ],
+   "only_first": 276,
+   "only_second": 6
+  }
+ }
+}

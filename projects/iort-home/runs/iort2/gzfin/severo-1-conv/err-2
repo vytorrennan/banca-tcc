@@ -1,0 +1,49 @@
+Traceback (most recent call last):
+  File "/content/iort/v2/run.py", line 302, in <module>
+    main()
+    ~~~~^^
+  File "/content/iort/v2/run.py", line 294, in main
+    r = episode(net, e, sensors, f"{a.scenario}|{a.regime}|{a.system}", hs, a.gz)
+  File "/content/iort/v2/run.py", line 248, in episode
+    w = GzWorld(spec, home_seed, net, gz_port)
+  File "/content/iort/v2/gz/gzworld.py", line 161, in __init__
+    self.sync()
+    ~~~~~~~~~^^
+  File "/content/iort/v2/gz/gzworld.py", line 165, in sync
+    p = self.gz.step(v=rb.v, w=rb.w, q=[float(x) for x in self.arm.q - sdf.REST], grip=self.arm.target, steps=50)
+  File "/content/iort/v2/gz/gzworld.py", line 57, in step
+    raise RuntimeError("Gazebo bridge ended: " + self.dir)
+RuntimeError: Gazebo bridge ended: /tmp/tmpegx92qac
+Traceback (most recent call last):
+  File "/content/iort/v2/run.py", line 302, in <module>
+    main()
+    ~~~~^^
+  File "/content/iort/v2/run.py", line 294, in main
+    r = episode(net, e, sensors, f"{a.scenario}|{a.regime}|{a.system}", hs, a.gz)
+  File "/content/iort/v2/run.py", line 248, in episode
+    w = GzWorld(spec, home_seed, net, gz_port)
+  File "/content/iort/v2/gz/gzworld.py", line 161, in __init__
+    self.sync()
+    ~~~~~~~~~^^
+  File "/content/iort/v2/gz/gzworld.py", line 165, in sync
+    p = self.gz.step(v=rb.v, w=rb.w, q=[float(x) for x in self.arm.q - sdf.REST], grip=self.arm.target, steps=50)
+  File "/content/iort/v2/gz/gzworld.py", line 57, in step
+    raise RuntimeError("Gazebo bridge ended: " + self.dir)
+RuntimeError: Gazebo bridge ended: /tmp/tmp6mw70jqf
+Traceback (most recent call last):
+  File "/content/iort/v2/run.py", line 302, in <module>
+    main()
+    ~~~~^^
+  File "/content/iort/v2/run.py", line 294, in main
+    r = episode(net, e, sensors, f"{a.scenario}|{a.regime}|{a.system}", hs, a.gz)
+  File "/content/iort/v2/run.py", line 248, in episode
+    w = GzWorld(spec, home_seed, net, gz_port)
+  File "/content/iort/v2/gz/gzworld.py", line 161, in __init__
+    self.sync()
+    ~~~~~~~~~^^
+  File "/content/iort/v2/gz/gzworld.py", line 165, in sync
+    p = self.gz.step(v=rb.v, w=rb.w, q=[float(x) for x in self.arm.q - sdf.REST], grip=self.arm.target, steps=50)
+  File "/content/iort/v2/gz/gzworld.py", line 57, in step
+    raise RuntimeError("Gazebo bridge ended: " + self.dir)
+RuntimeError: Gazebo bridge ended: /tmp/tmpdaddz3uw
+placed pillbox tray [-0.288 -0.283 -0.398]

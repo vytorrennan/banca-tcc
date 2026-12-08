@@ -1,0 +1,965 @@
+{
+ "plan": {
+  "moderado/1/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "cost": 1405.4648,
+     "ok": 990,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "cost": 2041.1608,
+     "ok": 993,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "cost": 2254.1688,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "moderado/1/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "semlink-v1-r12-m1",
+     "cost": 5966.9981333333335,
+     "ok": 548,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "semlink-v1-r8-m1",
+     "cost": 3306.3414666666667,
+     "ok": 499,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "semlink-v1-r3-m1",
+     "cost": 1742.3714666666667,
+     "ok": 124,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "moderado/1/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.7-m1-b1",
+     "cost": 239.26760000000002,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.6-m1-b1",
+     "cost": 336.3676,
+     "ok": 990,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "semcom-structured-p-1-r0.4-m4-b1",
+     "cost": 645.2496000000001,
+     "ok": 997,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "moderado/1/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "cost": 1107.2916,
+     "ok": 1999,
+     "n": 2000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.0833-m1-b1",
+     "cost": 1833.9035682539684,
+     "ok": 1574,
+     "n": 1575,
+     "state_uses": 91.8096
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "cost": 1076.4496,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "moderado/3/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "cost": 1167.3128,
+     "ok": 993,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "cost": 2106.1767999999997,
+     "ok": 990,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "cost": 2258.3927999999996,
+     "ok": 995,
+     "n": 1000,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "moderado/3/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "semlink-v1-r4-m2",
+     "cost": 2528.4881333333333,
+     "ok": 547,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "semlink-v1-r8-m1",
+     "cost": 3415.9681333333333,
+     "ok": 498,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "semlink-v1-r3-m1",
+     "cost": 1745.5714666666668,
+     "ok": 123,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "moderado/3/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.5-m1-b1",
+     "cost": 492.7496,
+     "ok": 996,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.6-m1-b1",
+     "cost": 390.3936,
+     "ok": 996,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "semcom-structured-p-1-r0.4-m4-b1",
+     "cost": 649.4736,
+     "ok": 998,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "moderado/3/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "cost": 793.8896000000001,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-20",
+     "profile": "semcom-structured-p8000-r0.1667-m1-b1",
+     "cost": 1563.666984126984,
+     "ok": 1574,
+     "n": 1575,
+     "state_uses": 2.1
+    },
+    "wifi": {
+     "channel": "wifi-10",
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "cost": 1080.1936,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "severo/1/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 9605.2888,
+     "ok": 595,
+     "n": 600,
+     "state_uses": 3.2888
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 9797.328800000001,
+     "ok": 593,
+     "n": 600,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "cost": 3942.3288,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "severo/1/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "semlink-v1-r48-m2",
+     "cost": 23473.77146666667,
+     "ok": 547,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "semlink-v1-r48-m1",
+     "cost": 19173.668133333333,
+     "ok": 498,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semlink-v1-r8-m1",
+     "cost": 4306.1048,
+     "ok": 123,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "severo/1/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "cost": 2108.1456,
+     "ok": 990,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "cost": 2984.7076,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "cost": 928.1296000000001,
+     "ok": 999,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "severo/1/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "cost": 7515.1,
+     "ok": 1989,
+     "n": 2000,
+     "state_uses": 2.1
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p-1-r0.05-m1-b1",
+     "cost": 2984.7076,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "cost": 2376.2896,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "severo/3/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "cost": 5721.2288,
+     "ok": 995,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 9966.1208,
+     "ok": 992,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "cost": 3946.5528,
+     "ok": 992,
+     "n": 1000,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "severo/3/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "semlink-v1-r24-m1",
+     "cost": 13407.858133333333,
+     "ok": 548,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "semlink-v1-r48-m1",
+     "cost": 19529.408133333334,
+     "ok": 499,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semlink-v1-r8-m1",
+     "cost": 4309.3048,
+     "ok": 122,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "severo/3/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "cost": 1333.6956,
+     "ok": 990,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p-1-r0.0625-m1-b1",
+     "cost": 2467.6616,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "cost": 932.3536,
+     "ok": 995,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "severo/3/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p2000-r0.0833-m1-b1",
+     "cost": 4801.494,
+     "ok": 1995,
+     "n": 2000,
+     "state_uses": 1.2
+    },
+    "watch": {
+     "channel": "iot-10",
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "cost": 5129.811746031746,
+     "ok": 1568,
+     "n": 1575,
+     "state_uses": 2.1
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "cost": 2380.0336,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "extremo/1/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "cost": 9602.0104,
+     "ok": 554,
+     "n": 600,
+     "state_uses": 0.0104
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 9797.328800000001,
+     "ok": 549,
+     "n": 600,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "cost": 3942.3288,
+     "ok": 991,
+     "n": 1000,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "extremo/1/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "semlink-v1-r64-m1",
+     "cost": 31251.761466666667,
+     "ok": 542,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "semlink-v1-r64-m1",
+     "cost": 25521.4448,
+     "ok": 497,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semlink-v1-r8-m1",
+     "cost": 4306.1048,
+     "ok": 123,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "extremo/1/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p0-r0.0625-m1-b1",
+     "cost": 11536.949333333332,
+     "ok": 586,
+     "n": 600,
+     "state_uses": 0.016
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "cost": 18509.269333333334,
+     "ok": 591,
+     "n": 600,
+     "state_uses": 0.016
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "cost": 928.1296000000001,
+     "ok": 999,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "extremo/1/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "cost": 7515.1,
+     "ok": 1935,
+     "n": 2000,
+     "state_uses": 2.1
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p2000-r0.0625-m1-b1",
+     "cost": 4369.59873015873,
+     "ok": 1511,
+     "n": 1575,
+     "state_uses": 1.2
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "cost": 2376.2896,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "extremo/3/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "cost": 10838.703733333332,
+     "ok": 595,
+     "n": 600,
+     "state_uses": 0.0104
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 10108.742133333333,
+     "ok": 558,
+     "n": 600,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "cost": 3946.5528,
+     "ok": 992,
+     "n": 1000,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "extremo/3/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "semlink-v1-r32-m1",
+     "cost": 18843.081466666667,
+     "ok": 546,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "semlink-v1-r64-m1",
+     "cost": 26060.778133333333,
+     "ok": 496,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semlink-v1-r8-m1",
+     "cost": 4309.3048,
+     "ok": 122,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "extremo/3/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "cost": 6570.650000000001,
+     "ok": 998,
+     "n": 1000,
+     "state_uses": 2.1
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "cost": 18758.435999999998,
+     "ok": 993,
+     "n": 1000,
+     "state_uses": 0.016
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "cost": 932.3536,
+     "ok": 995,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "extremo/3/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p8000-r0.0625-m1-b1",
+     "cost": 6570.650000000001,
+     "ok": 998,
+     "n": 1000,
+     "state_uses": 2.1
+    },
+    "watch": {
+     "channel": "iot-5",
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "cost": 5172.974920634921,
+     "ok": 1532,
+     "n": 1575,
+     "state_uses": 2.1
+    },
+    "wifi": {
+     "channel": "wifi-5",
+     "profile": "semcom-structured-p-1-r0.125-m1-b1",
+     "cost": 2380.0336,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "congestionado/1/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 9605.2888,
+     "ok": 536,
+     "n": 600,
+     "state_uses": 3.2888
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "cost": 9797.328800000001,
+     "ok": 530,
+     "n": 600,
+     "state_uses": 3.2888
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+     "cost": 4500.622133333333,
+     "ok": 550,
+     "n": 600,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "congestionado/1/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "semlink-v1-r48-m2",
+     "cost": 23473.77146666667,
+     "ok": 506,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "semlink-v1-r64-m1",
+     "cost": 25521.4448,
+     "ok": 456,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "semlink-v1-r2-m1",
+     "cost": 1243.1714666666667,
+     "ok": 115,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "congestionado/1/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p8000-r0.125-m1-b2",
+     "cost": 3001.5933333333332,
+     "ok": 582,
+     "n": 600,
+     "state_uses": 2.1
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "cost": 7173.576,
+     "ok": 588,
+     "n": 600,
+     "state_uses": 0.016
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "cost": 1276.1296,
+     "ok": 992,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "congestionado/1/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "cost": 5772.272,
+     "ok": 1954,
+     "n": 2000,
+     "state_uses": 0.016
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "cost": 7173.576,
+     "ok": 588,
+     "n": 600,
+     "state_uses": 0.016
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "cost": 3022.0496,
+     "ok": 1999,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "congestionado/3/conv": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "cost": 7527.0428,
+     "ok": 997,
+     "n": 1000,
+     "state_uses": 3.2888
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "cost": 12287.357066666666,
+     "ok": 548,
+     "n": 600,
+     "state_uses": 0.0104
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+     "cost": 3760.8887999999997,
+     "ok": 542,
+     "n": 600,
+     "state_uses": 3.2888
+    }
+   }
+  },
+  "congestionado/3/v1": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "semlink-v1-r24-m1",
+     "cost": 14625.638133333332,
+     "ok": 546,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "semlink-v1-r64-m2",
+     "cost": 26805.88146666667,
+     "ok": 461,
+     "n": 600,
+     "state_uses": 130.1048
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "semlink-v1-r5-m2",
+     "cost": 2793.3581333333336,
+     "ok": 117,
+     "n": 600,
+     "state_uses": 130.1048
+    }
+   }
+  },
+  "congestionado/3/v2": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p-1-r0.1-m1-b1",
+     "cost": 1446.9696000000001,
+     "ok": 990,
+     "n": 1000,
+     "state_uses": 91.8096
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p8000-r0.125-m1-b4",
+     "cost": 2030.0866666666666,
+     "ok": 585,
+     "n": 600,
+     "state_uses": 2.1
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "cost": 1281.5056,
+     "ok": 992,
+     "n": 1000,
+     "state_uses": 91.8096
+    }
+   }
+  },
+  "congestionado/3/v2b": {
+   "links": {
+    "sensor": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "cost": 6089.596,
+     "ok": 1996,
+     "n": 2000,
+     "state_uses": 0.016
+    },
+    "watch": {
+     "channel": "iot-10-perda10",
+     "profile": "semcom-structured-p0-r0.125-m1-b4",
+     "cost": 7325.786158730159,
+     "ok": 1548,
+     "n": 1575,
+     "state_uses": 0.016
+    },
+    "wifi": {
+     "channel": "wifi-10-perda10",
+     "profile": "semcom-structured-p-1-r0.125-m1-b4",
+     "cost": 3025.7936,
+     "ok": 2000,
+     "n": 2000,
+     "state_uses": 91.8096
+    }
+   }
+  }
+ },
+ "frozen": {
+  "analyze.py": "376aeaca8f20b27edb3b35573471e3008c83b46f5cf5c24932721c47292ed92b",
+  "calib.py": "4eec579cd1f3130b1ba248a7f2d71130e092781a10bf6908965f24a2706111f6",
+  "episodes.py": "eca7aaa2adc1c839c83d3367c818194a0edc79e5c6a16e119842695cd44cadae",
+  "gz/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "gz/gzworld.py": "6528805a717b5aad311f3d89de6b990d5a82c3b65951caf85efdd4cbd2f6cb54",
+  "gz/node.py": "c981b50a764bb94109213f45c2e9c07da764d22fedb2eaab0ff97fc0d30c0033",
+  "gz/sdf.py": "b82a0f9fa4bbd7f98329f645a7fab0e63f87f9e3e61612b8d275a6982df1f2d2",
+  "ha.py": "b901c32b38b3b1687b7e8fb3963961f3e56cb13b0eb898b9ee3cf17d160dc495",
+  "hub.py": "d433bf1aa67ca4b0984fb75b8b4fa0f0d7a7db6d1fd4c568af42811ac2bb92e7",
+  "run.py": "63f056ba8d5f4522789cb2e397bf8f082ba14b7e4b89b5f1bbf35568b5b46db3",
+  "shortlist.py": "19de882152b2bfc044c64179173e1db4e9807f26cacf5e0abe58c72cb9283b4d",
+  "world.py": "2e7c75b8dd5f62b707767c6070e0f42cf6a172334e8668d199b6b99b868c1642",
+  "sensors.json": "3813a53ba18dd700ad947f2c4572341105731365cd2e91f3e8901ca0e6d856d5",
+  "config.json": "57d198c0dde9cd362479897053a803b4642ceaae754af0c1140cd97379905e6c",
+  "final.jsonl": "d8ce4f49eed6c94ef3637a6bf94a58220b506b3082b7e9672e9b768ee606f6f8",
+  "state structured-cbor_zstd_dict-polar5g-01ee6595bb": "197fba40a5e419c77253fed9cc5135baa34b6e315d16036b779e58e3300d36ae",
+  "state structured-cbor_zstd_dict-polar5g-5a6d72bb13": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state structured-cbor_zstd_dict-ldpc5g-3d5da485d3": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state semlink-v1-r12-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semlink-v1-r8-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semlink-v1-r3-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p-1-r0.7-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.6-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.4-m4-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.1-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.0833-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.3333-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state structured-cbor_zstd_dict-ldpc5g-8556e6759e": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state semlink-v1-r4-m2": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p-1-r0.5-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.2-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p8000-r0.1667-m1-b1": "4a4f93bd34b2f0ceaa474f99706d2651b637930ab38e952541d5278f0fc72f1f",
+  "state structured-cbor_zstd_dict-ldpc5g-12530240f7": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state structured-cbor_zstd_dict-ldpc5g-e3cfa700ad": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state semlink-v1-r48-m2": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semlink-v1-r48-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p-1-r0.05-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.4-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p8000-r0.05-m1-b1": "4a4f93bd34b2f0ceaa474f99706d2651b637930ab38e952541d5278f0fc72f1f",
+  "state semcom-structured-p-1-r0.125-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state structured-cbor_zstd_dict-polar5g-398b20edb4": "197fba40a5e419c77253fed9cc5135baa34b6e315d16036b779e58e3300d36ae",
+  "state semlink-v1-r24-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p-1-r0.0625-m1-b1": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p2000-r0.0833-m1-b1": "5818edcf0f5640f91ac778bff35eb36e5174f6c55c0a6da0e7924bcc1d4b8544",
+  "state structured-cbor-ldpc5g-8fbaefae15": "0d24d832b8f130606765e3951324afbaf8436a0418b0a16e4c9ba2d870253354",
+  "state semlink-v1-r64-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p0-r0.0625-m1-b1": "1004a6b497f9de73d1c1831369acddfa623a0608a67db233fc5ef2ac22a860e5",
+  "state semcom-structured-p0-r0.05-m1-b1": "1004a6b497f9de73d1c1831369acddfa623a0608a67db233fc5ef2ac22a860e5",
+  "state semcom-structured-p2000-r0.0625-m1-b1": "5818edcf0f5640f91ac778bff35eb36e5174f6c55c0a6da0e7924bcc1d4b8544",
+  "state semlink-v1-r32-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p8000-r0.0625-m1-b1": "4a4f93bd34b2f0ceaa474f99706d2651b637930ab38e952541d5278f0fc72f1f",
+  "state structured-cbor_zstd_dict-rs-3b70590b68": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state semlink-v1-r2-m1": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p8000-r0.125-m1-b2": "4a4f93bd34b2f0ceaa474f99706d2651b637930ab38e952541d5278f0fc72f1f",
+  "state semcom-structured-p0-r0.125-m1-b4": "1004a6b497f9de73d1c1831369acddfa623a0608a67db233fc5ef2ac22a860e5",
+  "state semcom-structured-p-1-r0.3333-m1-b2": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state semcom-structured-p-1-r0.125-m1-b4": "fd057e4942336c5a4a9fda3cf04092aed530ba3c5cdb47805dc76338c2dc96ea",
+  "state structured-cbor_zstd_dict-ldpc5g-665973709a": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state structured-cbor_zstd_dict-conv-60ddfae7a7": "a3648804e319b66303b0e720ecbfa6a5d62004aed7afb8aeb6e0f2fcd2a93271",
+  "state semlink-v1-r64-m2": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semlink-v1-r5-m2": "4ef7e638cb663ed06310971c48458687768754e021267a890d76601d8120327c",
+  "state semcom-structured-p8000-r0.125-m1-b4": "4a4f93bd34b2f0ceaa474f99706d2651b637930ab38e952541d5278f0fc72f1f",
+  "systems": "78e3cc7d41ff15515de6e32bdb8f4bafdf1826479867ddad61a019ad3af18e75"
+ }
+}

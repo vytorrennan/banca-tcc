@@ -1,0 +1,5 @@
+b43167c2059130ebd341f3089f4bd214d0a1a69e2e617111a20c3f95441eaee3  /home/pacote/.t3/projects/tcc/projects/iort-home/runs/iort2/plan.json
+qui 03 dez 2026 16:43:01 UTC
+b51a085455d91213d756face4958087960cf1b1b9d1cbccf2a15d7e7f4afee7f  data/iort2/final-gz48.jsonl
+qui 03 dez 2026 21:56:49 UTC gz/gzworld.py changed after freezing: process cleanup in Gz.close only (leaked gz sim servers); used for the Gazebo sample
+qui 03 dez 2026 23:54:54 UTC gz/sdf.py, gz/gzworld.py, gz/node.py: capture mode added (IORT_SHOTS: light, floor, person marker, 3 cameras, trace); off in every measured run; used only for the figures (runs/iort2/shots)

@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/content/iort/v2/run.py", line 302, in <module>
+    main()
+    ~~~~^^
+  File "/content/iort/v2/run.py", line 294, in main
+    r = episode(net, e, sensors, f"{a.scenario}|{a.regime}|{a.system}", hs, a.gz)
+  File "/content/iort/v2/run.py", line 248, in episode
+    w = GzWorld(spec, home_seed, net, gz_port)
+  File "/content/iort/v2/gz/gzworld.py", line 158, in __init__
+    self.gz = Gz(sdf.world(self), port, ["tb", "arm"] + [k for k, o in self.objects.items() if o["on"] == "counter"])
+              ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/iort/v2/gz/gzworld.py", line 46, in __init__
+    raise RuntimeError("Gazebo did not start: " + self.dir)
+RuntimeError: Gazebo did not start: /tmp/tmpe7f2oygo
+Traceback (most recent call last):
+  File "/content/iort/v2/run.py", line 302, in <module>
+    main()
+    ~~~~^^
+  File "/content/iort/v2/run.py", line 294, in main
+    r = episode(net, e, sensors, f"{a.scenario}|{a.regime}|{a.system}", hs, a.gz)
+  File "/content/iort/v2/run.py", line 253, in episode
+    net.up("zigbee", "sensor", e)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/iort/v2/run.py", line 153, in up
+    self.pump()
+    ~~~~~~~~~^^
+  File "/content/iort/v2/run.py", line 179, in pump
+    self.react(self.barrier())
+               ~~~~~~~~~~~~^^
+  File "/content/iort/v2/run.py", line 193, in barrier
+    raise RuntimeError("Home Assistant did not answer the barrier") from None
+RuntimeError: Home Assistant did not answer the barrier
+placed pillbox tray [-0.468 -0.516 -0.398]

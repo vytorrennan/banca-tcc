@@ -1,0 +1,6179 @@
+{
+ "costs": [
+  [
+   "structured-cbor-ldpc5g-2fb269f7f6",
+   {
+    "sensor": 3202.0,
+    "watch": 3322.075,
+    "wifi": 7128.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-ldpc5g-8fbaefae15",
+   {
+    "sensor": 9602.0,
+    "watch": 9962.075,
+    "wifi": 21120.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-ldpc5g-799d4c1079",
+   {
+    "sensor": 1602.0,
+    "watch": 1662.075,
+    "wifi": 3696.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-ldpc5g-ae9af282df",
+   {
+    "sensor": 2136.0,
+    "watch": 2216.1,
+    "wifi": 4752.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-ldpc5g-c02d976ddc",
+   {
+    "sensor": 1070.0,
+    "watch": 1110.125,
+    "wifi": 2376.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-ldpc5g-c0ebfcb63f",
+   {
+    "sensor": 536.0,
+    "watch": 556.1,
+    "wifi": 1320.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-ldpc5g-788fc81048",
+   {
+    "sensor": 1426.0,
+    "watch": 1479.475,
+    "wifi": 3432.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-conv-ad9c59c57c",
+   {
+    "sensor": 6440.0,
+    "watch": 6681.5,
+    "wifi": 14520.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-conv-42f12a4b0b",
+   {
+    "sensor": 1076.0,
+    "watch": 1116.35,
+    "wifi": 2640.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor-conv-857f32c21a",
+   {
+    "sensor": 540.0,
+    "watch": 560.25,
+    "wifi": 1584.0
+   },
+   0.0104
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-c22ba60955",
+   {
+    "sensor": 824.25,
+    "watch": 1132.425,
+    "wifi": 1718.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-886ddc9cf7",
+   {
+    "sensor": 2466.575,
+    "watch": 3391.0,
+    "wifi": 4940.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-4c4283d878",
+   {
+    "sensor": 413.625,
+    "watch": 567.6,
+    "wifi": 974.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-778dd54608",
+   {
+    "sensor": 277.4,
+    "watch": 379.85,
+    "wifi": 704.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-07f25c13c5",
+   {
+    "sensor": 1090.925,
+    "watch": 1399.075,
+    "wifi": 2208.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-ec95d532ce",
+   {
+    "sensor": 3266.575,
+    "watch": 4191.0,
+    "wifi": 6276.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-24c1744eb4",
+   {
+    "sensor": 366.35,
+    "watch": 468.875,
+    "wifi": 876.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-44c349b7c3",
+   {
+    "sensor": 1624.25,
+    "watch": 1932.425,
+    "wifi": 3170.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-00b7f642d7",
+   {
+    "sensor": 4866.575,
+    "watch": 5791.0,
+    "wifi": 9184.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+   {
+    "sensor": 2105.25,
+    "watch": 3137.825,
+    "wifi": 4578.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-9c0cafc9f7",
+   {
+    "sensor": 6305.25,
+    "watch": 9397.825,
+    "wifi": 13080.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+   {
+    "sensor": 1407.0,
+    "watch": 2097.1,
+    "wifi": 3270.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+   {
+    "sensor": 708.75,
+    "watch": 1056.375,
+    "wifi": 1962.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-bab8db0868",
+   {
+    "sensor": 477.75,
+    "watch": 712.075,
+    "wifi": 1962.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+   {
+    "sensor": 945.0,
+    "watch": 1408.5,
+    "wifi": 2616.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-2e59d65745",
+   {
+    "sensor": 2814.0,
+    "watch": 4194.2,
+    "wifi": 6540.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-a74b558ba3",
+   {
+    "sensor": 320.25,
+    "watch": 477.325,
+    "wifi": 1308.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-0f2c980d4d",
+   {
+    "sensor": 716.0,
+    "watch": 716.0,
+    "wifi": 1386.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+   {
+    "sensor": 1407.0,
+    "watch": 2097.1,
+    "wifi": 3270.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-3b781b84d1",
+   {
+    "sensor": 4205.25,
+    "watch": 6267.825,
+    "wifi": 9156.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+   {
+    "sensor": 708.75,
+    "watch": 1056.375,
+    "wifi": 1962.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+   {
+    "sensor": 1738.75,
+    "watch": 2113.25,
+    "wifi": 3258.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-398b20edb4",
+   {
+    "sensor": 5203.25,
+    "watch": 6323.95,
+    "wifi": 9774.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+   {
+    "sensor": 871.0,
+    "watch": 1058.6,
+    "wifi": 1810.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-f27525f244",
+   {
+    "sensor": 585.0,
+    "watch": 711.0,
+    "wifi": 1448.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-cc636555b4",
+   {
+    "sensor": 438.75,
+    "watch": 533.25,
+    "wifi": 1086.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-0c30a36633",
+   {
+    "sensor": 1163.5,
+    "watch": 1414.1,
+    "wifi": 2534.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+   {
+    "sensor": 3474.25,
+    "watch": 4222.55,
+    "wifi": 6878.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-2f4877baf9",
+   {
+    "sensor": 390.0,
+    "watch": 474.0,
+    "wifi": 1086.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-ec28bbcbec",
+   {
+    "sensor": 1438.5,
+    "watch": 2144.05,
+    "wifi": 3924.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-39ff02bdc0",
+   {
+    "sensor": 4305.0,
+    "watch": 6416.5,
+    "wifi": 9810.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-fbd28ee6ce",
+   {
+    "sensor": 724.5,
+    "watch": 1079.85,
+    "wifi": 2616.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-e01f714aa0",
+   {
+    "sensor": 488.25,
+    "watch": 727.725,
+    "wifi": 1962.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-49a1f32f38",
+   {
+    "sensor": 367.5,
+    "watch": 547.75,
+    "wifi": 1962.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-f10e47e8e2",
+   {
+    "sensor": 6440.0,
+    "watch": 6440.0,
+    "wifi": 10890.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-cf2e54dad6",
+   {
+    "sensor": 825.625,
+    "watch": 1084.825,
+    "wifi": 1520.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-3b70590b68",
+   {
+    "sensor": 2470.625,
+    "watch": 3248.2,
+    "wifi": 4324.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-7458a8de5e",
+   {
+    "sensor": 414.325,
+    "watch": 544.025,
+    "wifi": 856.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-0b467de300",
+   {
+    "sensor": 277.825,
+    "watch": 364.55,
+    "wifi": 644.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-4c543f20c5",
+   {
+    "sensor": 1092.25,
+    "watch": 1351.45,
+    "wifi": 1908.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-e8214b5ca4",
+   {
+    "sensor": 3270.625,
+    "watch": 4048.2,
+    "wifi": 5410.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-9432ebfb6d",
+   {
+    "sensor": 547.8,
+    "watch": 676.975,
+    "wifi": 1016.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-e1d709c544",
+   {
+    "sensor": 366.7,
+    "watch": 453.4,
+    "wifi": 770.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-b30b1e5431",
+   {
+    "sensor": 1625.625,
+    "watch": 1884.825,
+    "wifi": 2884.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-b323dc8ebf",
+   {
+    "sensor": 4870.625,
+    "watch": 5648.2,
+    "wifi": 8308.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-rs-b1c50b4415",
+   {
+    "sensor": 814.325,
+    "watch": 944.025,
+    "wifi": 1476.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+   {
+    "sensor": 2105.25,
+    "watch": 3057.625,
+    "wifi": 3752.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+   {
+    "sensor": 6305.25,
+    "watch": 9157.625,
+    "wifi": 10720.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+   {
+    "sensor": 1055.25,
+    "watch": 1532.625,
+    "wifi": 2144.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+   {
+    "sensor": 1407.0,
+    "watch": 2043.5,
+    "wifi": 2680.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-9babd0fb6a",
+   {
+    "sensor": 4205.25,
+    "watch": 6107.625,
+    "wifi": 7504.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-4fc6036430",
+   {
+    "sensor": 708.75,
+    "watch": 1029.375,
+    "wifi": 1608.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+   {
+    "sensor": 945.0,
+    "watch": 1372.5,
+    "wifi": 2144.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-c06d25b7a9",
+   {
+    "sensor": 477.75,
+    "watch": 693.875,
+    "wifi": 1608.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+   {
+    "sensor": 3202.0,
+    "watch": 3202.0,
+    "wifi": 5076.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+   {
+    "sensor": 9602.0,
+    "watch": 9602.0,
+    "wifi": 15040.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+   {
+    "sensor": 1602.0,
+    "watch": 1602.0,
+    "wifi": 2632.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+   {
+    "sensor": 2136.0,
+    "watch": 2136.0,
+    "wifi": 3384.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-665973709a",
+   {
+    "sensor": 6402.0,
+    "watch": 6402.0,
+    "wifi": 10152.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-9611fd3658",
+   {
+    "sensor": 1070.0,
+    "watch": 1070.0,
+    "wifi": 1692.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-f24e1b1da2",
+   {
+    "sensor": 536.0,
+    "watch": 536.0,
+    "wifi": 940.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+   {
+    "sensor": 1426.0,
+    "watch": 1426.0,
+    "wifi": 2444.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-183754bfad",
+   {
+    "sensor": 716.0,
+    "watch": 716.0,
+    "wifi": 1316.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-ldpc5g-b1dc683d62",
+   {
+    "sensor": 478.0,
+    "watch": 478.0,
+    "wifi": 940.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+   {
+    "sensor": 1407.0,
+    "watch": 2043.5,
+    "wifi": 2680.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-5072e414a5",
+   {
+    "sensor": 4205.25,
+    "watch": 6107.625,
+    "wifi": 7504.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-4b38a8ebdb",
+   {
+    "sensor": 708.75,
+    "watch": 1029.375,
+    "wifi": 1608.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-50f53895ea",
+   {
+    "sensor": 945.0,
+    "watch": 1372.5,
+    "wifi": 2144.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-90e3657b6b",
+   {
+    "sensor": 2814.0,
+    "watch": 4087.0,
+    "wifi": 5360.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-2c96fc62df",
+   {
+    "sensor": 477.75,
+    "watch": 693.875,
+    "wifi": 1608.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-29912170f1",
+   {
+    "sensor": 1738.75,
+    "watch": 2113.25,
+    "wifi": 2862.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-c32890c37f",
+   {
+    "sensor": 5203.25,
+    "watch": 6323.95,
+    "wifi": 8586.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-eb3a36ccf4",
+   {
+    "sensor": 871.0,
+    "watch": 1058.6,
+    "wifi": 1590.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-60149c3a04",
+   {
+    "sensor": 438.75,
+    "watch": 533.25,
+    "wifi": 954.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+   {
+    "sensor": 1163.5,
+    "watch": 1414.1,
+    "wifi": 2226.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-2f92999000",
+   {
+    "sensor": 3474.25,
+    "watch": 4222.55,
+    "wifi": 6042.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-322b7195c9",
+   {
+    "sensor": 585.0,
+    "watch": 711.0,
+    "wifi": 1272.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-polar5g-11253663c3",
+   {
+    "sensor": 390.0,
+    "watch": 474.0,
+    "wifi": 954.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-dc8abb080d",
+   {
+    "sensor": 1438.5,
+    "watch": 2089.25,
+    "wifi": 3216.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-329970e5b2",
+   {
+    "sensor": 4305.0,
+    "watch": 6252.5,
+    "wifi": 8040.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-91ac6c84f5",
+   {
+    "sensor": 724.5,
+    "watch": 1052.25,
+    "wifi": 2144.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-60ddfae7a7",
+   {
+    "sensor": 2148.0,
+    "watch": 2148.0,
+    "wifi": 3572.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-ccc3db55f2",
+   {
+    "sensor": 6440.0,
+    "watch": 6440.0,
+    "wifi": 10340.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-b415162979",
+   {
+    "sensor": 1076.0,
+    "watch": 1076.0,
+    "wifi": 1880.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-3d9fe81381",
+   {
+    "sensor": 720.0,
+    "watch": 720.0,
+    "wifi": 1316.0
+   },
+   3.2888
+  ],
+  [
+   "structured-cbor_zstd_dict-conv-7b7358be4b",
+   {
+    "sensor": 540.0,
+    "watch": 540.0,
+    "wifi": 1128.0
+   },
+   3.2888
+  ]
+ ],
+ "cells": {
+  "sensor/iot-20/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+    "n": 1000,
+    "ok": 993,
+    "cost": 1167.3128
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 1000,
+     "ok": 993,
+     "cost": 1167.3128,
+     "complete": true,
+     "full": false
+    }
+   ]
+  },
+  "sensor/iot-20/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+    "n": 1000,
+    "ok": 990,
+    "cost": 1405.4648
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 1000,
+     "ok": 990,
+     "cost": 1405.4648,
+     "complete": true,
+     "full": false
+    }
+   ]
+  },
+  "sensor/iot-10/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+    "n": 1000,
+    "ok": 995,
+    "cost": 5721.2288
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "n": 1000,
+     "ok": 995,
+     "cost": 5721.2288,
+     "complete": true,
+     "full": false
+    }
+   ]
+  },
+  "sensor/iot-10/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 600,
+    "ok": 595,
+    "cost": 9605.2888
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 595,
+     "cost": 9605.2888,
+     "complete": true,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10-perda10/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+    "n": 1000,
+    "ok": 997,
+    "cost": 7527.0428
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 1000,
+     "ok": 997,
+     "cost": 7527.0428,
+     "complete": true,
+     "full": false
+    }
+   ]
+  },
+  "sensor/iot-10-perda10/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 600,
+    "ok": 536,
+    "uses": 9602.0,
+    "complete": true,
+    "cost": 9605.2888,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 525,
+     "cost": 6405.2888,
+     "complete": true,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 441,
+     "uses": 1426.0,
+     "complete": true,
+     "cost": 1426.0104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 443,
+     "uses": 1602.0,
+     "complete": true,
+     "cost": 1602.0104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 514,
+     "uses": 9602.0,
+     "complete": true,
+     "cost": 9602.0104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 536,
+     "uses": 9602.0,
+     "complete": true,
+     "cost": 9605.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 456,
+     "uses": 1426.0,
+     "complete": true,
+     "cost": 1429.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 471,
+     "uses": 1602.0,
+     "complete": true,
+     "cost": 1605.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 468,
+     "uses": 2136.0,
+     "complete": true,
+     "cost": 2139.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 468,
+     "uses": 1694.1666666666667,
+     "complete": true,
+     "cost": 1697.4554666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 445,
+     "uses": 1706.65,
+     "complete": true,
+     "cost": 1709.9388000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 455,
+     "uses": 1620.0866666666666,
+     "complete": true,
+     "cost": 1623.3754666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 446,
+     "uses": 1617.99,
+     "complete": true,
+     "cost": 1621.2788,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-5/3": {
+   "best": {
+    "profile": "structured-cbor-ldpc5g-8fbaefae15",
+    "n": 600,
+    "ok": 595,
+    "cost": 10838.703733333332
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 595,
+     "cost": 10838.703733333332,
+     "complete": true,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-5/1": {
+   "best": {
+    "profile": "structured-cbor-ldpc5g-8fbaefae15",
+    "n": 600,
+    "ok": 554,
+    "uses": 9602.0,
+    "complete": true,
+    "cost": 9602.0104,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+     "n": 600,
+     "ok": 538,
+     "cost": 6208.455466666667,
+     "complete": true,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 554,
+     "uses": 9602.0,
+     "complete": true,
+     "cost": 9602.0104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 541,
+     "uses": 9602.0,
+     "complete": true,
+     "cost": 9605.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 524,
+     "uses": 6402.0,
+     "complete": true,
+     "cost": 6405.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 347,
+     "uses": 1602.0,
+     "complete": true,
+     "cost": 1605.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 452,
+     "uses": 2136.0,
+     "complete": true,
+     "cost": 2139.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 405,
+     "uses": 1390.92,
+     "complete": true,
+     "cost": 1394.2088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 404,
+     "uses": 1384.6666666666667,
+     "complete": true,
+     "cost": 1387.9554666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 428,
+     "uses": 1390.92,
+     "complete": true,
+     "cost": 1394.2088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 429,
+     "uses": 1694.1666666666667,
+     "complete": true,
+     "cost": 1697.4554666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 439,
+     "uses": 1706.65,
+     "complete": true,
+     "cost": 1709.9388000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 418,
+     "uses": 1384.6666666666667,
+     "complete": true,
+     "cost": 1387.9554666666668,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-20/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+    "n": 1000,
+    "ok": 990,
+    "uses": 2102.888,
+    "complete": true,
+    "cost": 2106.1767999999997,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-rs-0b467de300",
+     "n": 9,
+     "ok": 4,
+     "uses": 539.1111111111111,
+     "complete": false,
+     "cost": 542.3999111111111,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-778dd54608",
+     "n": 7,
+     "ok": 2,
+     "uses": 671.4285714285714,
+     "complete": false,
+     "cost": 674.7173714285715,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e1d709c544",
+     "n": 16,
+     "ok": 11,
+     "uses": 569.625,
+     "complete": false,
+     "cost": 572.9138,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-24c1744eb4",
+     "n": 26,
+     "ok": 21,
+     "uses": 687.6153846153846,
+     "complete": false,
+     "cost": 690.9041846153847,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-11253663c3",
+     "n": 42,
+     "ok": 37,
+     "uses": 582.8571428571429,
+     "complete": false,
+     "cost": 586.1459428571429,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2f4877baf9",
+     "n": 44,
+     "ok": 39,
+     "uses": 582.5454545454545,
+     "complete": false,
+     "cost": 585.8342545454545,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-a74b558ba3",
+     "n": 19,
+     "ok": 14,
+     "uses": 659.6842105263158,
+     "complete": false,
+     "cost": 662.9730105263159,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-b1dc683d62",
+     "n": 20,
+     "ok": 15,
+     "uses": 535.6,
+     "complete": false,
+     "cost": 538.8888000000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-60149c3a04",
+     "n": 34,
+     "ok": 29,
+     "uses": 661.0588235294117,
+     "complete": false,
+     "cost": 664.3476235294117,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-cc636555b4",
+     "n": 24,
+     "ok": 19,
+     "uses": 584.75,
+     "complete": false,
+     "cost": 588.0388,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f24e1b1da2",
+     "n": 31,
+     "ok": 26,
+     "uses": 638.7096774193549,
+     "complete": false,
+     "cost": 641.9984774193549,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-7b7358be4b",
+     "n": 25,
+     "ok": 20,
+     "uses": 652.32,
+     "complete": false,
+     "cost": 655.6088000000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-7458a8de5e",
+     "n": 33,
+     "ok": 28,
+     "uses": 613.939393939394,
+     "complete": false,
+     "cost": 617.228193939394,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-49a1f32f38",
+     "n": 11,
+     "ok": 6,
+     "uses": 728.3636363636364,
+     "complete": false,
+     "cost": 731.6524363636364,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-c0ebfcb63f",
+     "n": 13,
+     "ok": 8,
+     "uses": 707.0769230769231,
+     "complete": false,
+     "cost": 707.0873230769231,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-857f32c21a",
+     "n": 11,
+     "ok": 6,
+     "uses": 592.3636363636364,
+     "complete": false,
+     "cost": 592.3740363636364,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c4283d878",
+     "n": 22,
+     "ok": 17,
+     "uses": 685.2727272727273,
+     "complete": false,
+     "cost": 688.5615272727273,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-9432ebfb6d",
+     "n": 46,
+     "ok": 41,
+     "uses": 753.2608695652174,
+     "complete": false,
+     "cost": 756.5496695652174,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-c06d25b7a9",
+     "n": 47,
+     "ok": 42,
+     "uses": 761.7446808510638,
+     "complete": false,
+     "cost": 765.0334808510638,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2c96fc62df",
+     "n": 59,
+     "ok": 54,
+     "uses": 736.3728813559322,
+     "complete": false,
+     "cost": 739.6616813559323,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-322b7195c9",
+     "n": 89,
+     "ok": 84,
+     "uses": 787.685393258427,
+     "complete": false,
+     "cost": 790.974193258427,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-f27525f244",
+     "n": 34,
+     "ok": 29,
+     "uses": 782.1176470588235,
+     "complete": false,
+     "cost": 785.4064470588236,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-bab8db0868",
+     "n": 60,
+     "ok": 55,
+     "uses": 791.3333333333334,
+     "complete": false,
+     "cost": 794.6221333333334,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-0f2c980d4d",
+     "n": 33,
+     "ok": 28,
+     "uses": 823.3939393939394,
+     "complete": false,
+     "cost": 826.6827393939394,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-183754bfad",
+     "n": 65,
+     "ok": 60,
+     "uses": 802.2153846153847,
+     "complete": false,
+     "cost": 805.5041846153847,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-3d9fe81381",
+     "n": 42,
+     "ok": 37,
+     "uses": 835.4285714285714,
+     "complete": false,
+     "cost": 838.7173714285715,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-e01f714aa0",
+     "n": 33,
+     "ok": 28,
+     "uses": 824.9090909090909,
+     "complete": false,
+     "cost": 828.1978909090909,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b1c50b4415",
+     "n": 70,
+     "ok": 65,
+     "uses": 1029.6857142857143,
+     "complete": false,
+     "cost": 1032.9745142857143,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4fc6036430",
+     "n": 67,
+     "ok": 62,
+     "uses": 1108.5671641791046,
+     "complete": false,
+     "cost": 1111.8559641791046,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-4b38a8ebdb",
+     "n": 163,
+     "ok": 155,
+     "uses": 1142.6871165644172,
+     "complete": false,
+     "cost": 1145.9759165644173,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-91ac6c84f5",
+     "n": 248,
+     "ok": 240,
+     "uses": 1121.1290322580646,
+     "complete": false,
+     "cost": 1124.4178322580647,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 447,
+     "ok": 436,
+     "uses": 1121.0872483221476,
+     "complete": false,
+     "cost": 1124.3760483221477,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+     "n": 383,
+     "ok": 372,
+     "uses": 1113.1958224543082,
+     "complete": false,
+     "cost": 1116.4846224543082,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "n": 299,
+     "ok": 288,
+     "uses": 1140.923076923077,
+     "complete": false,
+     "cost": 1144.211876923077,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-eb3a36ccf4",
+     "n": 379,
+     "ok": 368,
+     "uses": 1151.5778364116095,
+     "complete": false,
+     "cost": 1154.8666364116095,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9611fd3658",
+     "n": 172,
+     "ok": 164,
+     "uses": 1184.0348837209303,
+     "complete": false,
+     "cost": 1187.3236837209304,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-b415162979",
+     "n": 82,
+     "ok": 77,
+     "uses": 1144.3902439024391,
+     "complete": false,
+     "cost": 1147.6790439024392,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-fbd28ee6ce",
+     "n": 209,
+     "ok": 201,
+     "uses": 1139.1961722488038,
+     "complete": false,
+     "cost": 1142.4849722488038,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-cf2e54dad6",
+     "n": 380,
+     "ok": 369,
+     "uses": 1165.463157894737,
+     "complete": false,
+     "cost": 1168.751957894737,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "n": 326,
+     "ok": 315,
+     "uses": 1300.4969325153374,
+     "complete": false,
+     "cost": 1300.5073325153373,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-42f12a4b0b",
+     "n": 79,
+     "ok": 74,
+     "uses": 1153.3164556962026,
+     "complete": false,
+     "cost": 1153.3268556962025,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-c22ba60955",
+     "n": 60,
+     "ok": 55,
+     "uses": 1173.4333333333334,
+     "complete": false,
+     "cost": 1176.7221333333334,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 469,
+     "ok": 458,
+     "uses": 1431.5309168443496,
+     "complete": false,
+     "cost": 1434.8197168443496,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 617,
+     "ok": 606,
+     "uses": 1421.6012965964344,
+     "complete": false,
+     "cost": 1424.8900965964344,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 317,
+     "ok": 306,
+     "uses": 1443.558359621451,
+     "complete": false,
+     "cost": 1446.847159621451,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 412,
+     "ok": 401,
+     "uses": 1469.6990291262136,
+     "complete": false,
+     "cost": 1472.9878291262137,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 414,
+     "ok": 403,
+     "uses": 1480.4057971014493,
+     "complete": false,
+     "cost": 1483.6945971014493,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 576,
+     "ok": 565,
+     "uses": 1503.6458333333333,
+     "complete": false,
+     "cost": 1506.9346333333333,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 66,
+     "ok": 61,
+     "uses": 1503.1515151515152,
+     "complete": false,
+     "cost": 1506.4403151515153,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 690,
+     "ok": 679,
+     "uses": 1526.5623188405798,
+     "complete": false,
+     "cost": 1529.8511188405798,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 907,
+     "ok": 896,
+     "uses": 1774.1962513781698,
+     "complete": false,
+     "cost": 1774.2066513781697,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 695,
+     "ok": 684,
+     "uses": 1588.9640287769785,
+     "complete": false,
+     "cost": 1592.2528287769785,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 921,
+     "ok": 910,
+     "uses": 1736.3517915309446,
+     "complete": false,
+     "cost": 1739.6405915309447,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 937,
+     "ok": 926,
+     "uses": 1984.9754535752402,
+     "complete": false,
+     "cost": 1984.98585357524,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 406,
+     "ok": 395,
+     "uses": 1958.3990147783252,
+     "complete": false,
+     "cost": 1961.6878147783252,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 582,
+     "ok": 571,
+     "uses": 2023.955326460481,
+     "complete": false,
+     "cost": 2027.244126460481,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 519,
+     "ok": 508,
+     "uses": 2086.3969171483623,
+     "complete": false,
+     "cost": 2089.685717148362,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 1000,
+     "ok": 990,
+     "uses": 2102.888,
+     "complete": true,
+     "cost": 2106.1767999999997,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 907,
+     "ok": 896,
+     "uses": 2167.2546857772877,
+     "complete": false,
+     "cost": 2170.5434857772875,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 770,
+     "ok": 759,
+     "uses": 2215.9584415584413,
+     "complete": false,
+     "cost": 2219.247241558441,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 784,
+     "ok": 773,
+     "uses": 2200.3673469387754,
+     "complete": false,
+     "cost": 2203.6561469387752,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 729,
+     "ok": 718,
+     "uses": 2181.0836762688614,
+     "complete": false,
+     "cost": 2184.372476268861,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 1000,
+     "ok": 993,
+     "uses": 2229.18,
+     "complete": true,
+     "cost": 2232.4687999999996,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 1000,
+     "ok": 996,
+     "uses": 2255.592,
+     "complete": true,
+     "cost": 2258.8808,
+     "full": false
+    }
+   ]
+  },
+  "watch/iot-20/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+    "n": 1000,
+    "ok": 993,
+    "uses": 2037.872,
+    "complete": true,
+    "cost": 2041.1608,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 455,
+     "ok": 444,
+     "uses": 1351.3846153846155,
+     "complete": false,
+     "cost": 1354.6734153846155,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 229,
+     "ok": 221,
+     "uses": 1444.5065502183406,
+     "complete": false,
+     "cost": 1447.7953502183407,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 690,
+     "ok": 679,
+     "uses": 1450.8,
+     "complete": false,
+     "cost": 1454.0888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 770,
+     "ok": 759,
+     "uses": 1648.2337662337663,
+     "complete": false,
+     "cost": 1648.2441662337662,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 397,
+     "ok": 386,
+     "uses": 1510.7909319899245,
+     "complete": false,
+     "cost": 1514.0797319899245,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 607,
+     "ok": 596,
+     "uses": 1633.670510708402,
+     "complete": false,
+     "cost": 1636.959310708402,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 818,
+     "ok": 807,
+     "uses": 1903.59902200489,
+     "complete": false,
+     "cost": 1903.60942200489,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 511,
+     "ok": 500,
+     "uses": 1965.3542074363993,
+     "complete": false,
+     "cost": 1968.6430074363993,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 1000,
+     "ok": 993,
+     "uses": 2037.872,
+     "complete": true,
+     "cost": 2041.1608,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 798,
+     "ok": 787,
+     "uses": 2080.751879699248,
+     "complete": false,
+     "cost": 2084.040679699248,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 404,
+     "ok": 393,
+     "uses": 2089.6039603960394,
+     "complete": false,
+     "cost": 2092.892760396039,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 483,
+     "ok": 472,
+     "uses": 2086.2939958592133,
+     "complete": false,
+     "cost": 2089.582795859213,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 1000,
+     "ok": 990,
+     "uses": 2140.0,
+     "complete": true,
+     "cost": 2143.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 835,
+     "ok": 824,
+     "uses": 2182.2874251497005,
+     "complete": false,
+     "cost": 2185.5762251497003,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 807,
+     "ok": 796,
+     "uses": 2188.9368029739776,
+     "complete": false,
+     "cost": 2192.2256029739774,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 604,
+     "ok": 593,
+     "uses": 2155.708609271523,
+     "complete": false,
+     "cost": 2158.997409271523,
+     "full": false
+    }
+   ]
+  },
+  "watch/iot-10/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 1000,
+    "ok": 992,
+    "uses": 9962.832,
+    "complete": true,
+    "cost": 9966.1208,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 19,
+     "ok": 14,
+     "uses": 1902.3157894736842,
+     "complete": false,
+     "cost": 1905.6045894736842,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 45,
+     "ok": 40,
+     "uses": 1563.911111111111,
+     "complete": false,
+     "cost": 1567.199911111111,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 38,
+     "ok": 33,
+     "uses": 1646.842105263158,
+     "complete": false,
+     "cost": 1650.130905263158,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 42,
+     "ok": 37,
+     "uses": 1698.2857142857142,
+     "complete": false,
+     "cost": 1698.296114285714,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 31,
+     "ok": 26,
+     "uses": 1618.0645161290322,
+     "complete": false,
+     "cost": 1621.3533161290322,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 21,
+     "ok": 16,
+     "uses": 1913.142857142857,
+     "complete": false,
+     "cost": 1916.4316571428571,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 34,
+     "ok": 29,
+     "uses": 1747.0588235294117,
+     "complete": false,
+     "cost": 1747.0692235294116,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 22,
+     "ok": 17,
+     "uses": 2495.090909090909,
+     "complete": false,
+     "cost": 2498.379709090909,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 22,
+     "ok": 17,
+     "uses": 2523.6363636363635,
+     "complete": false,
+     "cost": 2526.9251636363633,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 53,
+     "ok": 48,
+     "uses": 2194.6415094339623,
+     "complete": false,
+     "cost": 2197.930309433962,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 59,
+     "ok": 54,
+     "uses": 2131.7966101694915,
+     "complete": false,
+     "cost": 2135.0854101694913,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 59,
+     "ok": 54,
+     "uses": 2351.186440677966,
+     "complete": false,
+     "cost": 2354.4752406779658,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 62,
+     "ok": 57,
+     "uses": 2224.064516129032,
+     "complete": false,
+     "cost": 2227.353316129032,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 44,
+     "ok": 39,
+     "uses": 2355.7272727272725,
+     "complete": false,
+     "cost": 2359.0160727272723,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 57,
+     "ok": 52,
+     "uses": 2179.7894736842104,
+     "complete": false,
+     "cost": 2183.07827368421,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 33,
+     "ok": 28,
+     "uses": 2450.3030303030305,
+     "complete": false,
+     "cost": 2453.5918303030303,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+     "n": 22,
+     "ok": 17,
+     "uses": 2306.7272727272725,
+     "complete": false,
+     "cost": 2310.0160727272723,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-ae9af282df",
+     "n": 78,
+     "ok": 73,
+     "uses": 2369.5384615384614,
+     "complete": false,
+     "cost": 2369.5488615384616,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "n": 88,
+     "ok": 83,
+     "uses": 3121.8636363636365,
+     "complete": false,
+     "cost": 3125.1524363636363,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "n": 100,
+     "ok": 95,
+     "uses": 3247.98,
+     "complete": false,
+     "cost": 3251.2688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+     "n": 133,
+     "ok": 125,
+     "uses": 3248.1954887218044,
+     "complete": false,
+     "cost": 3251.484288721804,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+     "n": 99,
+     "ok": 94,
+     "uses": 3471.939393939394,
+     "complete": false,
+     "cost": 3475.228193939394,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "n": 69,
+     "ok": 64,
+     "uses": 3530.521739130435,
+     "complete": false,
+     "cost": 3530.532139130435,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-886ddc9cf7",
+     "n": 79,
+     "ok": 74,
+     "uses": 3426.3544303797466,
+     "complete": false,
+     "cost": 3429.6432303797465,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e8214b5ca4",
+     "n": 42,
+     "ok": 37,
+     "uses": 4451.190476190476,
+     "complete": false,
+     "cost": 4454.479276190476,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-90e3657b6b",
+     "n": 40,
+     "ok": 35,
+     "uses": 4121.6,
+     "complete": false,
+     "cost": 4124.888800000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-ec95d532ce",
+     "n": 67,
+     "ok": 62,
+     "uses": 4335.671641791045,
+     "complete": false,
+     "cost": 4338.960441791045,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2e59d65745",
+     "n": 190,
+     "ok": 182,
+     "uses": 4364.126315789474,
+     "complete": false,
+     "cost": 4367.415115789474,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2f92999000",
+     "n": 95,
+     "ok": 90,
+     "uses": 4385.957894736842,
+     "complete": false,
+     "cost": 4389.246694736842,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "n": 65,
+     "ok": 60,
+     "uses": 4598.215384615384,
+     "complete": false,
+     "cost": 4601.5041846153845,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b323dc8ebf",
+     "n": 45,
+     "ok": 40,
+     "uses": 5810.933333333333,
+     "complete": false,
+     "cost": 5814.222133333334,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-00b7f642d7",
+     "n": 91,
+     "ok": 86,
+     "uses": 5823.2307692307695,
+     "complete": false,
+     "cost": 5826.51956923077,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9babd0fb6a",
+     "n": 87,
+     "ok": 82,
+     "uses": 6116.275862068966,
+     "complete": false,
+     "cost": 6119.564662068966,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5072e414a5",
+     "n": 92,
+     "ok": 87,
+     "uses": 6132.130434782609,
+     "complete": false,
+     "cost": 6135.419234782609,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-329970e5b2",
+     "n": 45,
+     "ok": 40,
+     "uses": 6473.955555555555,
+     "complete": false,
+     "cost": 6477.244355555556,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-3b781b84d1",
+     "n": 47,
+     "ok": 42,
+     "uses": 6252.510638297872,
+     "complete": false,
+     "cost": 6255.799438297872,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "n": 52,
+     "ok": 47,
+     "uses": 6328.846153846154,
+     "complete": false,
+     "cost": 6332.1349538461545,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-c32890c37f",
+     "n": 175,
+     "ok": 167,
+     "uses": 6417.874285714286,
+     "complete": false,
+     "cost": 6421.163085714286,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 570,
+     "ok": 559,
+     "uses": 6634.926315789474,
+     "complete": false,
+     "cost": 6638.215115789474,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-39ff02bdc0",
+     "n": 100,
+     "ok": 95,
+     "uses": 6472.96,
+     "complete": false,
+     "cost": 6476.2488,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ccc3db55f2",
+     "n": 75,
+     "ok": 70,
+     "uses": 6478.4,
+     "complete": false,
+     "cost": 6481.6888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-f10e47e8e2",
+     "n": 178,
+     "ok": 170,
+     "uses": 6747.191011235955,
+     "complete": false,
+     "cost": 6750.479811235955,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-ad9c59c57c",
+     "n": 70,
+     "ok": 65,
+     "uses": 7133.371428571429,
+     "complete": false,
+     "cost": 7133.381828571429,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+     "n": 46,
+     "ok": 41,
+     "uses": 9188.130434782608,
+     "complete": false,
+     "cost": 9191.419234782608,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9c0cafc9f7",
+     "n": 88,
+     "ok": 83,
+     "uses": 9597.045454545454,
+     "complete": false,
+     "cost": 9600.334254545454,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 1000,
+     "ok": 992,
+     "uses": 9962.832,
+     "complete": true,
+     "cost": 9966.1208,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 1000,
+     "ok": 991,
+     "uses": 11663.346,
+     "complete": true,
+     "cost": 11663.356399999999,
+     "full": false
+    }
+   ]
+  },
+  "watch/iot-10/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 600,
+    "ok": 593,
+    "uses": 9794.04,
+    "complete": true,
+    "cost": 9797.328800000001,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 75,
+     "ok": 70,
+     "uses": 6402.0,
+     "complete": false,
+     "cost": 6405.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 682,
+     "ok": 671,
+     "uses": 9770.950146627565,
+     "complete": false,
+     "cost": 9774.238946627565,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 910,
+     "ok": 899,
+     "uses": 11469.641758241758,
+     "complete": false,
+     "cost": 11469.652158241757,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 552,
+     "uses": 2178.72,
+     "complete": true,
+     "cost": 2182.0087999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 534,
+     "uses": 2035.0133333333333,
+     "complete": true,
+     "cost": 2038.3021333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 529,
+     "uses": 2154.266666666667,
+     "complete": true,
+     "cost": 2157.5554666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 544,
+     "uses": 2131.0833333333335,
+     "complete": true,
+     "cost": 2134.3721333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 500,
+     "uses": 1847.64,
+     "complete": true,
+     "cost": 1847.6504,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 503,
+     "uses": 1634.04,
+     "complete": true,
+     "cost": 1637.3288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 594,
+     "uses": 11074.306666666667,
+     "complete": true,
+     "cost": 11074.317066666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 501,
+     "uses": 1644.6533333333334,
+     "complete": true,
+     "cost": 1644.6637333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 508,
+     "uses": 2080.5733333333333,
+     "complete": true,
+     "cost": 2083.862133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 523,
+     "uses": 2110.9466666666667,
+     "complete": true,
+     "cost": 2114.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 529,
+     "uses": 2110.9466666666667,
+     "complete": true,
+     "cost": 2114.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 477,
+     "uses": 1526.26,
+     "complete": true,
+     "cost": 1529.5488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 487,
+     "uses": 1454.52,
+     "complete": true,
+     "cost": 1457.8088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 593,
+     "uses": 9794.04,
+     "complete": true,
+     "cost": 9797.328800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 474,
+     "uses": 1366.8,
+     "complete": true,
+     "cost": 1370.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 600,
+     "ok": 502,
+     "uses": 2158.2066666666665,
+     "complete": true,
+     "cost": 2161.4954666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 495,
+     "uses": 1979.1966666666667,
+     "complete": true,
+     "cost": 1982.4854666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 503,
+     "uses": 1441.5466666666666,
+     "complete": true,
+     "cost": 1444.8354666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 524,
+     "uses": 2035.0133333333333,
+     "complete": true,
+     "cost": 2038.3021333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 462,
+     "uses": 1360.36,
+     "complete": true,
+     "cost": 1363.6488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 416,
+     "uses": 1063.35,
+     "complete": true,
+     "cost": 1066.6388,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 464,
+     "uses": 1417.8,
+     "complete": true,
+     "cost": 1421.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 458,
+     "uses": 1424.4866666666667,
+     "complete": true,
+     "cost": 1427.7754666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 488,
+     "uses": 1909.77,
+     "complete": true,
+     "cost": 1913.0588,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 580,
+     "uses": 6530.04,
+     "complete": true,
+     "cost": 6533.3288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "n": 600,
+     "ok": 570,
+     "uses": 6446.693333333334,
+     "complete": true,
+     "cost": 6449.982133333334,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10-perda10/3": {
+   "best": {
+    "profile": "structured-cbor-ldpc5g-8fbaefae15",
+    "n": 600,
+    "ok": 548,
+    "uses": 12287.346666666666,
+    "complete": true,
+    "cost": 12287.357066666666,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 34,
+     "ok": 29,
+     "uses": 6840.705882352941,
+     "complete": false,
+     "cost": 6843.994682352942,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 41,
+     "ok": 36,
+     "uses": 10365.463414634147,
+     "complete": false,
+     "cost": 10368.752214634147,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 38,
+     "ok": 33,
+     "uses": 10926.052631578947,
+     "complete": false,
+     "cost": 10926.063031578946,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 495,
+     "uses": 2489.6,
+     "complete": true,
+     "cost": 2492.8887999999997,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 384,
+     "uses": 2423.72,
+     "complete": true,
+     "cost": 2427.0087999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 466,
+     "uses": 2444.52,
+     "complete": true,
+     "cost": 2447.8088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 471,
+     "uses": 2401.4,
+     "complete": true,
+     "cost": 2404.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 466,
+     "uses": 2271.76,
+     "complete": true,
+     "cost": 2271.7704000000003,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 466,
+     "uses": 1981.15,
+     "complete": true,
+     "cost": 1984.4388000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 461,
+     "uses": 2099.0233333333335,
+     "complete": true,
+     "cost": 2099.0337333333337,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 374,
+     "uses": 2472.3866666666668,
+     "complete": true,
+     "cost": 2475.6754666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 388,
+     "uses": 2535.3866666666668,
+     "complete": true,
+     "cost": 2538.6754666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 384,
+     "uses": 2628.9466666666667,
+     "complete": true,
+     "cost": 2632.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 356,
+     "uses": 1946.75,
+     "complete": true,
+     "cost": 1950.0388,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 475,
+     "uses": 1743.7566666666667,
+     "complete": true,
+     "cost": 1747.0454666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 362,
+     "uses": 1705.88,
+     "complete": true,
+     "cost": 1709.1688000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 600,
+     "ok": 358,
+     "uses": 2640.44,
+     "complete": true,
+     "cost": 2643.7288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 445,
+     "uses": 2321.3133333333335,
+     "complete": true,
+     "cost": 2324.6021333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 433,
+     "uses": 1750.9,
+     "complete": true,
+     "cost": 1754.1888000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 376,
+     "uses": 2443.826666666667,
+     "complete": true,
+     "cost": 2447.1154666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 433,
+     "uses": 1655.1066666666666,
+     "complete": true,
+     "cost": 1658.3954666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 310,
+     "uses": 1399.73,
+     "complete": true,
+     "cost": 1403.0188,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 349,
+     "uses": 1773.68,
+     "complete": true,
+     "cost": 1776.9688,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 429,
+     "uses": 1677.3633333333332,
+     "complete": true,
+     "cost": 1680.6521333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 451,
+     "uses": 2191.8533333333335,
+     "complete": true,
+     "cost": 2195.1421333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+     "n": 600,
+     "ok": 319,
+     "uses": 1405.51,
+     "complete": true,
+     "cost": 1408.7988,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-cf2e54dad6",
+     "n": 600,
+     "ok": 393,
+     "uses": 1342.44,
+     "complete": true,
+     "cost": 1345.7288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 548,
+     "uses": 12287.346666666666,
+     "complete": true,
+     "cost": 12287.357066666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 529,
+     "uses": 10381.03,
+     "complete": true,
+     "cost": 10384.318800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 540,
+     "uses": 7028.31,
+     "complete": true,
+     "cost": 7031.598800000001,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10-perda10/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 600,
+    "ok": 530,
+    "uses": 9794.04,
+    "complete": true,
+    "cost": 9797.328800000001,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 481,
+     "uses": 2178.72,
+     "complete": true,
+     "cost": 2182.0087999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 345,
+     "uses": 2035.0133333333333,
+     "complete": true,
+     "cost": 2038.3021333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 442,
+     "uses": 2154.266666666667,
+     "complete": true,
+     "cost": 2157.5554666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 530,
+     "uses": 9794.04,
+     "complete": true,
+     "cost": 9797.328800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 510,
+     "uses": 11074.306666666667,
+     "complete": true,
+     "cost": 11074.317066666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 434,
+     "uses": 2131.0833333333335,
+     "complete": true,
+     "cost": 2134.3721333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 415,
+     "uses": 1847.64,
+     "complete": true,
+     "cost": 1847.6504,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 480,
+     "uses": 1634.04,
+     "complete": true,
+     "cost": 1637.3288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 437,
+     "uses": 1644.6533333333334,
+     "complete": true,
+     "cost": 1644.6637333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 310,
+     "uses": 2080.5733333333333,
+     "complete": true,
+     "cost": 2083.862133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 365,
+     "uses": 2110.9466666666667,
+     "complete": true,
+     "cost": 2114.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 343,
+     "uses": 2110.9466666666667,
+     "complete": true,
+     "cost": 2114.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 324,
+     "uses": 1526.26,
+     "complete": true,
+     "cost": 1529.5488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 445,
+     "uses": 1454.52,
+     "complete": true,
+     "cost": 1457.8088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 305,
+     "uses": 1366.8,
+     "complete": true,
+     "cost": 1370.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 600,
+     "ok": 324,
+     "uses": 2158.2066666666665,
+     "complete": true,
+     "cost": 2161.4954666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 437,
+     "uses": 1979.1966666666667,
+     "complete": true,
+     "cost": 1982.4854666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 389,
+     "uses": 1441.5466666666666,
+     "complete": true,
+     "cost": 1444.8354666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 517,
+     "uses": 6530.04,
+     "complete": true,
+     "cost": 6533.3288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 349,
+     "uses": 2035.0133333333333,
+     "complete": true,
+     "cost": 2038.3021333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 433,
+     "uses": 1360.36,
+     "complete": true,
+     "cost": 1363.6488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 267,
+     "uses": 1063.35,
+     "complete": true,
+     "cost": 1066.6388,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 320,
+     "uses": 1417.8,
+     "complete": true,
+     "cost": 1421.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 404,
+     "uses": 1424.4866666666667,
+     "complete": true,
+     "cost": 1427.7754666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 430,
+     "uses": 1909.77,
+     "complete": true,
+     "cost": 1913.0588,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-5/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 600,
+    "ok": 558,
+    "uses": 10105.453333333333,
+    "complete": true,
+    "cost": 10108.742133333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 20,
+     "ok": 15,
+     "uses": 6459.6,
+     "complete": false,
+     "cost": 6462.888800000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 66,
+     "ok": 61,
+     "uses": 9794.030303030304,
+     "complete": false,
+     "cost": 9797.319103030304,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 70,
+     "ok": 65,
+     "uses": 10888.657142857142,
+     "complete": false,
+     "cost": 10888.667542857142,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 441,
+     "uses": 2569.12,
+     "complete": true,
+     "cost": 2572.4087999999997,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 427,
+     "uses": 2405.8533333333335,
+     "complete": true,
+     "cost": 2409.1421333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 439,
+     "uses": 2629.8,
+     "complete": true,
+     "cost": 2633.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 434,
+     "uses": 2550.2366666666667,
+     "complete": true,
+     "cost": 2553.5254666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 340,
+     "uses": 2533.82,
+     "complete": true,
+     "cost": 2533.8304000000003,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 363,
+     "uses": 2054.19,
+     "complete": true,
+     "cost": 2057.4788,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 332,
+     "uses": 2297.7533333333336,
+     "complete": true,
+     "cost": 2297.7637333333337,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 353,
+     "uses": 2562.86,
+     "complete": true,
+     "cost": 2566.1488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 416,
+     "uses": 2500.2266666666665,
+     "complete": true,
+     "cost": 2503.5154666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 388,
+     "uses": 2645.8133333333335,
+     "complete": true,
+     "cost": 2649.1021333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 313,
+     "uses": 1987.2,
+     "complete": true,
+     "cost": 1990.4888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 340,
+     "uses": 1926.9933333333333,
+     "complete": true,
+     "cost": 1930.2821333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 284,
+     "uses": 1828.72,
+     "complete": true,
+     "cost": 1832.0088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 600,
+     "ok": 358,
+     "uses": 2714.98,
+     "complete": true,
+     "cost": 2718.2688,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 328,
+     "uses": 2527.6066666666666,
+     "complete": true,
+     "cost": 2530.8954666666664,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 342,
+     "uses": 1848.02,
+     "complete": true,
+     "cost": 1851.3088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 403,
+     "uses": 2453.4133333333334,
+     "complete": true,
+     "cost": 2456.702133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 293,
+     "uses": 1783.4666666666667,
+     "complete": true,
+     "cost": 1786.7554666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 176,
+     "uses": 1561.16,
+     "complete": true,
+     "cost": 1564.4488000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 274,
+     "uses": 1887.56,
+     "complete": true,
+     "cost": 1890.8488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 262,
+     "uses": 1923.63,
+     "complete": true,
+     "cost": 1926.9188000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 300,
+     "uses": 2495.7,
+     "complete": true,
+     "cost": 2498.9887999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+     "n": 600,
+     "ok": 197,
+     "uses": 1534.88,
+     "complete": true,
+     "cost": 1538.1688000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-cf2e54dad6",
+     "n": 600,
+     "ok": 228,
+     "uses": 1528.8366666666666,
+     "complete": true,
+     "cost": 1532.1254666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 561,
+     "uses": 12463.703333333333,
+     "complete": true,
+     "cost": 12463.713733333332,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 558,
+     "uses": 10105.453333333333,
+     "complete": true,
+     "cost": 10108.742133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 534,
+     "uses": 6896.43,
+     "complete": true,
+     "cost": 6899.718800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+     "n": 600,
+     "ok": 535,
+     "uses": 9996.426666666666,
+     "complete": true,
+     "cost": 9999.715466666667,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-5/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+    "n": 600,
+    "ok": 549,
+    "uses": 9794.04,
+    "complete": true,
+    "cost": 9797.328800000001,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 445,
+     "uses": 2178.72,
+     "complete": true,
+     "cost": 2182.0087999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 418,
+     "uses": 2035.0133333333333,
+     "complete": true,
+     "cost": 2038.3021333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 434,
+     "uses": 2154.266666666667,
+     "complete": true,
+     "cost": 2157.5554666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 549,
+     "uses": 9794.04,
+     "complete": true,
+     "cost": 9797.328800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 538,
+     "uses": 11074.306666666667,
+     "complete": true,
+     "cost": 11074.317066666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 424,
+     "uses": 2131.0833333333335,
+     "complete": true,
+     "cost": 2134.3721333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 353,
+     "uses": 1847.64,
+     "complete": true,
+     "cost": 1847.6504,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 354,
+     "uses": 1634.04,
+     "complete": true,
+     "cost": 1637.3288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 329,
+     "uses": 1644.6533333333334,
+     "complete": true,
+     "cost": 1644.6637333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 334,
+     "uses": 2080.5733333333333,
+     "complete": true,
+     "cost": 2083.862133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 397,
+     "uses": 2110.9466666666667,
+     "complete": true,
+     "cost": 2114.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 391,
+     "uses": 2110.9466666666667,
+     "complete": true,
+     "cost": 2114.2354666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 307,
+     "uses": 1526.26,
+     "complete": true,
+     "cost": 1529.5488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 344,
+     "uses": 1454.52,
+     "complete": true,
+     "cost": 1457.8088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 288,
+     "uses": 1366.8,
+     "complete": true,
+     "cost": 1370.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 600,
+     "ok": 332,
+     "uses": 2158.2066666666665,
+     "complete": true,
+     "cost": 2161.4954666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 308,
+     "uses": 1979.1966666666667,
+     "complete": true,
+     "cost": 1982.4854666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 319,
+     "uses": 1441.5466666666666,
+     "complete": true,
+     "cost": 1444.8354666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 525,
+     "uses": 6530.04,
+     "complete": true,
+     "cost": 6533.3288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 400,
+     "uses": 2035.0133333333333,
+     "complete": true,
+     "cost": 2038.3021333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 275,
+     "uses": 1360.36,
+     "complete": true,
+     "cost": 1363.6488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 164,
+     "uses": 1063.35,
+     "complete": true,
+     "cost": 1066.6388,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 283,
+     "uses": 1417.8,
+     "complete": true,
+     "cost": 1421.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 276,
+     "uses": 1424.4866666666667,
+     "complete": true,
+     "cost": 1427.7754666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+     "n": 600,
+     "ok": 487,
+     "uses": 9119.593333333334,
+     "complete": true,
+     "cost": 9122.882133333334,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+    "n": 1000,
+    "ok": 995,
+    "uses": 2255.104,
+    "complete": true,
+    "cost": 2258.3927999999996,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-rs-0b467de300",
+     "n": 5,
+     "ok": 0,
+     "uses": 576.0,
+     "complete": false,
+     "cost": 579.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-778dd54608",
+     "n": 5,
+     "ok": 0,
+     "uses": 576.0,
+     "complete": false,
+     "cost": 579.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e1d709c544",
+     "n": 5,
+     "ok": 0,
+     "uses": 704.0,
+     "complete": false,
+     "cost": 707.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-7458a8de5e",
+     "n": 5,
+     "ok": 0,
+     "uses": 768.0,
+     "complete": false,
+     "cost": 771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-24c1744eb4",
+     "n": 5,
+     "ok": 0,
+     "uses": 704.0,
+     "complete": false,
+     "cost": 707.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-b1dc683d62",
+     "n": 5,
+     "ok": 0,
+     "uses": 800.0,
+     "complete": false,
+     "cost": 803.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f24e1b1da2",
+     "n": 5,
+     "ok": 0,
+     "uses": 800.0,
+     "complete": false,
+     "cost": 803.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-11253663c3",
+     "n": 5,
+     "ok": 0,
+     "uses": 768.0,
+     "complete": false,
+     "cost": 771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-60149c3a04",
+     "n": 5,
+     "ok": 0,
+     "uses": 768.0,
+     "complete": false,
+     "cost": 771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c4283d878",
+     "n": 5,
+     "ok": 0,
+     "uses": 800.0,
+     "complete": false,
+     "cost": 803.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-9432ebfb6d",
+     "n": 6,
+     "ok": 1,
+     "uses": 933.3333333333334,
+     "complete": false,
+     "cost": 936.6221333333334,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2f4877baf9",
+     "n": 5,
+     "ok": 0,
+     "uses": 768.0,
+     "complete": false,
+     "cost": 771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-cc636555b4",
+     "n": 5,
+     "ok": 0,
+     "uses": 768.0,
+     "complete": false,
+     "cost": 771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-7b7358be4b",
+     "n": 5,
+     "ok": 0,
+     "uses": 960.0,
+     "complete": false,
+     "cost": 963.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-322b7195c9",
+     "n": 6,
+     "ok": 1,
+     "uses": 1066.6666666666667,
+     "complete": false,
+     "cost": 1069.9554666666668,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-a74b558ba3",
+     "n": 5,
+     "ok": 0,
+     "uses": 960.0,
+     "complete": false,
+     "cost": 963.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-3d9fe81381",
+     "n": 7,
+     "ok": 2,
+     "uses": 1120.0,
+     "complete": false,
+     "cost": 1123.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-183754bfad",
+     "n": 14,
+     "ok": 9,
+     "uses": 1280.0,
+     "complete": false,
+     "cost": 1283.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-c0ebfcb63f",
+     "n": 5,
+     "ok": 0,
+     "uses": 800.0,
+     "complete": false,
+     "cost": 800.0104,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-0f2c980d4d",
+     "n": 11,
+     "ok": 6,
+     "uses": 1221.8181818181818,
+     "complete": false,
+     "cost": 1225.1069818181818,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-f27525f244",
+     "n": 5,
+     "ok": 0,
+     "uses": 1024.0,
+     "complete": false,
+     "cost": 1027.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b1c50b4415",
+     "n": 9,
+     "ok": 4,
+     "uses": 1280.0,
+     "complete": false,
+     "cost": 1283.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-cf2e54dad6",
+     "n": 93,
+     "ok": 88,
+     "uses": 1533.5913978494623,
+     "complete": false,
+     "cost": 1536.8801978494623,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-857f32c21a",
+     "n": 5,
+     "ok": 0,
+     "uses": 960.0,
+     "complete": false,
+     "cost": 960.0104,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-eb3a36ccf4",
+     "n": 95,
+     "ok": 90,
+     "uses": 1620.8842105263159,
+     "complete": false,
+     "cost": 1624.173010526316,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4fc6036430",
+     "n": 65,
+     "ok": 60,
+     "uses": 1590.6461538461538,
+     "complete": false,
+     "cost": 1593.9349538461538,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-c06d25b7a9",
+     "n": 5,
+     "ok": 0,
+     "uses": 1344.0,
+     "complete": false,
+     "cost": 1347.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2c96fc62df",
+     "n": 7,
+     "ok": 2,
+     "uses": 1440.0,
+     "complete": false,
+     "cost": 1443.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-4b38a8ebdb",
+     "n": 231,
+     "ok": 223,
+     "uses": 1664.8311688311687,
+     "complete": false,
+     "cost": 1668.1199688311688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9611fd3658",
+     "n": 136,
+     "ok": 128,
+     "uses": 1739.2941176470588,
+     "complete": false,
+     "cost": 1742.5829176470588,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-c22ba60955",
+     "n": 72,
+     "ok": 67,
+     "uses": 1756.0,
+     "complete": false,
+     "cost": 1759.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "n": 340,
+     "ok": 329,
+     "uses": 1878.1176470588234,
+     "complete": false,
+     "cost": 1881.4064470588235,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-b415162979",
+     "n": 34,
+     "ok": 29,
+     "uses": 1840.9411764705883,
+     "complete": false,
+     "cost": 1844.2299764705883,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 515,
+     "ok": 504,
+     "uses": 1986.485436893204,
+     "complete": false,
+     "cost": 1989.774236893204,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-49a1f32f38",
+     "n": 5,
+     "ok": 0,
+     "uses": 1440.0,
+     "complete": false,
+     "cost": 1443.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-e01f714aa0",
+     "n": 7,
+     "ok": 2,
+     "uses": 1508.5714285714287,
+     "complete": false,
+     "cost": 1511.8602285714287,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 90,
+     "ok": 85,
+     "uses": 1940.2666666666667,
+     "complete": false,
+     "cost": 1943.5554666666667,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-bab8db0868",
+     "n": 5,
+     "ok": 0,
+     "uses": 1440.0,
+     "complete": false,
+     "cost": 1443.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+     "n": 57,
+     "ok": 52,
+     "uses": 1923.3684210526317,
+     "complete": false,
+     "cost": 1926.6572210526317,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-91ac6c84f5",
+     "n": 19,
+     "ok": 14,
+     "uses": 2054.7368421052633,
+     "complete": false,
+     "cost": 2058.025642105263,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 710,
+     "ok": 699,
+     "uses": 2253.0704225352115,
+     "complete": false,
+     "cost": 2256.3592225352113,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 1000,
+     "ok": 995,
+     "uses": 2255.104,
+     "complete": true,
+     "cost": 2258.3927999999996,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 931,
+     "ok": 920,
+     "uses": 2261.3791621911923,
+     "complete": false,
+     "cost": 2264.667962191192,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 487,
+     "ok": 476,
+     "uses": 2334.6201232032854,
+     "complete": false,
+     "cost": 2337.908923203285,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 1000,
+     "ok": 994,
+     "uses": 2348.384,
+     "complete": true,
+     "cost": 2351.6728,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "n": 167,
+     "ok": 159,
+     "uses": 2409.197604790419,
+     "complete": false,
+     "cost": 2409.208004790419,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 1000,
+     "ok": 997,
+     "uses": 2575.104,
+     "complete": true,
+     "cost": 2578.3927999999996,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 1000,
+     "ok": 993,
+     "uses": 2653.024,
+     "complete": true,
+     "cost": 2656.3127999999997,
+     "full": false
+    }
+   ]
+  },
+  "wifi/wifi-10/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+    "n": 1000,
+    "ok": 991,
+    "uses": 2250.88,
+    "complete": true,
+    "cost": 2254.1688,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 1000,
+     "ok": 991,
+     "uses": 2250.88,
+     "complete": true,
+     "cost": 2254.1688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 1000,
+     "ok": 998,
+     "uses": 2250.88,
+     "complete": true,
+     "cost": 2254.1688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 1000,
+     "ok": 992,
+     "uses": 2250.88,
+     "complete": true,
+     "cost": 2254.1688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 1000,
+     "ok": 995,
+     "uses": 2344.16,
+     "complete": true,
+     "cost": 2347.4487999999997,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 1000,
+     "ok": 997,
+     "uses": 2570.88,
+     "complete": true,
+     "cost": 2574.1688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 1000,
+     "ok": 992,
+     "uses": 2648.8,
+     "complete": true,
+     "cost": 2652.0888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-fbd28ee6ce",
+     "n": 68,
+     "ok": 63,
+     "uses": 2644.705882352941,
+     "complete": false,
+     "cost": 2647.994682352941,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 1000,
+     "ok": 992,
+     "uses": 2734.72,
+     "complete": true,
+     "cost": 2738.0087999999996,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 1000,
+     "ok": 1000,
+     "uses": 2768.64,
+     "complete": true,
+     "cost": 2771.9287999999997,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-42f12a4b0b",
+     "n": 30,
+     "ok": 25,
+     "uses": 2613.3333333333335,
+     "complete": false,
+     "cost": 2613.3437333333336,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 1000,
+     "ok": 999,
+     "uses": 2813.6,
+     "complete": true,
+     "cost": 2816.8887999999997,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 1000,
+     "ok": 1000,
+     "uses": 2813.6,
+     "complete": true,
+     "cost": 2816.8887999999997,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 1000,
+     "ok": 1000,
+     "uses": 3013.92,
+     "complete": true,
+     "cost": 3017.2088,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 1000,
+     "ok": 998,
+     "uses": 3025.12,
+     "complete": true,
+     "cost": 3028.4087999999997,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 1000,
+     "ok": 993,
+     "uses": 3291.04,
+     "complete": true,
+     "cost": 3294.3288,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 1000,
+     "ok": 998,
+     "uses": 3376.32,
+     "complete": true,
+     "cost": 3379.6088,
+     "full": false
+    }
+   ]
+  },
+  "wifi/wifi-10-perda10/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+    "n": 600,
+    "ok": 542,
+    "uses": 3757.6,
+    "complete": true,
+    "cost": 3760.8887999999997,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 15,
+     "ok": 10,
+     "uses": 2133.3333333333335,
+     "complete": false,
+     "cost": 2136.6221333333333,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 27,
+     "ok": 22,
+     "uses": 2140.4444444444443,
+     "complete": false,
+     "cost": 2143.733244444444,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 10,
+     "ok": 5,
+     "uses": 2048.0,
+     "complete": false,
+     "cost": 2051.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 27,
+     "ok": 22,
+     "uses": 2164.1481481481483,
+     "complete": false,
+     "cost": 2167.436948148148,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 55,
+     "ok": 50,
+     "uses": 2386.0363636363636,
+     "complete": false,
+     "cost": 2389.3251636363634,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 17,
+     "ok": 12,
+     "uses": 2437.6470588235293,
+     "complete": false,
+     "cost": 2440.935858823529,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-fbd28ee6ce",
+     "n": 12,
+     "ok": 7,
+     "uses": 2400.0,
+     "complete": false,
+     "cost": 2403.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 8,
+     "ok": 3,
+     "uses": 2000.0,
+     "complete": false,
+     "cost": 2003.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 16,
+     "ok": 11,
+     "uses": 2660.0,
+     "complete": false,
+     "cost": 2663.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-42f12a4b0b",
+     "n": 21,
+     "ok": 16,
+     "uses": 2666.6666666666665,
+     "complete": false,
+     "cost": 2666.6770666666666,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 30,
+     "ok": 25,
+     "uses": 2726.4,
+     "complete": false,
+     "cost": 2729.6888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 12,
+     "ok": 7,
+     "uses": 2666.6666666666665,
+     "complete": false,
+     "cost": 2669.9554666666663,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 24,
+     "ok": 19,
+     "uses": 2768.0,
+     "complete": false,
+     "cost": 2771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 68,
+     "ok": 63,
+     "uses": 2896.9411764705883,
+     "complete": false,
+     "cost": 2900.229976470588,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 15,
+     "ok": 10,
+     "uses": 3061.3333333333335,
+     "complete": false,
+     "cost": 3064.6221333333333,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 21,
+     "ok": 16,
+     "uses": 3154.285714285714,
+     "complete": false,
+     "cost": 3157.574514285714,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 23,
+     "ok": 18,
+     "uses": 3076.1739130434785,
+     "complete": false,
+     "cost": 3079.4627130434783,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 16,
+     "ok": 11,
+     "uses": 3100.0,
+     "complete": false,
+     "cost": 3103.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 10,
+     "ok": 5,
+     "uses": 2800.0,
+     "complete": false,
+     "cost": 2803.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 39,
+     "ok": 34,
+     "uses": 3254.153846153846,
+     "complete": false,
+     "cost": 3257.442646153846,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 57,
+     "ok": 52,
+     "uses": 3178.1052631578946,
+     "complete": false,
+     "cost": 3178.1156631578947,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+     "n": 45,
+     "ok": 40,
+     "uses": 3382.0444444444443,
+     "complete": false,
+     "cost": 3385.333244444444,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 30,
+     "ok": 25,
+     "uses": 3665.0666666666666,
+     "complete": false,
+     "cost": 3665.0770666666667,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "n": 26,
+     "ok": 21,
+     "uses": 3712.0,
+     "complete": false,
+     "cost": 3715.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 20,
+     "ok": 15,
+     "uses": 3600.0,
+     "complete": false,
+     "cost": 3603.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+     "n": 59,
+     "ok": 54,
+     "uses": 4290.71186440678,
+     "complete": false,
+     "cost": 4294.00066440678,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "n": 12,
+     "ok": 7,
+     "uses": 4200.0,
+     "complete": false,
+     "cost": 4203.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-ae9af282df",
+     "n": 41,
+     "ok": 36,
+     "uses": 4219.317073170731,
+     "complete": false,
+     "cost": 4219.3274731707315,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-886ddc9cf7",
+     "n": 60,
+     "ok": 55,
+     "uses": 4923.2,
+     "complete": false,
+     "cost": 4926.4888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+     "n": 48,
+     "ok": 43,
+     "uses": 4864.0,
+     "complete": false,
+     "cost": 4867.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-90e3657b6b",
+     "n": 25,
+     "ok": 20,
+     "uses": 5255.68,
+     "complete": false,
+     "cost": 5258.968800000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e8214b5ca4",
+     "n": 16,
+     "ok": 11,
+     "uses": 5280.0,
+     "complete": false,
+     "cost": 5283.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2f92999000",
+     "n": 11,
+     "ok": 6,
+     "uses": 5803.636363636364,
+     "complete": false,
+     "cost": 5806.925163636364,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-ec95d532ce",
+     "n": 47,
+     "ok": 42,
+     "uses": 5862.808510638298,
+     "complete": false,
+     "cost": 5866.097310638298,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2e59d65745",
+     "n": 10,
+     "ok": 5,
+     "uses": 5600.0,
+     "complete": false,
+     "cost": 5603.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "n": 21,
+     "ok": 16,
+     "uses": 6514.285714285715,
+     "complete": false,
+     "cost": 6517.574514285715,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "n": 29,
+     "ok": 24,
+     "uses": 7008.0,
+     "complete": false,
+     "cost": 7008.0104,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9babd0fb6a",
+     "n": 20,
+     "ok": 15,
+     "uses": 7168.0,
+     "complete": false,
+     "cost": 7171.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5072e414a5",
+     "n": 8,
+     "ok": 3,
+     "uses": 6720.0,
+     "complete": false,
+     "cost": 6723.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-329970e5b2",
+     "n": 17,
+     "ok": 12,
+     "uses": 8047.058823529412,
+     "complete": false,
+     "cost": 8050.347623529412,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b323dc8ebf",
+     "n": 40,
+     "ok": 35,
+     "uses": 7912.8,
+     "complete": false,
+     "cost": 7916.0888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-c32890c37f",
+     "n": 26,
+     "ok": 21,
+     "uses": 8315.076923076924,
+     "complete": false,
+     "cost": 8318.365723076924,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-3b781b84d1",
+     "n": 21,
+     "ok": 16,
+     "uses": 8746.666666666666,
+     "complete": false,
+     "cost": 8749.955466666666,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-00b7f642d7",
+     "n": 59,
+     "ok": 54,
+     "uses": 9031.050847457627,
+     "complete": false,
+     "cost": 9034.339647457628,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "n": 41,
+     "ok": 36,
+     "uses": 9171.512195121952,
+     "complete": false,
+     "cost": 9174.800995121952,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-39ff02bdc0",
+     "n": 26,
+     "ok": 21,
+     "uses": 9330.461538461539,
+     "complete": false,
+     "cost": 9333.75033846154,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 41,
+     "ok": 36,
+     "uses": 9698.341463414634,
+     "complete": false,
+     "cost": 9701.630263414634,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ccc3db55f2",
+     "n": 26,
+     "ok": 21,
+     "uses": 10507.076923076924,
+     "complete": false,
+     "cost": 10510.365723076924,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+     "n": 22,
+     "ok": 17,
+     "uses": 11808.0,
+     "complete": false,
+     "cost": 11811.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-f10e47e8e2",
+     "n": 30,
+     "ok": 25,
+     "uses": 10859.733333333334,
+     "complete": false,
+     "cost": 10863.022133333334,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9c0cafc9f7",
+     "n": 16,
+     "ok": 11,
+     "uses": 12400.0,
+     "complete": false,
+     "cost": 12403.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-ad9c59c57c",
+     "n": 26,
+     "ok": 21,
+     "uses": 14222.76923076923,
+     "complete": false,
+     "cost": 14222.77963076923,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 51,
+     "ok": 46,
+     "uses": 14560.627450980392,
+     "complete": false,
+     "cost": 14563.916250980392,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 21,
+     "ok": 16,
+     "uses": 21333.333333333332,
+     "complete": false,
+     "cost": 21333.34373333333,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 531,
+     "uses": 1976.5333333333333,
+     "complete": true,
+     "cost": 1979.8221333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 532,
+     "uses": 2309.3333333333335,
+     "complete": true,
+     "cost": 2312.6221333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "n": 600,
+     "ok": 451,
+     "uses": 1908.48,
+     "complete": true,
+     "cost": 1911.7688,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-4b38a8ebdb",
+     "n": 600,
+     "ok": 391,
+     "uses": 1717.44,
+     "complete": true,
+     "cost": 1720.7288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "n": 600,
+     "ok": 481,
+     "uses": 2484.0,
+     "complete": true,
+     "cost": 2484.0104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-eb3a36ccf4",
+     "n": 600,
+     "ok": 466,
+     "uses": 1677.1733333333334,
+     "complete": true,
+     "cost": 1680.4621333333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9611fd3658",
+     "n": 600,
+     "ok": 508,
+     "uses": 1784.32,
+     "complete": true,
+     "cost": 1787.6088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-cf2e54dad6",
+     "n": 600,
+     "ok": 522,
+     "uses": 1595.6266666666668,
+     "complete": true,
+     "cost": 1598.9154666666668,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 370,
+     "uses": 2101.44,
+     "complete": true,
+     "cost": 2104.7288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-c22ba60955",
+     "n": 600,
+     "ok": 510,
+     "uses": 1813.2266666666667,
+     "complete": true,
+     "cost": 1816.5154666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 526,
+     "uses": 3045.76,
+     "complete": true,
+     "cost": 3049.0488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4fc6036430",
+     "n": 600,
+     "ok": 389,
+     "uses": 1692.8,
+     "complete": true,
+     "cost": 1696.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-886ddc9cf7",
+     "n": 600,
+     "ok": 542,
+     "uses": 5204.8533333333335,
+     "complete": true,
+     "cost": 5208.142133333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+     "n": 600,
+     "ok": 536,
+     "uses": 4508.32,
+     "complete": true,
+     "cost": 4511.6088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-00b7f642d7",
+     "n": 600,
+     "ok": 524,
+     "uses": 9579.733333333334,
+     "complete": true,
+     "cost": 9583.022133333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+     "n": 600,
+     "ok": 360,
+     "uses": 2094.4,
+     "complete": true,
+     "cost": 2097.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 600,
+     "ok": 503,
+     "uses": 3560.0,
+     "complete": true,
+     "cost": 3560.0104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 519,
+     "uses": 2575.786666666667,
+     "complete": true,
+     "cost": 2579.0754666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-12530240f7",
+     "n": 600,
+     "ok": 516,
+     "uses": 15811.2,
+     "complete": true,
+     "cost": 15814.488800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+     "n": 600,
+     "ok": 528,
+     "uses": 5345.92,
+     "complete": true,
+     "cost": 5349.2088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-ec95d532ce",
+     "n": 600,
+     "ok": 545,
+     "uses": 6568.586666666667,
+     "complete": true,
+     "cost": 6571.875466666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+     "n": 600,
+     "ok": 542,
+     "uses": 3757.6,
+     "complete": true,
+     "cost": 3760.8887999999997,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-ae9af282df",
+     "n": 600,
+     "ok": 512,
+     "uses": 4962.88,
+     "complete": true,
+     "cost": 4962.8904,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "n": 600,
+     "ok": 459,
+     "uses": 10286.08,
+     "complete": true,
+     "cost": 10289.3688,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-conv-42f12a4b0b",
+     "n": 600,
+     "ok": 393,
+     "uses": 2748.16,
+     "complete": true,
+     "cost": 2748.1704,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-conv-ad9c59c57c",
+     "n": 600,
+     "ok": 503,
+     "uses": 15066.186666666666,
+     "complete": true,
+     "cost": 15066.197066666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "n": 600,
+     "ok": 507,
+     "uses": 7434.88,
+     "complete": true,
+     "cost": 7434.8904,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 600,
+     "ok": 499,
+     "uses": 3833.6,
+     "complete": true,
+     "cost": 3833.6104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "n": 600,
+     "ok": 508,
+     "uses": 21891.2,
+     "complete": true,
+     "cost": 21891.2104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-329970e5b2",
+     "n": 600,
+     "ok": 406,
+     "uses": 8492.16,
+     "complete": true,
+     "cost": 8495.4488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-39ff02bdc0",
+     "n": 600,
+     "ok": 396,
+     "uses": 10336.16,
+     "complete": true,
+     "cost": 10339.4488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ccc3db55f2",
+     "n": 600,
+     "ok": 525,
+     "uses": 10901.173333333334,
+     "complete": true,
+     "cost": 10904.462133333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 421,
+     "uses": 3395.84,
+     "complete": true,
+     "cost": 3399.1288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 600,
+     "ok": 388,
+     "uses": 4143.68,
+     "complete": true,
+     "cost": 4146.968800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-f10e47e8e2",
+     "n": 600,
+     "ok": 534,
+     "uses": 11208.853333333333,
+     "complete": true,
+     "cost": 11212.142133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-fbd28ee6ce",
+     "n": 600,
+     "ok": 343,
+     "uses": 2777.7066666666665,
+     "complete": true,
+     "cost": 2780.9954666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2e59d65745",
+     "n": 600,
+     "ok": 377,
+     "uses": 6925.12,
+     "complete": true,
+     "cost": 6928.4088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 384,
+     "uses": 2754.7733333333335,
+     "complete": true,
+     "cost": 2758.0621333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "n": 600,
+     "ok": 400,
+     "uses": 4841.333333333333,
+     "complete": true,
+     "cost": 4844.622133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 429,
+     "uses": 2278.9333333333334,
+     "complete": true,
+     "cost": 2282.222133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-665973709a",
+     "n": 600,
+     "ok": 522,
+     "uses": 10688.32,
+     "complete": true,
+     "cost": 10691.6088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-76cf238faf",
+     "n": 600,
+     "ok": 416,
+     "uses": 11386.453333333333,
+     "complete": true,
+     "cost": 11389.742133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 408,
+     "uses": 2269.76,
+     "complete": true,
+     "cost": 2273.0488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 518,
+     "uses": 2777.7066666666665,
+     "complete": true,
+     "cost": 2780.9954666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 530,
+     "uses": 3575.36,
+     "complete": true,
+     "cost": 3578.6488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9babd0fb6a",
+     "n": 600,
+     "ok": 425,
+     "uses": 7964.266666666666,
+     "complete": true,
+     "cost": 7967.555466666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9c0cafc9f7",
+     "n": 600,
+     "ok": 368,
+     "uses": 13877.76,
+     "complete": true,
+     "cost": 13881.0488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "n": 600,
+     "ok": 426,
+     "uses": 3982.6666666666665,
+     "complete": true,
+     "cost": 3985.9554666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 600,
+     "ok": 406,
+     "uses": 3442.5066666666667,
+     "complete": true,
+     "cost": 3445.7954666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 434,
+     "uses": 2836.16,
+     "complete": true,
+     "cost": 2839.4487999999997,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 600,
+     "ok": 395,
+     "uses": 3459.4666666666667,
+     "complete": true,
+     "cost": 3462.7554666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 460,
+     "uses": 2657.92,
+     "complete": true,
+     "cost": 2661.2088,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 477,
+     "uses": 3005.6,
+     "complete": true,
+     "cost": 3008.8887999999997,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2f92999000",
+     "n": 600,
+     "ok": 482,
+     "uses": 6372.96,
+     "complete": true,
+     "cost": 6376.2488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-3b781b84d1",
+     "n": 600,
+     "ok": 386,
+     "uses": 9647.36,
+     "complete": true,
+     "cost": 9650.6488,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 600,
+     "ok": 454,
+     "uses": 3421.44,
+     "complete": true,
+     "cost": 3424.7288,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5072e414a5",
+     "n": 600,
+     "ok": 423,
+     "uses": 7945.28,
+     "complete": true,
+     "cost": 7948.5688,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 600,
+     "ok": 415,
+     "uses": 2273.28,
+     "complete": true,
+     "cost": 2276.5688,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 410,
+     "uses": 2850.4533333333334,
+     "complete": true,
+     "cost": 2853.742133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "n": 600,
+     "ok": 474,
+     "uses": 7218.7733333333335,
+     "complete": true,
+     "cost": 7222.062133333334,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-90e3657b6b",
+     "n": 600,
+     "ok": 407,
+     "uses": 5712.106666666667,
+     "complete": true,
+     "cost": 5715.395466666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-c32890c37f",
+     "n": 600,
+     "ok": 491,
+     "uses": 9025.12,
+     "complete": true,
+     "cost": 9028.408800000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 600,
+     "ok": 491,
+     "uses": 2338.4,
+     "complete": true,
+     "cost": 2341.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 515,
+     "uses": 3309.3866666666668,
+     "complete": true,
+     "cost": 3312.6754666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b323dc8ebf",
+     "n": 600,
+     "ok": 520,
+     "uses": 8820.266666666666,
+     "complete": true,
+     "cost": 8823.555466666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e8214b5ca4",
+     "n": 600,
+     "ok": 538,
+     "uses": 5590.666666666667,
+     "complete": true,
+     "cost": 5593.955466666667,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10-perda10/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+    "n": 600,
+    "ok": 550,
+    "uses": 4497.333333333333,
+    "complete": true,
+    "cost": 4500.622133333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 600,
+     "ok": 533,
+     "uses": 2766.4,
+     "complete": true,
+     "cost": 2769.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 600,
+     "ok": 428,
+     "uses": 2816.0,
+     "complete": true,
+     "cost": 2819.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 600,
+     "ok": 496,
+     "uses": 3002.4,
+     "complete": true,
+     "cost": 3005.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 600,
+     "ok": 427,
+     "uses": 2816.0,
+     "complete": true,
+     "cost": 2819.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 600,
+     "ok": 407,
+     "uses": 2252.8,
+     "complete": true,
+     "cost": 2256.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 600,
+     "ok": 518,
+     "uses": 3028.5333333333333,
+     "complete": true,
+     "cost": 3031.822133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 600,
+     "ok": 414,
+     "uses": 3379.2,
+     "complete": true,
+     "cost": 3382.4887999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 600,
+     "ok": 533,
+     "uses": 2568.8,
+     "complete": true,
+     "cost": 2572.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 600,
+     "ok": 476,
+     "uses": 2335.2,
+     "complete": true,
+     "cost": 2338.4887999999996,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 600,
+     "ok": 466,
+     "uses": 2650.6666666666665,
+     "complete": true,
+     "cost": 2653.9554666666663,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 600,
+     "ok": 526,
+     "uses": 3301.3333333333335,
+     "complete": true,
+     "cost": 3304.6221333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 600,
+     "ok": 424,
+     "uses": 2252.8,
+     "complete": true,
+     "cost": 2256.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 600,
+     "ok": 372,
+     "uses": 2742.4,
+     "complete": true,
+     "cost": 2745.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 600,
+     "ok": 398,
+     "uses": 2252.8,
+     "complete": true,
+     "cost": 2256.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-4c543f20c5",
+     "n": 600,
+     "ok": 534,
+     "uses": 1973.3333333333333,
+     "complete": true,
+     "cost": 1976.6221333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "n": 600,
+     "ok": 503,
+     "uses": 2306.133333333333,
+     "complete": true,
+     "cost": 2309.422133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "n": 600,
+     "ok": 465,
+     "uses": 1893.3333333333333,
+     "complete": true,
+     "cost": 1896.6221333333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-4b38a8ebdb",
+     "n": 600,
+     "ok": 374,
+     "uses": 1689.6,
+     "complete": true,
+     "cost": 1692.8888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "n": 600,
+     "ok": 497,
+     "uses": 2462.4,
+     "complete": true,
+     "cost": 2462.4104,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-eb3a36ccf4",
+     "n": 600,
+     "ok": 480,
+     "uses": 1668.0,
+     "complete": true,
+     "cost": 1671.2888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9611fd3658",
+     "n": 600,
+     "ok": 521,
+     "uses": 1778.4,
+     "complete": true,
+     "cost": 1781.6888000000001,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-cf2e54dad6",
+     "n": 600,
+     "ok": 503,
+     "uses": 1583.4666666666667,
+     "complete": true,
+     "cost": 1586.7554666666667,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-31445f9a94",
+     "n": 600,
+     "ok": 342,
+     "uses": 2056.8,
+     "complete": true,
+     "cost": 2060.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-c22ba60955",
+     "n": 600,
+     "ok": 501,
+     "uses": 1801.0666666666666,
+     "complete": true,
+     "cost": 1804.3554666666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+     "n": 600,
+     "ok": 519,
+     "uses": 3754.4,
+     "complete": true,
+     "cost": 3757.6888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-f10e47e8e2",
+     "n": 600,
+     "ok": 514,
+     "uses": 11190.666666666666,
+     "complete": true,
+     "cost": 11193.955466666666,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 600,
+     "ok": 531,
+     "uses": 3556.8,
+     "complete": true,
+     "cost": 3560.0888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+     "n": 600,
+     "ok": 531,
+     "uses": 5335.2,
+     "complete": true,
+     "cost": 5338.4888,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+     "n": 600,
+     "ok": 550,
+     "uses": 4497.333333333333,
+     "complete": true,
+     "cost": 4500.622133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-886ddc9cf7",
+     "n": 600,
+     "ok": 547,
+     "uses": 5193.333333333333,
+     "complete": true,
+     "cost": 5196.622133333333,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e8214b5ca4",
+     "n": 600,
+     "ok": 541,
+     "uses": 5587.466666666666,
+     "complete": true,
+     "cost": 5590.7554666666665,
+     "full": true
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-ec95d532ce",
+     "n": 600,
+     "ok": 541,
+     "uses": 6555.466666666666,
+     "complete": true,
+     "cost": 6558.7554666666665,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-5/3": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+    "n": 1000,
+    "ok": 992,
+    "uses": 3943.264,
+    "complete": true,
+    "cost": 3946.5528,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3d5da485d3",
+     "n": 13,
+     "ok": 8,
+     "uses": 2116.923076923077,
+     "complete": false,
+     "cost": 2120.211876923077,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-8556e6759e",
+     "n": 21,
+     "ok": 16,
+     "uses": 2102.8571428571427,
+     "complete": false,
+     "cost": 2106.1459428571425,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-50f53895ea",
+     "n": 6,
+     "ok": 1,
+     "uses": 1813.3333333333333,
+     "complete": false,
+     "cost": 1816.6221333333333,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-ce0ef0f5ec",
+     "n": 13,
+     "ok": 8,
+     "uses": 2240.0,
+     "complete": false,
+     "cost": 2243.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2b5eb96f4a",
+     "n": 35,
+     "ok": 30,
+     "uses": 2382.6285714285714,
+     "complete": false,
+     "cost": 2385.917371428571,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "n": 14,
+     "ok": 9,
+     "uses": 2240.0,
+     "complete": false,
+     "cost": 2243.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-fbd28ee6ce",
+     "n": 5,
+     "ok": 0,
+     "uses": 1920.0,
+     "complete": false,
+     "cost": 1923.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-396464b93a",
+     "n": 8,
+     "ok": 3,
+     "uses": 2000.0,
+     "complete": false,
+     "cost": 2003.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-90cff72c85",
+     "n": 49,
+     "ok": 44,
+     "uses": 2518.204081632653,
+     "complete": false,
+     "cost": 2521.492881632653,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-conv-42f12a4b0b",
+     "n": 5,
+     "ok": 0,
+     "uses": 1600.0,
+     "complete": false,
+     "cost": 1600.0104,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-f422cae78b",
+     "n": 187,
+     "ok": 179,
+     "uses": 2800.9411764705883,
+     "complete": false,
+     "cost": 2804.229976470588,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5a6d72bb13",
+     "n": 91,
+     "ok": 86,
+     "uses": 2685.5384615384614,
+     "complete": false,
+     "cost": 2688.8272615384612,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-29912170f1",
+     "n": 89,
+     "ok": 84,
+     "uses": 2868.1348314606744,
+     "complete": false,
+     "cost": 2871.423631460674,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b30b1e5431",
+     "n": 9,
+     "ok": 4,
+     "uses": 2471.1111111111113,
+     "complete": false,
+     "cost": 2474.399911111111,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-44c349b7c3",
+     "n": 10,
+     "ok": 5,
+     "uses": 2768.0,
+     "complete": false,
+     "cost": 2771.2888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-dc8abb080d",
+     "n": 34,
+     "ok": 29,
+     "uses": 3196.235294117647,
+     "complete": false,
+     "cost": 3199.5240941176467,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "n": 143,
+     "ok": 135,
+     "uses": 3325.762237762238,
+     "complete": false,
+     "cost": 3329.0510377622377,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-ea2bba67fe",
+     "n": 76,
+     "ok": 71,
+     "uses": 3299.7894736842104,
+     "complete": false,
+     "cost": 3303.07827368421,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "n": 77,
+     "ok": 72,
+     "uses": 3288.103896103896,
+     "complete": false,
+     "cost": 3291.392696103896,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 798,
+     "ok": 787,
+     "uses": 3552.2406015037595,
+     "complete": false,
+     "cost": 3555.5294015037593,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "n": 22,
+     "ok": 17,
+     "uses": 3902.5454545454545,
+     "complete": false,
+     "cost": 3902.5558545454546,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-60ddfae7a7",
+     "n": 86,
+     "ok": 81,
+     "uses": 3539.3488372093025,
+     "complete": false,
+     "cost": 3542.6376372093023,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "n": 73,
+     "ok": 68,
+     "uses": 3776.876712328767,
+     "complete": false,
+     "cost": 3776.887112328767,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "n": 1000,
+     "ok": 992,
+     "uses": 3943.264,
+     "complete": true,
+     "cost": 3946.5528,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-ec28bbcbec",
+     "n": 68,
+     "ok": 63,
+     "uses": 4088.470588235294,
+     "complete": false,
+     "cost": 4091.759388235294,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-3b70590b68",
+     "n": 434,
+     "ok": 423,
+     "uses": 4518.193548387097,
+     "complete": false,
+     "cost": 4521.482348387097,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "n": 1000,
+     "ok": 996,
+     "uses": 4789.984,
+     "complete": true,
+     "cost": 4793.272800000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-ae9af282df",
+     "n": 661,
+     "ok": 650,
+     "uses": 4940.586989409985,
+     "complete": false,
+     "cost": 4940.597389409985,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-886ddc9cf7",
+     "n": 245,
+     "ok": 237,
+     "uses": 5071.542857142857,
+     "complete": false,
+     "cost": 5074.831657142858,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+     "n": 1000,
+     "ok": 998,
+     "uses": 5343.744,
+     "complete": true,
+     "cost": 5347.0328,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-90e3657b6b",
+     "n": 1000,
+     "ok": 992,
+     "uses": 5644.608,
+     "complete": true,
+     "cost": 5647.8968,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e8214b5ca4",
+     "n": 863,
+     "ok": 852,
+     "uses": 5587.911935110081,
+     "complete": false,
+     "cost": 5591.200735110081,
+     "full": false
+    }
+   ]
+  },
+  "wifi/wifi-5/1": {
+   "best": {
+    "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+    "n": 1000,
+    "ok": 991,
+    "uses": 3939.04,
+    "complete": true,
+    "cost": 3942.3288,
+    "full": false
+   },
+   "rows": [
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-91aa39b2a8",
+     "n": 587,
+     "ok": 576,
+     "uses": 3561.9761499148212,
+     "complete": false,
+     "cost": 3565.264949914821,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-e3cfa700ad",
+     "n": 1000,
+     "ok": 991,
+     "uses": 3939.04,
+     "complete": true,
+     "cost": 3942.3288,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "n": 1000,
+     "ok": 994,
+     "uses": 4785.76,
+     "complete": true,
+     "cost": 4789.0488000000005,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-ae9af282df",
+     "n": 461,
+     "ok": 450,
+     "uses": 5004.07809110629,
+     "complete": false,
+     "cost": 5004.08849110629,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-d5bc51c244",
+     "n": 1000,
+     "ok": 999,
+     "uses": 5339.52,
+     "complete": true,
+     "cost": 5342.808800000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-90e3657b6b",
+     "n": 1000,
+     "ok": 990,
+     "uses": 5627.2,
+     "complete": true,
+     "cost": 5630.4888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-e8214b5ca4",
+     "n": 981,
+     "ok": 970,
+     "uses": 5584.3425076452595,
+     "complete": false,
+     "cost": 5587.63130764526,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-2f92999000",
+     "n": 1000,
+     "ok": 994,
+     "uses": 6362.72,
+     "complete": true,
+     "cost": 6366.0088000000005,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-ec95d532ce",
+     "n": 992,
+     "ok": 981,
+     "uses": 6542.258064516129,
+     "complete": false,
+     "cost": 6545.546864516129,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-2e59d65745",
+     "n": 761,
+     "ok": 750,
+     "uses": 6843.626806833115,
+     "complete": false,
+     "cost": 6846.915606833115,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "n": 1000,
+     "ok": 994,
+     "uses": 7189.6,
+     "complete": true,
+     "cost": 7192.888800000001,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "n": 1000,
+     "ok": 997,
+     "uses": 7400.16,
+     "complete": true,
+     "cost": 7400.1704,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-9babd0fb6a",
+     "n": 1000,
+     "ok": 1000,
+     "uses": 7878.08,
+     "complete": true,
+     "cost": 7881.3688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-polar5g-5072e414a5",
+     "n": 1000,
+     "ok": 1000,
+     "uses": 7878.08,
+     "complete": true,
+     "cost": 7881.3688,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-conv-329970e5b2",
+     "n": 1000,
+     "ok": 1000,
+     "uses": 8440.8,
+     "complete": true,
+     "cost": 8444.0888,
+     "full": false
+    },
+    {
+     "profile": "structured-cbor_zstd_dict-rs-b323dc8ebf",
+     "n": 1000,
+     "ok": 997,
+     "uses": 8742.88,
+     "complete": true,
+     "cost": 8746.1688,
+     "full": false
+    }
+   ]
+  }
+ }
+}

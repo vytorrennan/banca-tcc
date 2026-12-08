@@ -1,0 +1,8392 @@
+{
+ "costs": [
+  [
+   "semlink-v1-r1-m1",
+   {
+    "sensor": 492.95,
+    "watch": 389.55,
+    "wifi": 774.1935483870968
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r1-m8",
+   {
+    "sensor": 125.475,
+    "watch": 100.6,
+    "wifi": 343.2258064516129
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r2-m1",
+   {
+    "sensor": 982.35,
+    "watch": 775.35,
+    "wifi": 1375.483870967742
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r2-m6",
+   {
+    "sensor": 330.825,
+    "watch": 261.75,
+    "wifi": 603.8709677419355
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r3-m1",
+   {
+    "sensor": 1471.975,
+    "watch": 1162.1,
+    "wifi": 1987.0967741935483
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r4-m1",
+   {
+    "sensor": 1962.075,
+    "watch": 1547.125,
+    "wifi": 2670.967741935484
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r4-m2",
+   {
+    "sensor": 1962.275,
+    "watch": 1549.075,
+    "wifi": 2670.967741935484
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r5-m1",
+   {
+    "sensor": 2451.875,
+    "watch": 1933.95,
+    "wifi": 3282.5806451612902
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r5-m2",
+   {
+    "sensor": 2452.075,
+    "watch": 1935.9,
+    "wifi": 3282.5806451612902
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r8-m1",
+   {
+    "sensor": 3921.225,
+    "watch": 3091.475,
+    "wifi": 5150.967741935484
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r8-m2",
+   {
+    "sensor": 3921.625,
+    "watch": 3095.375,
+    "wifi": 5150.967741935484
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r10-m1",
+   {
+    "sensor": 4900.975,
+    "watch": 3864.15,
+    "wifi": 6433.548387096775
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r12-m1",
+   {
+    "sensor": 5879.9,
+    "watch": 4635.925,
+    "wifi": 7628.387096774193
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r16-m8",
+   {
+    "sensor": 1964.025,
+    "watch": 1566.725,
+    "wifi": 2670.967741935484
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r24-m1",
+   {
+    "sensor": 11757.675,
+    "watch": 9269.05,
+    "wifi": 15148.387096774193
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r32-m1",
+   {
+    "sensor": 15676.825,
+    "watch": 12358.0,
+    "wifi": 20152.25806451613
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r48-m1",
+   {
+    "sensor": 23513.25,
+    "watch": 18535.125,
+    "wifi": 30162.58064516129
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r48-m2",
+   {
+    "sensor": 23515.75,
+    "watch": 18559.5,
+    "wifi": 30185.8064516129
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r64-m1",
+   {
+    "sensor": 31351.1,
+    "watch": 24713.4,
+    "wifi": 40123.87096774193
+   },
+   130.1048
+  ],
+  [
+   "semlink-v1-r64-m2",
+   {
+    "sensor": 31354.425,
+    "watch": 24745.9,
+    "wifi": 40123.87096774193
+   },
+   130.1048
+  ]
+ ],
+ "cells": {
+  "sensor/iot-5/1": {
+   "best": {
+    "profile": "semlink-v1-r64-m1",
+    "n": 600,
+    "ok": 542,
+    "uses": 31121.656666666666,
+    "complete": true,
+    "cost": 31251.761466666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 126.0,
+     "complete": false,
+     "cost": 256.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 332.0,
+     "complete": false,
+     "cost": 462.1048,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 501.1666666666667,
+     "complete": false,
+     "cost": 631.2714666666667,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 998.8333333333334,
+     "complete": false,
+     "cost": 1128.9381333333333,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 16,
+     "ok": 5,
+     "uses": 1501.375,
+     "complete": false,
+     "cost": 1631.4798,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 21,
+     "ok": 10,
+     "uses": 1983.5238095238096,
+     "complete": false,
+     "cost": 2113.6286095238097,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 20,
+     "ok": 9,
+     "uses": 1989.4,
+     "complete": false,
+     "cost": 2119.5048,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 16,
+     "ok": 5,
+     "uses": 2002.75,
+     "complete": false,
+     "cost": 2132.8548,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 2491.1428571428573,
+     "complete": false,
+     "cost": 2621.2476571428574,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 32,
+     "ok": 21,
+     "uses": 2490.3125,
+     "complete": false,
+     "cost": 2620.4173,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 29,
+     "ok": 18,
+     "uses": 4011.5862068965516,
+     "complete": false,
+     "cost": 4141.691006896552,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 28,
+     "ok": 17,
+     "uses": 4012.214285714286,
+     "complete": false,
+     "cost": 4142.319085714285,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 48,
+     "ok": 37,
+     "uses": 4908.666666666667,
+     "complete": false,
+     "cost": 5038.771466666667,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 49,
+     "ok": 38,
+     "uses": 5897.510204081633,
+     "complete": false,
+     "cost": 6027.615004081633,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 89,
+     "ok": 78,
+     "uses": 11738.292134831461,
+     "complete": false,
+     "cost": 11868.39693483146,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 89,
+     "ok": 78,
+     "uses": 15650.966292134832,
+     "complete": false,
+     "cost": 15781.07109213483,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 106,
+     "ok": 95,
+     "uses": 23327.0,
+     "complete": false,
+     "cost": 23457.1048,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 100,
+     "ok": 89,
+     "uses": 23539.0,
+     "complete": false,
+     "cost": 23669.1048,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 30846.8,
+     "complete": false,
+     "cost": 30976.9048,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 30851.44347826087,
+     "complete": false,
+     "cost": 30981.54827826087,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 542,
+     "uses": 31121.656666666666,
+     "complete": true,
+     "cost": 31251.761466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 544,
+     "uses": 31125.0,
+     "complete": true,
+     "cost": 31255.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 532,
+     "uses": 23341.166666666668,
+     "complete": true,
+     "cost": 23471.27146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 529,
+     "uses": 23343.666666666668,
+     "complete": true,
+     "cost": 23473.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 493,
+     "uses": 11671.633333333333,
+     "complete": true,
+     "cost": 11801.738133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 519,
+     "uses": 15562.086666666666,
+     "complete": true,
+     "cost": 15692.191466666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 446,
+     "uses": 5836.893333333333,
+     "complete": true,
+     "cost": 5966.9981333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 424,
+     "uses": 4865.15,
+     "complete": true,
+     "cost": 4995.2548,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 338,
+     "uses": 2433.9866666666667,
+     "complete": true,
+     "cost": 2564.0914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 344,
+     "uses": 2434.1866666666665,
+     "complete": true,
+     "cost": 2564.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 391,
+     "uses": 3892.51,
+     "complete": true,
+     "cost": 4022.6148000000003,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 376,
+     "uses": 3892.91,
+     "complete": true,
+     "cost": 4023.0148,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 65,
+     "uses": 489.2966666666667,
+     "complete": true,
+     "cost": 619.4014666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 124.60666666666667,
+     "complete": true,
+     "cost": 254.7114666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 151,
+     "uses": 1950.1866666666667,
+     "complete": true,
+     "cost": 2080.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 209,
+     "uses": 975.1666666666666,
+     "complete": true,
+     "cost": 1105.2714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 328.3566666666667,
+     "complete": true,
+     "cost": 458.4614666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 248,
+     "uses": 1461.24,
+     "complete": true,
+     "cost": 1591.3448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 325,
+     "uses": 1947.7,
+     "complete": true,
+     "cost": 2077.8048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 306,
+     "uses": 1947.9,
+     "complete": true,
+     "cost": 2078.0048,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10-perda10/1": {
+   "best": {
+    "profile": "semlink-v1-r48-m2",
+    "n": 600,
+    "ok": 506,
+    "uses": 23343.666666666668,
+    "complete": true,
+    "cost": 23473.77146666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 126.0,
+     "complete": false,
+     "cost": 256.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 332.0,
+     "complete": false,
+     "cost": 462.1048,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 500.93333333333334,
+     "complete": false,
+     "cost": 631.0381333333333,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 33,
+     "ok": 22,
+     "uses": 997.7575757575758,
+     "complete": false,
+     "cost": 1127.8623757575758,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 45,
+     "ok": 34,
+     "uses": 1483.2888888888888,
+     "complete": false,
+     "cost": 1613.3936888888888,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 29,
+     "ok": 18,
+     "uses": 2007.1724137931035,
+     "complete": false,
+     "cost": 2137.2772137931033,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 34,
+     "ok": 23,
+     "uses": 1997.3529411764705,
+     "complete": false,
+     "cost": 2127.4577411764703,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 19,
+     "ok": 8,
+     "uses": 1997.4736842105262,
+     "complete": false,
+     "cost": 2127.5784842105263,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 53,
+     "ok": 42,
+     "uses": 2435.396226415094,
+     "complete": false,
+     "cost": 2565.501026415094,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 44,
+     "ok": 33,
+     "uses": 2474.0454545454545,
+     "complete": false,
+     "cost": 2604.1502545454546,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 52,
+     "ok": 41,
+     "uses": 3925.6153846153848,
+     "complete": false,
+     "cost": 4055.720184615385,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 36,
+     "ok": 25,
+     "uses": 3944.777777777778,
+     "complete": false,
+     "cost": 4074.882577777778,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 79,
+     "ok": 68,
+     "uses": 4892.303797468355,
+     "complete": false,
+     "cost": 5022.408597468355,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 53,
+     "ok": 42,
+     "uses": 5840.33962264151,
+     "complete": false,
+     "cost": 5970.44442264151,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 62,
+     "ok": 51,
+     "uses": 11780.290322580646,
+     "complete": false,
+     "cost": 11910.395122580645,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 64,
+     "ok": 53,
+     "uses": 15732.84375,
+     "complete": false,
+     "cost": 15862.94855,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 61,
+     "ok": 50,
+     "uses": 23524.950819672133,
+     "complete": false,
+     "cost": 23655.055619672134,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 106,
+     "ok": 95,
+     "uses": 23330.30188679245,
+     "complete": false,
+     "cost": 23460.406686792452,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 53,
+     "ok": 42,
+     "uses": 31139.924528301886,
+     "complete": false,
+     "cost": 31270.029328301887,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 100,
+     "ok": 89,
+     "uses": 31385.4,
+     "complete": false,
+     "cost": 31515.504800000002,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 506,
+     "uses": 23343.666666666668,
+     "complete": true,
+     "cost": 23473.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 503,
+     "uses": 31125.0,
+     "complete": true,
+     "cost": 31255.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 480,
+     "uses": 4865.15,
+     "complete": true,
+     "cost": 4995.2548,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 484,
+     "uses": 15562.086666666666,
+     "complete": true,
+     "cost": 15692.191466666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 481,
+     "uses": 11671.633333333333,
+     "complete": true,
+     "cost": 11801.738133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 485,
+     "uses": 23341.166666666668,
+     "complete": true,
+     "cost": 23471.27146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 424,
+     "uses": 2433.9866666666667,
+     "complete": true,
+     "cost": 2564.0914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 479,
+     "uses": 5836.893333333333,
+     "complete": true,
+     "cost": 5966.9981333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 497,
+     "uses": 31121.656666666666,
+     "complete": true,
+     "cost": 31251.761466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 443,
+     "uses": 3892.51,
+     "complete": true,
+     "cost": 4022.6148000000003,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 403,
+     "uses": 1461.24,
+     "complete": true,
+     "cost": 1591.3448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 412,
+     "uses": 2434.1866666666665,
+     "complete": true,
+     "cost": 2564.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 242,
+     "uses": 489.2966666666667,
+     "complete": true,
+     "cost": 619.4014666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 124.60666666666667,
+     "complete": true,
+     "cost": 254.7114666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 289,
+     "uses": 1950.1866666666667,
+     "complete": true,
+     "cost": 2080.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 349,
+     "uses": 975.1666666666666,
+     "complete": true,
+     "cost": 1105.2714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 2,
+     "uses": 328.3566666666667,
+     "complete": true,
+     "cost": 458.4614666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 407,
+     "uses": 1947.7,
+     "complete": true,
+     "cost": 2077.8048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 413,
+     "uses": 1947.9,
+     "complete": true,
+     "cost": 2078.0048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 452,
+     "uses": 3892.91,
+     "complete": true,
+     "cost": 4023.0148,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10/1": {
+   "best": {
+    "profile": "semlink-v1-r48-m2",
+    "n": 600,
+    "ok": 547,
+    "uses": 23343.666666666668,
+    "complete": true,
+    "cost": 23473.77146666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 126.0,
+     "complete": false,
+     "cost": 256.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 332.0,
+     "complete": false,
+     "cost": 462.1048,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 21,
+     "ok": 10,
+     "uses": 498.2857142857143,
+     "complete": false,
+     "cost": 628.3905142857143,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 39,
+     "ok": 28,
+     "uses": 990.5128205128206,
+     "complete": false,
+     "cost": 1120.6176205128206,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 41,
+     "ok": 30,
+     "uses": 1483.9024390243903,
+     "complete": false,
+     "cost": 1614.0072390243904,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 48,
+     "ok": 37,
+     "uses": 1965.2083333333333,
+     "complete": false,
+     "cost": 2095.313133333333,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 1958.5882352941176,
+     "complete": false,
+     "cost": 2088.6930352941176,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 25,
+     "ok": 14,
+     "uses": 2009.44,
+     "complete": false,
+     "cost": 2139.5448,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 53,
+     "ok": 42,
+     "uses": 2435.396226415094,
+     "complete": false,
+     "cost": 2565.501026415094,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 53,
+     "ok": 42,
+     "uses": 2435.698113207547,
+     "complete": false,
+     "cost": 2565.802913207547,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 89,
+     "ok": 78,
+     "uses": 3914.7640449438204,
+     "complete": false,
+     "cost": 4044.8688449438205,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 72,
+     "ok": 61,
+     "uses": 3920.027777777778,
+     "complete": false,
+     "cost": 4050.132577777778,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 85,
+     "ok": 74,
+     "uses": 4931.458823529411,
+     "complete": false,
+     "cost": 5061.563623529411,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 73,
+     "ok": 62,
+     "uses": 5883.260273972603,
+     "complete": false,
+     "cost": 6013.365073972603,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 102,
+     "ok": 91,
+     "uses": 11713.823529411764,
+     "complete": false,
+     "cost": 11843.928329411763,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 15479.578947368422,
+     "complete": false,
+     "cost": 15609.68374736842,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 23135.043478260868,
+     "complete": false,
+     "cost": 23265.14827826087,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 23138.521739130436,
+     "complete": false,
+     "cost": 23268.626539130437,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 30846.8,
+     "complete": false,
+     "cost": 30976.9048,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 30851.44347826087,
+     "complete": false,
+     "cost": 30981.54827826087,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 543,
+     "uses": 23341.166666666668,
+     "complete": true,
+     "cost": 23471.27146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 547,
+     "uses": 23343.666666666668,
+     "complete": true,
+     "cost": 23473.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 547,
+     "uses": 31121.656666666666,
+     "complete": true,
+     "cost": 31251.761466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 546,
+     "uses": 31125.0,
+     "complete": true,
+     "cost": 31255.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 543,
+     "uses": 15562.086666666666,
+     "complete": true,
+     "cost": 15692.191466666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 534,
+     "uses": 11671.633333333333,
+     "complete": true,
+     "cost": 11801.738133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 496,
+     "uses": 3892.51,
+     "complete": true,
+     "cost": 4022.6148000000003,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 503,
+     "uses": 4865.15,
+     "complete": true,
+     "cost": 4995.2548,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 500,
+     "uses": 5836.893333333333,
+     "complete": true,
+     "cost": 5966.9981333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 503,
+     "uses": 3892.91,
+     "complete": true,
+     "cost": 4023.0148,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 464,
+     "uses": 2433.9866666666667,
+     "complete": true,
+     "cost": 2564.0914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 483,
+     "uses": 2434.1866666666665,
+     "complete": true,
+     "cost": 2564.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 301,
+     "uses": 489.2966666666667,
+     "complete": true,
+     "cost": 619.4014666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 124.60666666666667,
+     "complete": true,
+     "cost": 254.7114666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 330,
+     "uses": 1950.1866666666667,
+     "complete": true,
+     "cost": 2080.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 400,
+     "uses": 975.1666666666666,
+     "complete": true,
+     "cost": 1105.2714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 4,
+     "uses": 328.3566666666667,
+     "complete": true,
+     "cost": 458.4614666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 433,
+     "uses": 1461.24,
+     "complete": true,
+     "cost": 1591.3448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 450,
+     "uses": 1947.7,
+     "complete": true,
+     "cost": 2077.8048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 471,
+     "uses": 1947.9,
+     "complete": true,
+     "cost": 2078.0048,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-5/3": {
+   "best": {
+    "profile": "semlink-v1-r32-m1",
+    "n": 600,
+    "ok": 546,
+    "uses": 18712.976666666666,
+    "complete": true,
+    "cost": 18843.081466666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 954.0,
+     "complete": false,
+     "cost": 1084.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 1572.0,
+     "complete": false,
+     "cost": 1702.1048,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 13,
+     "ok": 2,
+     "uses": 1919.5384615384614,
+     "complete": false,
+     "cost": 2049.6432615384615,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 16,
+     "ok": 5,
+     "uses": 2996.5,
+     "complete": false,
+     "cost": 3126.6048,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 19,
+     "ok": 8,
+     "uses": 3515.7894736842104,
+     "complete": false,
+     "cost": 3645.8942736842105,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 30,
+     "ok": 19,
+     "uses": 4021.8,
+     "complete": false,
+     "cost": 4151.9048,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 29,
+     "ok": 18,
+     "uses": 4028.0689655172414,
+     "complete": false,
+     "cost": 4158.173765517241,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 15,
+     "ok": 4,
+     "uses": 5934.8,
+     "complete": false,
+     "cost": 6064.9048,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 39,
+     "ok": 28,
+     "uses": 4275.538461538462,
+     "complete": false,
+     "cost": 4405.643261538462,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 36,
+     "ok": 25,
+     "uses": 4644.777777777777,
+     "complete": false,
+     "cost": 4774.882577777777,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 47,
+     "ok": 36,
+     "uses": 6359.404255319149,
+     "complete": false,
+     "cost": 6489.509055319149,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 32,
+     "ok": 21,
+     "uses": 7618.125,
+     "complete": false,
+     "cost": 7748.2298,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 65,
+     "ok": 54,
+     "uses": 8053.753846153846,
+     "complete": false,
+     "cost": 8183.858646153846,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 89,
+     "ok": 78,
+     "uses": 8065.101123595506,
+     "complete": false,
+     "cost": 8195.205923595506,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 103,
+     "ok": 92,
+     "uses": 15471.359223300971,
+     "complete": false,
+     "cost": 15601.46402330097,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 18614.736842105263,
+     "complete": false,
+     "cost": 18744.841642105264,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 26828.347826086956,
+     "complete": false,
+     "cost": 26958.452626086957,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 26392.8,
+     "complete": false,
+     "cost": 26522.9048,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 34279.63478260869,
+     "complete": false,
+     "cost": 34409.739582608694,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 34550.31304347826,
+     "complete": false,
+     "cost": 34680.41784347826,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 26524.683333333334,
+     "complete": true,
+     "cost": 26654.788133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 26508.933333333334,
+     "complete": true,
+     "cost": 26639.038133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 34685.64666666667,
+     "complete": true,
+     "cost": 34815.75146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 34746.98,
+     "complete": true,
+     "cost": 34877.084800000004,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 546,
+     "uses": 18712.976666666666,
+     "complete": true,
+     "cost": 18843.081466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 542,
+     "uses": 14728.35,
+     "complete": true,
+     "cost": 14858.4548,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 503,
+     "uses": 8394.99,
+     "complete": true,
+     "cost": 8525.094799999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 490,
+     "uses": 7480.48,
+     "complete": true,
+     "cost": 7610.5848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 458,
+     "uses": 6347.663333333333,
+     "complete": true,
+     "cost": 6477.768133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 411,
+     "uses": 4421.1866666666665,
+     "complete": true,
+     "cost": 4551.291466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 394,
+     "uses": 4597.516666666666,
+     "complete": true,
+     "cost": 4727.6214666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 452,
+     "uses": 6422.626666666667,
+     "complete": true,
+     "cost": 6552.731466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 118,
+     "uses": 1842.3733333333332,
+     "complete": true,
+     "cost": 1972.4781333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 949.82,
+     "complete": true,
+     "cost": 1079.9248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 184,
+     "uses": 5292.98,
+     "complete": true,
+     "cost": 5423.0848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 237,
+     "uses": 2694.94,
+     "complete": true,
+     "cost": 2825.0448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 1559.2566666666667,
+     "complete": true,
+     "cost": 1689.3614666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 320,
+     "uses": 3273.72,
+     "complete": true,
+     "cost": 3403.8248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 341,
+     "uses": 4128.56,
+     "complete": true,
+     "cost": 4258.6648000000005,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 374,
+     "uses": 3906.83,
+     "complete": true,
+     "cost": 4036.9348,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-20/1": {
+   "best": {
+    "profile": "semlink-v1-r12-m1",
+    "n": 600,
+    "ok": 548,
+    "uses": 5836.893333333333,
+    "complete": true,
+    "cost": 5966.9981333333335,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 126.0,
+     "complete": false,
+     "cost": 256.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 22,
+     "ok": 11,
+     "uses": 336.1818181818182,
+     "complete": false,
+     "cost": 466.2866181818182,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 89,
+     "ok": 78,
+     "uses": 492.1123595505618,
+     "complete": false,
+     "cost": 622.2171595505617,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 100,
+     "ok": 89,
+     "uses": 983.36,
+     "complete": false,
+     "cost": 1113.4648,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 103,
+     "ok": 92,
+     "uses": 1460.6601941747572,
+     "complete": false,
+     "cost": 1590.7649941747572,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 1930.504347826087,
+     "complete": false,
+     "cost": 2060.609147826087,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 103,
+     "ok": 92,
+     "uses": 1947.0679611650485,
+     "complete": false,
+     "cost": 2077.1727611650485,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 61,
+     "ok": 50,
+     "uses": 1965.639344262295,
+     "complete": false,
+     "cost": 2095.744144262295,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 2421.0526315789475,
+     "complete": false,
+     "cost": 2551.1574315789476,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 100,
+     "ok": 89,
+     "uses": 2454.5,
+     "complete": false,
+     "cost": 2584.6048,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 3858.208695652174,
+     "complete": false,
+     "cost": 3988.313495652174,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 103,
+     "ok": 92,
+     "uses": 3891.359223300971,
+     "complete": false,
+     "cost": 4021.464023300971,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 103,
+     "ok": 92,
+     "uses": 4862.9126213592235,
+     "complete": false,
+     "cost": 4993.017421359224,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 5785.391304347826,
+     "complete": false,
+     "cost": 5915.496104347826,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 11568.591304347827,
+     "complete": false,
+     "cost": 11698.696104347826,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 15424.713043478261,
+     "complete": false,
+     "cost": 15554.81784347826,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 23135.043478260868,
+     "complete": false,
+     "cost": 23265.14827826087,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 23138.521739130436,
+     "complete": false,
+     "cost": 23268.626539130437,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 30846.8,
+     "complete": false,
+     "cost": 30976.9048,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 30851.44347826087,
+     "complete": false,
+     "cost": 30981.54827826087,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 537,
+     "uses": 1947.7,
+     "complete": true,
+     "cost": 2077.8048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 544,
+     "uses": 3892.51,
+     "complete": true,
+     "cost": 4022.6148000000003,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 5836.893333333333,
+     "complete": true,
+     "cost": 5966.9981333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 11671.633333333333,
+     "complete": true,
+     "cost": 11801.738133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 15562.086666666666,
+     "complete": true,
+     "cost": 15692.191466666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 23341.166666666668,
+     "complete": true,
+     "cost": 23471.27146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 23343.666666666668,
+     "complete": true,
+     "cost": 23473.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 31121.656666666666,
+     "complete": true,
+     "cost": 31251.761466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 31125.0,
+     "complete": true,
+     "cost": 31255.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 542,
+     "uses": 2433.9866666666667,
+     "complete": true,
+     "cost": 2564.0914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 540,
+     "uses": 1461.24,
+     "complete": true,
+     "cost": 1591.3448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 535,
+     "uses": 1947.9,
+     "complete": true,
+     "cost": 2078.0048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 523,
+     "uses": 489.2966666666667,
+     "complete": true,
+     "cost": 619.4014666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 7,
+     "uses": 124.60666666666667,
+     "complete": true,
+     "cost": 254.7114666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 542,
+     "uses": 4865.15,
+     "complete": true,
+     "cost": 4995.2548,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 508,
+     "uses": 1950.1866666666667,
+     "complete": true,
+     "cost": 2080.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 531,
+     "uses": 975.1666666666666,
+     "complete": true,
+     "cost": 1105.2714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 307,
+     "uses": 328.3566666666667,
+     "complete": true,
+     "cost": 458.4614666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 540,
+     "uses": 2434.1866666666665,
+     "complete": true,
+     "cost": 2564.2914666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 542,
+     "uses": 3892.91,
+     "complete": true,
+     "cost": 4023.0148,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10-perda10/3": {
+   "best": {
+    "profile": "semlink-v1-r24-m1",
+    "n": 600,
+    "ok": 546,
+    "uses": 14495.533333333333,
+    "complete": true,
+    "cost": 14625.638133333332,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 954.0,
+     "complete": false,
+     "cost": 1084.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 1572.0,
+     "complete": false,
+     "cost": 1702.1048,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 1360.6153846153845,
+     "complete": false,
+     "cost": 1490.7201846153846,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 17,
+     "ok": 6,
+     "uses": 2953.0588235294117,
+     "complete": false,
+     "cost": 3083.163623529412,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 71,
+     "ok": 60,
+     "uses": 2459.8028169014083,
+     "complete": false,
+     "cost": 2589.9076169014083,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 74,
+     "ok": 63,
+     "uses": 3080.6216216216217,
+     "complete": false,
+     "cost": 3210.7264216216217,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 74,
+     "ok": 63,
+     "uses": 3145.675675675676,
+     "complete": false,
+     "cost": 3275.780475675676,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 34,
+     "ok": 23,
+     "uses": 3822.1176470588234,
+     "complete": false,
+     "cost": 3952.2224470588235,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 84,
+     "ok": 73,
+     "uses": 4147.880952380952,
+     "complete": false,
+     "cost": 4277.985752380952,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 58,
+     "ok": 47,
+     "uses": 3732.5862068965516,
+     "complete": false,
+     "cost": 3862.6910068965517,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 103,
+     "ok": 92,
+     "uses": 5418.077669902913,
+     "complete": false,
+     "cost": 5548.182469902913,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 87,
+     "ok": 76,
+     "uses": 5282.275862068966,
+     "complete": false,
+     "cost": 5412.380662068966,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 6452.1578947368425,
+     "complete": false,
+     "cost": 6582.262694736843,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 7283.228070175439,
+     "complete": false,
+     "cost": 7413.332870175439,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 14573.617391304348,
+     "complete": false,
+     "cost": 14703.722191304347,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 20623.754385964912,
+     "complete": false,
+     "cost": 20753.859185964913,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 27410.8,
+     "complete": false,
+     "cost": 27540.9048,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 28510.539130434783,
+     "complete": false,
+     "cost": 28640.643930434784,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 36663.06086956522,
+     "complete": false,
+     "cost": 36793.16566956522,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 38116.678260869565,
+     "complete": false,
+     "cost": 38246.783060869566,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 546,
+     "uses": 14495.533333333333,
+     "complete": true,
+     "cost": 14625.638133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 546,
+     "uses": 28217.596666666668,
+     "complete": true,
+     "cost": 28347.70146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 28683.82,
+     "complete": true,
+     "cost": 28813.9248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 36916.736666666664,
+     "complete": true,
+     "cost": 37046.841466666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 547,
+     "uses": 37965.13333333333,
+     "complete": true,
+     "cost": 38095.23813333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 535,
+     "uses": 6566.233333333334,
+     "complete": true,
+     "cost": 6696.338133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 543,
+     "uses": 7583.483333333334,
+     "complete": true,
+     "cost": 7713.588133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 547,
+     "uses": 19270.333333333332,
+     "complete": true,
+     "cost": 19400.438133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 518,
+     "uses": 5605.04,
+     "complete": true,
+     "cost": 5735.1448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 526,
+     "uses": 5454.873333333333,
+     "complete": true,
+     "cost": 5584.978133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 498,
+     "uses": 3811.443333333333,
+     "complete": true,
+     "cost": 3941.548133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 489,
+     "uses": 3146.866666666667,
+     "complete": true,
+     "cost": 3276.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 332,
+     "uses": 1365.8266666666666,
+     "complete": true,
+     "cost": 1495.9314666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 949.82,
+     "complete": true,
+     "cost": 1079.9248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 367,
+     "uses": 4064.5333333333333,
+     "complete": true,
+     "cost": 4194.638133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 424,
+     "uses": 1952.0833333333333,
+     "complete": true,
+     "cost": 2082.188133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 7,
+     "uses": 1551.1633333333334,
+     "complete": true,
+     "cost": 1681.2681333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 458,
+     "uses": 2580.7066666666665,
+     "complete": true,
+     "cost": 2710.8114666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 489,
+     "uses": 3157.8133333333335,
+     "complete": true,
+     "cost": 3287.9181333333336,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 492,
+     "uses": 3800.7233333333334,
+     "complete": true,
+     "cost": 3930.8281333333334,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-10/3": {
+   "best": {
+    "profile": "semlink-v1-r24-m1",
+    "n": 600,
+    "ok": 548,
+    "uses": 13277.753333333334,
+    "complete": true,
+    "cost": 13407.858133333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 954.0,
+     "complete": false,
+     "cost": 1084.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 1572.0,
+     "complete": false,
+     "cost": 1702.1048,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 32,
+     "ok": 21,
+     "uses": 1237.1875,
+     "complete": false,
+     "cost": 1367.2923,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 47,
+     "ok": 36,
+     "uses": 1737.531914893617,
+     "complete": false,
+     "cost": 1867.6367148936172,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 63,
+     "ok": 52,
+     "uses": 2275.2698412698414,
+     "complete": false,
+     "cost": 2405.3746412698415,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 57,
+     "ok": 46,
+     "uses": 3063.5789473684213,
+     "complete": false,
+     "cost": 3193.6837473684213,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 60,
+     "ok": 49,
+     "uses": 2894.9,
+     "complete": false,
+     "cost": 3025.0048,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 35,
+     "ok": 24,
+     "uses": 3730.285714285714,
+     "complete": false,
+     "cost": 3860.3905142857143,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 47,
+     "ok": 36,
+     "uses": 4050.0851063829787,
+     "complete": false,
+     "cost": 4180.189906382979,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 87,
+     "ok": 76,
+     "uses": 3302.0919540229884,
+     "complete": false,
+     "cost": 3432.1967540229884,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 91,
+     "ok": 80,
+     "uses": 5137.824175824176,
+     "complete": false,
+     "cost": 5267.928975824176,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 103,
+     "ok": 92,
+     "uses": 4846.135922330097,
+     "complete": false,
+     "cost": 4976.240722330097,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 100,
+     "ok": 89,
+     "uses": 6218.26,
+     "complete": false,
+     "cost": 6348.3648,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 7036.877192982456,
+     "complete": false,
+     "cost": 7166.981992982456,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 13096.08695652174,
+     "complete": false,
+     "cost": 13226.191756521739,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 17254.069565217393,
+     "complete": false,
+     "cost": 17384.174365217394,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 25766.0,
+     "complete": false,
+     "cost": 25896.1048,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 25993.77391304348,
+     "complete": false,
+     "cost": 26123.87871304348,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 34279.63478260869,
+     "complete": false,
+     "cost": 34409.739582608694,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 34288.90434782609,
+     "complete": false,
+     "cost": 34419.00914782609,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 13277.753333333334,
+     "complete": true,
+     "cost": 13407.858133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 17386.753333333334,
+     "complete": true,
+     "cost": 17516.858133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 25825.853333333333,
+     "complete": true,
+     "cost": 25955.958133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 25917.666666666668,
+     "complete": true,
+     "cost": 26047.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 34360.14333333333,
+     "complete": true,
+     "cost": 34490.248133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 34367.04666666667,
+     "complete": true,
+     "cost": 34497.15146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 541,
+     "uses": 7124.503333333333,
+     "complete": true,
+     "cost": 7254.608133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 526,
+     "uses": 5065.663333333333,
+     "complete": true,
+     "cost": 5195.768133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 533,
+     "uses": 6266.683333333333,
+     "complete": true,
+     "cost": 6396.7881333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 525,
+     "uses": 5146.703333333333,
+     "complete": true,
+     "cost": 5276.808133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 499,
+     "uses": 3474.6,
+     "complete": true,
+     "cost": 3604.7048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 477,
+     "uses": 2342.346666666667,
+     "complete": true,
+     "cost": 2472.451466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 331,
+     "uses": 1316.75,
+     "complete": true,
+     "cost": 1446.8548,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 949.82,
+     "complete": true,
+     "cost": 1079.9248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 354,
+     "uses": 4009.4333333333334,
+     "complete": true,
+     "cost": 4139.5381333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 414,
+     "uses": 1929.8066666666666,
+     "complete": true,
+     "cost": 2059.9114666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 8,
+     "uses": 1548.3733333333332,
+     "complete": true,
+     "cost": 1678.4781333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 484,
+     "uses": 2946.8166666666666,
+     "complete": true,
+     "cost": 3076.9214666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 487,
+     "uses": 2964.2633333333333,
+     "complete": true,
+     "cost": 3094.3681333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 494,
+     "uses": 3547.1966666666667,
+     "complete": true,
+     "cost": 3677.301466666667,
+     "full": true
+    }
+   ]
+  },
+  "sensor/iot-20/3": {
+   "best": {
+    "profile": "semlink-v1-r4-m2",
+    "n": 600,
+    "ok": 547,
+    "uses": 2398.383333333333,
+    "complete": true,
+    "cost": 2528.4881333333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 954.0,
+     "complete": false,
+     "cost": 1084.1048,
+     "plan_cost": 255.5798
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 27,
+     "ok": 16,
+     "uses": 1042.5185185185185,
+     "complete": false,
+     "cost": 1172.6233185185185,
+     "plan_cost": 460.9298
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 102,
+     "ok": 91,
+     "uses": 791.6078431372549,
+     "complete": false,
+     "cost": 921.7126431372549,
+     "plan_cost": 623.0548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 108,
+     "ok": 97,
+     "uses": 1355.3333333333333,
+     "complete": false,
+     "cost": 1485.4381333333333,
+     "plan_cost": 1112.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 114,
+     "ok": 103,
+     "uses": 1848.8947368421052,
+     "complete": false,
+     "cost": 1978.9995368421053,
+     "plan_cost": 1602.0798
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 2394.9217391304346,
+     "complete": false,
+     "cost": 2525.0265391304347,
+     "plan_cost": 2092.1798
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 2378.1391304347826,
+     "complete": false,
+     "cost": 2508.2439304347827,
+     "plan_cost": 2092.3798
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 94,
+     "ok": 83,
+     "uses": 2678.446808510638,
+     "complete": false,
+     "cost": 2808.5516085106383,
+     "plan_cost": 2094.1298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 2916.4,
+     "complete": false,
+     "cost": 3046.5048,
+     "plan_cost": 2581.9798
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 2889.5304347826086,
+     "complete": false,
+     "cost": 3019.6352347826087,
+     "plan_cost": 2582.1798
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 4484.921739130435,
+     "complete": false,
+     "cost": 4615.026539130435,
+     "plan_cost": 4051.3298
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 4554.921739130435,
+     "complete": false,
+     "cost": 4685.026539130435,
+     "plan_cost": 4051.7298
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 5549.252173913043,
+     "complete": false,
+     "cost": 5679.3569739130435,
+     "plan_cost": 5031.0798
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 6612.591304347826,
+     "complete": false,
+     "cost": 6742.696104347826,
+     "plan_cost": 6010.0048
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 12997.008695652174,
+     "complete": false,
+     "cost": 13127.113495652173,
+     "plan_cost": 11887.779799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 17254.069565217393,
+     "complete": false,
+     "cost": 17384.174365217394,
+     "plan_cost": 15806.9298
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 25766.0,
+     "complete": false,
+     "cost": 25896.1048,
+     "plan_cost": 23643.3548
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 25772.956521739132,
+     "complete": false,
+     "cost": 25903.061321739133,
+     "plan_cost": 23645.8548
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 115,
+     "ok": 104,
+     "uses": 34279.63478260869,
+     "complete": false,
+     "cost": 34409.739582608694,
+     "plan_cost": 31481.2048
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 115,
+     "ok": 104,
+     "uses": 34288.90434782609,
+     "complete": false,
+     "cost": 34419.00914782609,
+     "plan_cost": 31484.5298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 547,
+     "uses": 2398.383333333333,
+     "complete": true,
+     "cost": 2528.4881333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 546,
+     "uses": 2422.97,
+     "complete": true,
+     "cost": 2553.0748,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 547,
+     "uses": 2909.346666666667,
+     "complete": true,
+     "cost": 3039.451466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 547,
+     "uses": 2940.673333333333,
+     "complete": true,
+     "cost": 3070.7781333333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 547,
+     "uses": 4535.203333333333,
+     "complete": true,
+     "cost": 4665.308133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 547,
+     "uses": 4568.823333333334,
+     "complete": true,
+     "cost": 4698.928133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 5578.503333333333,
+     "complete": true,
+     "cost": 5708.608133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 6625.973333333333,
+     "complete": true,
+     "cost": 6756.078133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 13025.873333333333,
+     "complete": true,
+     "cost": 13155.978133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 17293.233333333334,
+     "complete": true,
+     "cost": 17423.338133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 25825.853333333333,
+     "complete": true,
+     "cost": 25955.958133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 25831.02,
+     "complete": true,
+     "cost": 25961.1248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 528,
+     "uses": 814.8333333333334,
+     "complete": true,
+     "cost": 944.9381333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 14,
+     "uses": 941.8133333333334,
+     "complete": true,
+     "cost": 1071.9181333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 520,
+     "uses": 2651.9266666666667,
+     "complete": true,
+     "cost": 2782.031466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 534,
+     "uses": 1381.3433333333332,
+     "complete": true,
+     "cost": 1511.4481333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 341,
+     "uses": 1014.0366666666666,
+     "complete": true,
+     "cost": 1144.1414666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 543,
+     "uses": 1864.93,
+     "complete": true,
+     "cost": 1995.0348000000001,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 548,
+     "uses": 34360.14333333333,
+     "complete": true,
+     "cost": 34490.248133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 548,
+     "uses": 34367.04666666667,
+     "complete": true,
+     "cost": 34497.15146666667,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10-perda10/1": {
+   "best": {
+    "profile": "semlink-v1-r64-m1",
+    "n": 600,
+    "ok": 456,
+    "uses": 25391.34,
+    "complete": true,
+    "cost": 25521.4448,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 99.27272727272727,
+     "complete": false,
+     "cost": 229.37752727272726,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 258.3636363636364,
+     "complete": false,
+     "cost": 388.4684363636364,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 17,
+     "ok": 6,
+     "uses": 397.4117647058824,
+     "complete": false,
+     "cost": 527.5165647058824,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 19,
+     "ok": 8,
+     "uses": 823.3684210526316,
+     "complete": false,
+     "cost": 953.4732210526315,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 23,
+     "ok": 12,
+     "uses": 1262.2608695652175,
+     "complete": false,
+     "cost": 1392.3656695652176,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 34,
+     "ok": 23,
+     "uses": 1641.4705882352941,
+     "complete": false,
+     "cost": 1771.5753882352942,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 23,
+     "ok": 12,
+     "uses": 1682.7826086956522,
+     "complete": false,
+     "cost": 1812.8874086956523,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 21,
+     "ok": 10,
+     "uses": 1649.047619047619,
+     "complete": false,
+     "cost": 1779.152419047619,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 19,
+     "ok": 8,
+     "uses": 2053.8947368421054,
+     "complete": false,
+     "cost": 2183.9995368421055,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 25,
+     "ok": 14,
+     "uses": 2067.36,
+     "complete": false,
+     "cost": 2197.4648,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 3368.0,
+     "complete": false,
+     "cost": 3498.1048,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 40,
+     "ok": 29,
+     "uses": 3257.85,
+     "complete": false,
+     "cost": 3387.9548,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 23,
+     "ok": 12,
+     "uses": 4197.913043478261,
+     "complete": false,
+     "cost": 4328.017843478261,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 32,
+     "ok": 21,
+     "uses": 4974.1875,
+     "complete": false,
+     "cost": 5104.2923,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 10098.74074074074,
+     "complete": false,
+     "cost": 10228.84554074074,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 13198.857142857143,
+     "complete": false,
+     "cost": 13328.961942857142,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 20194.59259259259,
+     "complete": false,
+     "cost": 20324.697392592592,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 26,
+     "ok": 15,
+     "uses": 19944.30769230769,
+     "complete": false,
+     "cost": 20074.412492307692,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 26395.02857142857,
+     "complete": false,
+     "cost": 26525.133371428572,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 27,
+     "ok": 16,
+     "uses": 26955.555555555555,
+     "complete": false,
+     "cost": 27085.660355555556,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 402,
+     "uses": 3179.93,
+     "complete": true,
+     "cost": 3310.0348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 442,
+     "uses": 12696.99,
+     "complete": true,
+     "cost": 12827.094799999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 456,
+     "uses": 25391.34,
+     "complete": true,
+     "cost": 25521.4448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 381,
+     "uses": 1589.5133333333333,
+     "complete": true,
+     "cost": 1719.6181333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 428,
+     "uses": 4763.026666666667,
+     "complete": true,
+     "cost": 4893.131466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 414,
+     "uses": 3176.2366666666667,
+     "complete": true,
+     "cost": 3306.3414666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 439,
+     "uses": 9523.233333333334,
+     "complete": true,
+     "cost": 9653.338133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 451,
+     "uses": 19043.56333333333,
+     "complete": true,
+     "cost": 19173.668133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 439,
+     "uses": 25422.093333333334,
+     "complete": true,
+     "cost": 25552.198133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 450,
+     "uses": 19066.646666666667,
+     "complete": true,
+     "cost": 19196.75146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 396,
+     "uses": 1988.7266666666667,
+     "complete": true,
+     "cost": 2118.8314666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 364,
+     "uses": 1193.78,
+     "complete": true,
+     "cost": 1323.8848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 258,
+     "uses": 400.08,
+     "complete": true,
+     "cost": 530.1848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 103.25666666666666,
+     "complete": true,
+     "cost": 233.36146666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 398,
+     "uses": 3970.02,
+     "complete": true,
+     "cost": 4100.1248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 227,
+     "uses": 1609.2233333333334,
+     "complete": true,
+     "cost": 1739.3281333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 322,
+     "uses": 796.5333333333333,
+     "complete": true,
+     "cost": 926.6381333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 2,
+     "uses": 268.8833333333333,
+     "complete": true,
+     "cost": 398.98813333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 375,
+     "uses": 1591.36,
+     "complete": true,
+     "cost": 1721.4648,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 390,
+     "uses": 1986.87,
+     "complete": true,
+     "cost": 2116.9748,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10/1": {
+   "best": {
+    "profile": "semlink-v1-r48-m1",
+    "n": 600,
+    "ok": 498,
+    "uses": 19043.56333333333,
+    "complete": true,
+    "cost": 19173.668133333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 99.27272727272727,
+     "complete": false,
+     "cost": 229.37752727272726,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 258.3636363636364,
+     "complete": false,
+     "cost": 388.4684363636364,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 19,
+     "ok": 8,
+     "uses": 413.6842105263158,
+     "complete": false,
+     "cost": 543.7890105263158,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 844.4444444444445,
+     "complete": false,
+     "cost": 974.5492444444444,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 1265.7777777777778,
+     "complete": false,
+     "cost": 1395.882577777778,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 32,
+     "ok": 21,
+     "uses": 1659.9375,
+     "complete": false,
+     "cost": 1790.0423,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 27,
+     "ok": 16,
+     "uses": 1687.2592592592594,
+     "complete": false,
+     "cost": 1817.3640592592594,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 18,
+     "ok": 7,
+     "uses": 1582.6666666666667,
+     "complete": false,
+     "cost": 1712.7714666666668,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 2106.6666666666665,
+     "complete": false,
+     "cost": 2236.7714666666666,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 29,
+     "ok": 18,
+     "uses": 2079.2413793103447,
+     "complete": false,
+     "cost": 2209.3461793103447,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 33,
+     "ok": 22,
+     "uses": 3297.818181818182,
+     "complete": false,
+     "cost": 3427.922981818182,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 28,
+     "ok": 17,
+     "uses": 3347.6428571428573,
+     "complete": false,
+     "cost": 3477.7476571428574,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 41,
+     "ok": 30,
+     "uses": 4050.878048780488,
+     "complete": false,
+     "cost": 4180.982848780488,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 4789.921568627451,
+     "complete": false,
+     "cost": 4920.026368627451,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 9899.6,
+     "complete": false,
+     "cost": 10029.7048,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 47,
+     "ok": 36,
+     "uses": 12839.531914893618,
+     "complete": false,
+     "cost": 12969.636714893617,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 19391.772727272728,
+     "complete": false,
+     "cost": 19521.87752727273,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 19174.549019607843,
+     "complete": false,
+     "cost": 19304.653819607844,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 25534.666666666668,
+     "complete": false,
+     "cost": 25664.77146666667,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 25566.0,
+     "complete": false,
+     "cost": 25696.1048,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 473,
+     "uses": 4763.026666666667,
+     "complete": true,
+     "cost": 4893.131466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 498,
+     "uses": 19066.646666666667,
+     "complete": true,
+     "cost": 19196.75146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 500,
+     "uses": 25391.34,
+     "complete": true,
+     "cost": 25521.4448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 499,
+     "uses": 25422.093333333334,
+     "complete": true,
+     "cost": 25552.198133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 496,
+     "uses": 12696.99,
+     "complete": true,
+     "cost": 12827.094799999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 498,
+     "uses": 19043.56333333333,
+     "complete": true,
+     "cost": 19173.668133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 459,
+     "uses": 3970.02,
+     "complete": true,
+     "cost": 4100.1248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 486,
+     "uses": 9523.233333333334,
+     "complete": true,
+     "cost": 9653.338133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 461,
+     "uses": 3176.2366666666667,
+     "complete": true,
+     "cost": 3306.3414666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 434,
+     "uses": 1589.5133333333333,
+     "complete": true,
+     "cost": 1719.6181333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 424,
+     "uses": 1988.7266666666667,
+     "complete": true,
+     "cost": 2118.8314666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 466,
+     "uses": 3179.93,
+     "complete": true,
+     "cost": 3310.0348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 287,
+     "uses": 400.08,
+     "complete": true,
+     "cost": 530.1848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 103.25666666666666,
+     "complete": true,
+     "cost": 233.36146666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 254,
+     "uses": 1609.2233333333334,
+     "complete": true,
+     "cost": 1739.3281333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 364,
+     "uses": 796.5333333333333,
+     "complete": true,
+     "cost": 926.6381333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 6,
+     "uses": 268.8833333333333,
+     "complete": true,
+     "cost": 398.98813333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 399,
+     "uses": 1193.78,
+     "complete": true,
+     "cost": 1323.8848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 415,
+     "uses": 1591.36,
+     "complete": true,
+     "cost": 1721.4648,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 447,
+     "uses": 1986.87,
+     "complete": true,
+     "cost": 2116.9748,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10/3": {
+   "best": {
+    "profile": "semlink-v1-r48-m1",
+    "n": 600,
+    "ok": 499,
+    "uses": 19399.303333333333,
+    "complete": true,
+    "cost": 19529.408133333334,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 321.45454545454544,
+     "complete": false,
+     "cost": 451.55934545454545,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 481.6363636363636,
+     "complete": false,
+     "cost": 611.7411636363636,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 23,
+     "ok": 12,
+     "uses": 631.7391304347826,
+     "complete": false,
+     "cost": 761.8439304347826,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 1392.0,
+     "complete": false,
+     "cost": 1522.1048,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 1329.7777777777778,
+     "complete": false,
+     "cost": 1459.882577777778,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 1707.142857142857,
+     "complete": false,
+     "cost": 1837.2476571428572,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 33,
+     "ok": 22,
+     "uses": 1704.5454545454545,
+     "complete": false,
+     "cost": 1834.6502545454546,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 21,
+     "ok": 10,
+     "uses": 1703.904761904762,
+     "complete": false,
+     "cost": 1834.009561904762,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 2170.6666666666665,
+     "complete": false,
+     "cost": 2300.7714666666666,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 22,
+     "ok": 11,
+     "uses": 2322.0,
+     "complete": false,
+     "cost": 2452.1048,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 41,
+     "ok": 30,
+     "uses": 3390.7804878048782,
+     "complete": false,
+     "cost": 3520.8852878048783,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 36,
+     "ok": 25,
+     "uses": 3839.6111111111113,
+     "complete": false,
+     "cost": 3969.7159111111114,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 4423.384615384615,
+     "complete": false,
+     "cost": 4553.489415384615,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 5048.909090909091,
+     "complete": false,
+     "cost": 5179.013890909091,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 9625.921568627451,
+     "complete": false,
+     "cost": 9756.02636862745,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 13253.714285714286,
+     "complete": false,
+     "cost": 13383.819085714285,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 19199.960784313724,
+     "complete": false,
+     "cost": 19330.065584313725,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 19223.49019607843,
+     "complete": false,
+     "cost": 19353.59499607843,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 25583.607843137255,
+     "complete": false,
+     "cost": 25713.712643137256,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 25614.941176470587,
+     "complete": false,
+     "cost": 25745.04597647059,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 493,
+     "uses": 9843.13,
+     "complete": true,
+     "cost": 9973.234799999998,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 499,
+     "uses": 19399.303333333333,
+     "complete": true,
+     "cost": 19529.408133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 500,
+     "uses": 19422.553333333333,
+     "complete": true,
+     "cost": 19552.658133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 500,
+     "uses": 25848.7,
+     "complete": true,
+     "cost": 25978.8048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 501,
+     "uses": 25879.68,
+     "complete": true,
+     "cost": 26009.7848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 473,
+     "uses": 5078.5,
+     "complete": true,
+     "cost": 5208.6048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 458,
+     "uses": 3461.0833333333335,
+     "complete": true,
+     "cost": 3591.1881333333336,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 462,
+     "uses": 3433.41,
+     "complete": true,
+     "cost": 3563.5148,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 416,
+     "uses": 1810.4266666666667,
+     "complete": true,
+     "cost": 1940.5314666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 496,
+     "uses": 12951.123333333333,
+     "complete": true,
+     "cost": 13081.228133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 404,
+     "uses": 1814.5266666666666,
+     "complete": true,
+     "cost": 1944.6314666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 416,
+     "uses": 1437.97,
+     "complete": true,
+     "cost": 1568.0748,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 300,
+     "uses": 618.2833333333333,
+     "complete": true,
+     "cost": 748.3881333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 315.6166666666667,
+     "complete": true,
+     "cost": 445.7214666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 469,
+     "uses": 4156.93,
+     "complete": true,
+     "cost": 4287.0348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 287,
+     "uses": 1979.4133333333334,
+     "complete": true,
+     "cost": 2109.5181333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 361,
+     "uses": 1032.8866666666668,
+     "complete": true,
+     "cost": 1162.9914666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 4,
+     "uses": 583.16,
+     "complete": true,
+     "cost": 713.2647999999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 435,
+     "uses": 2253.2033333333334,
+     "complete": true,
+     "cost": 2383.3081333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 439,
+     "uses": 2245.6066666666666,
+     "complete": true,
+     "cost": 2375.7114666666666,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-10-perda10/3": {
+   "best": {
+    "profile": "semlink-v1-r64-m2",
+    "n": 600,
+    "ok": 461,
+    "uses": 26675.77666666667,
+    "complete": true,
+    "cost": 26805.88146666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 321.45454545454544,
+     "complete": false,
+     "cost": 451.55934545454545,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 12,
+     "ok": 1,
+     "uses": 663.1666666666666,
+     "complete": false,
+     "cost": 793.2714666666666,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 19,
+     "ok": 8,
+     "uses": 838.3157894736842,
+     "complete": false,
+     "cost": 968.4205894736842,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 23,
+     "ok": 12,
+     "uses": 1181.2173913043478,
+     "complete": false,
+     "cost": 1311.3221913043478,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 18,
+     "ok": 7,
+     "uses": 1402.111111111111,
+     "complete": false,
+     "cost": 1532.2159111111112,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 1827.7037037037037,
+     "complete": false,
+     "cost": 1957.8085037037038,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 27,
+     "ok": 16,
+     "uses": 2313.4074074074074,
+     "complete": false,
+     "cost": 2443.5122074074075,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 16,
+     "ok": 5,
+     "uses": 2238.875,
+     "complete": false,
+     "cost": 2368.9798,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 2254.153846153846,
+     "complete": false,
+     "cost": 2384.2586461538463,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 23,
+     "ok": 12,
+     "uses": 2292.521739130435,
+     "complete": false,
+     "cost": 2422.626539130435,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 3808.0,
+     "complete": false,
+     "cost": 3938.1048,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 26,
+     "ok": 15,
+     "uses": 3557.846153846154,
+     "complete": false,
+     "cost": 3687.950953846154,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 30,
+     "ok": 19,
+     "uses": 4666.0,
+     "complete": false,
+     "cost": 4796.1048,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 23,
+     "ok": 12,
+     "uses": 5400.086956521739,
+     "complete": false,
+     "cost": 5530.191756521739,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 32,
+     "ok": 21,
+     "uses": 11164.6875,
+     "complete": false,
+     "cost": 11294.7923,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 14954.171428571428,
+     "complete": false,
+     "cost": 15084.276228571427,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 19851.14285714286,
+     "complete": false,
+     "cost": 19981.24765714286,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 35,
+     "ok": 24,
+     "uses": 20659.542857142857,
+     "complete": false,
+     "cost": 20789.647657142857,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 23,
+     "ok": 12,
+     "uses": 28909.82608695652,
+     "complete": false,
+     "cost": 29039.93088695652,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 28234.117647058825,
+     "complete": false,
+     "cost": 28364.222447058826,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 461,
+     "uses": 26675.77666666667,
+     "complete": true,
+     "cost": 26805.88146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 448,
+     "uses": 13329.373333333333,
+     "complete": true,
+     "cost": 13459.478133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 451,
+     "uses": 20009.82,
+     "complete": true,
+     "cost": 20139.9248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 456,
+     "uses": 19851.11,
+     "complete": true,
+     "cost": 19981.2148,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 447,
+     "uses": 10020.566666666668,
+     "complete": true,
+     "cost": 10150.671466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 432,
+     "uses": 4368.63,
+     "complete": true,
+     "cost": 4498.7348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 385,
+     "uses": 1866.0266666666666,
+     "complete": true,
+     "cost": 1996.1314666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 386,
+     "uses": 1943.4933333333333,
+     "complete": true,
+     "cost": 2073.5981333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 403,
+     "uses": 2305.036666666667,
+     "complete": true,
+     "cost": 2435.141466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 413,
+     "uses": 3487.79,
+     "complete": true,
+     "cost": 3617.8948,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 425,
+     "uses": 3589.63,
+     "complete": true,
+     "cost": 3719.7348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 352,
+     "uses": 1097.7666666666667,
+     "complete": true,
+     "cost": 1227.8714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 255,
+     "uses": 612.3233333333334,
+     "complete": true,
+     "cost": 742.4281333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 315.6166666666667,
+     "complete": true,
+     "cost": 445.7214666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 433,
+     "uses": 5114.586666666667,
+     "complete": true,
+     "cost": 5244.691466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 252,
+     "uses": 2105.5266666666666,
+     "complete": true,
+     "cost": 2235.6314666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 8,
+     "uses": 589.2733333333333,
+     "complete": true,
+     "cost": 719.3781333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 368,
+     "uses": 1467.7633333333333,
+     "complete": true,
+     "cost": 1597.8681333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 390,
+     "uses": 2285.68,
+     "complete": true,
+     "cost": 2415.7848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 452,
+     "uses": 26848.62,
+     "complete": true,
+     "cost": 26978.7248,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-5/1": {
+   "best": {
+    "profile": "semlink-v1-r64-m1",
+    "n": 600,
+    "ok": 497,
+    "uses": 25391.34,
+    "complete": true,
+    "cost": 25521.4448,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 99.27272727272727,
+     "complete": false,
+     "cost": 229.37752727272726,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 258.3636363636364,
+     "complete": false,
+     "cost": 388.4684363636364,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 391.0,
+     "complete": false,
+     "cost": 521.1048000000001,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 16,
+     "ok": 5,
+     "uses": 788.625,
+     "complete": false,
+     "cost": 918.7298000000001,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 18,
+     "ok": 7,
+     "uses": 1174.3333333333333,
+     "complete": false,
+     "cost": 1304.4381333333333,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 21,
+     "ok": 10,
+     "uses": 1629.5238095238096,
+     "complete": false,
+     "cost": 1759.6286095238097,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 1572.6666666666667,
+     "complete": false,
+     "cost": 1702.7714666666668,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 12,
+     "ok": 1,
+     "uses": 1572.5,
+     "complete": false,
+     "cost": 1702.6048,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 22,
+     "ok": 11,
+     "uses": 2021.4545454545455,
+     "complete": false,
+     "cost": 2151.5593454545456,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 27,
+     "ok": 16,
+     "uses": 2108.4444444444443,
+     "complete": false,
+     "cost": 2238.5492444444444,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 3322.4615384615386,
+     "complete": false,
+     "cost": 3452.5663384615386,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 26,
+     "ok": 15,
+     "uses": 3326.153846153846,
+     "complete": false,
+     "cost": 3456.2586461538463,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 22,
+     "ok": 11,
+     "uses": 4039.181818181818,
+     "complete": false,
+     "cost": 4169.286618181818,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 4982.461538461538,
+     "complete": false,
+     "cost": 5112.566338461538,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 10098.74074074074,
+     "complete": false,
+     "cost": 10228.84554074074,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 34,
+     "ok": 23,
+     "uses": 13112.470588235294,
+     "complete": false,
+     "cost": 13242.575388235293,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 20194.59259259259,
+     "complete": false,
+     "cost": 20324.697392592592,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 33,
+     "ok": 22,
+     "uses": 19795.939393939392,
+     "complete": false,
+     "cost": 19926.044193939393,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 25855.68181818182,
+     "complete": false,
+     "cost": 25985.78661818182,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 25566.0,
+     "complete": false,
+     "cost": 25696.1048,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 497,
+     "uses": 25422.093333333334,
+     "complete": true,
+     "cost": 25552.198133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 497,
+     "uses": 25391.34,
+     "complete": true,
+     "cost": 25521.4448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 460,
+     "uses": 12696.99,
+     "complete": true,
+     "cost": 12827.094799999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 484,
+     "uses": 19066.646666666667,
+     "complete": true,
+     "cost": 19196.75146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 316,
+     "uses": 1988.7266666666667,
+     "complete": true,
+     "cost": 2118.8314666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 452,
+     "uses": 9523.233333333334,
+     "complete": true,
+     "cost": 9653.338133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 476,
+     "uses": 19043.56333333333,
+     "complete": true,
+     "cost": 19173.668133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 377,
+     "uses": 3176.2366666666667,
+     "complete": true,
+     "cost": 3306.3414666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 364,
+     "uses": 3179.93,
+     "complete": true,
+     "cost": 3310.0348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 404,
+     "uses": 4763.026666666667,
+     "complete": true,
+     "cost": 4893.131466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 345,
+     "uses": 1986.87,
+     "complete": true,
+     "cost": 2116.9748,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 384,
+     "uses": 3970.02,
+     "complete": true,
+     "cost": 4100.1248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 86,
+     "uses": 400.08,
+     "complete": true,
+     "cost": 530.1848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 103.25666666666666,
+     "complete": true,
+     "cost": 233.36146666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 100,
+     "uses": 1609.2233333333334,
+     "complete": true,
+     "cost": 1739.3281333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 206,
+     "uses": 796.5333333333333,
+     "complete": true,
+     "cost": 926.6381333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 268.8833333333333,
+     "complete": true,
+     "cost": 398.98813333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 270,
+     "uses": 1193.78,
+     "complete": true,
+     "cost": 1323.8848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 261,
+     "uses": 1589.5133333333333,
+     "complete": true,
+     "cost": 1719.6181333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 294,
+     "uses": 1591.36,
+     "complete": true,
+     "cost": 1721.4648,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-5/3": {
+   "best": {
+    "profile": "semlink-v1-r64-m1",
+    "n": 600,
+    "ok": 496,
+    "uses": 25930.673333333332,
+    "complete": true,
+    "cost": 26060.778133333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 321.45454545454544,
+     "complete": false,
+     "cost": 451.55934545454545,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 586.0,
+     "complete": false,
+     "cost": 716.1048000000001,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 724.7142857142857,
+     "complete": false,
+     "cost": 854.8190857142856,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1282.6666666666667,
+     "complete": false,
+     "cost": 1412.7714666666668,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1850.0,
+     "complete": false,
+     "cost": 1980.1048,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 26,
+     "ok": 15,
+     "uses": 2772.846153846154,
+     "complete": false,
+     "cost": 2902.950953846154,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 26,
+     "ok": 15,
+     "uses": 2482.3846153846152,
+     "complete": false,
+     "cost": 2612.4894153846153,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 13,
+     "ok": 2,
+     "uses": 2132.3076923076924,
+     "complete": false,
+     "cost": 2262.4124923076924,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 17,
+     "ok": 6,
+     "uses": 2386.470588235294,
+     "complete": false,
+     "cost": 2516.575388235294,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 23,
+     "ok": 12,
+     "uses": 3126.0,
+     "complete": false,
+     "cost": 3256.1048,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 27,
+     "ok": 16,
+     "uses": 3904.8888888888887,
+     "complete": false,
+     "cost": 4034.9936888888888,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 23,
+     "ok": 12,
+     "uses": 3892.0,
+     "complete": false,
+     "cost": 4022.1048,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 39,
+     "ok": 28,
+     "uses": 4552.615384615385,
+     "complete": false,
+     "cost": 4682.720184615385,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 33,
+     "ok": 22,
+     "uses": 5358.121212121212,
+     "complete": false,
+     "cost": 5488.226012121212,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 32,
+     "ok": 21,
+     "uses": 10763.1875,
+     "complete": false,
+     "cost": 10893.2923,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 13811.636363636364,
+     "complete": false,
+     "cost": 13941.741163636363,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 19851.14285714286,
+     "complete": false,
+     "cost": 19981.24765714286,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 28,
+     "ok": 17,
+     "uses": 20135.14285714286,
+     "complete": false,
+     "cost": 20265.24765714286,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 25908.045454545456,
+     "complete": false,
+     "cost": 26038.150254545457,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 25614.941176470587,
+     "complete": false,
+     "cost": 25745.04597647059,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 490,
+     "uses": 25982.33,
+     "complete": true,
+     "cost": 26112.434800000003,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 463,
+     "uses": 13204.266666666666,
+     "complete": true,
+     "cost": 13334.371466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 496,
+     "uses": 25930.673333333332,
+     "complete": true,
+     "cost": 26060.778133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 393,
+     "uses": 4444.693333333334,
+     "complete": true,
+     "cost": 4574.798133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 477,
+     "uses": 19537.013333333332,
+     "complete": true,
+     "cost": 19667.118133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 411,
+     "uses": 5395.63,
+     "complete": true,
+     "cost": 5525.7348,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 454,
+     "uses": 10039.77,
+     "complete": true,
+     "cost": 10169.8748,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 477,
+     "uses": 19621.493333333332,
+     "complete": true,
+     "cost": 19751.598133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 370,
+     "uses": 3684.2233333333334,
+     "complete": true,
+     "cost": 3814.3281333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 304,
+     "uses": 2158.32,
+     "complete": true,
+     "cost": 2288.4248000000002,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 298,
+     "uses": 2155.9366666666665,
+     "complete": true,
+     "cost": 2286.0414666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 345,
+     "uses": 2521.806666666667,
+     "complete": true,
+     "cost": 2651.911466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 94,
+     "uses": 766.1,
+     "complete": true,
+     "cost": 896.2048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 315.6166666666667,
+     "complete": true,
+     "cost": 445.7214666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 101,
+     "uses": 2406.3633333333332,
+     "complete": true,
+     "cost": 2536.4681333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 194,
+     "uses": 1269.21,
+     "complete": true,
+     "cost": 1399.3148,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 590.2166666666667,
+     "complete": true,
+     "cost": 720.3214666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 265,
+     "uses": 1658.1833333333334,
+     "complete": true,
+     "cost": 1788.2881333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 324,
+     "uses": 2518.18,
+     "complete": true,
+     "cost": 2648.2848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 369,
+     "uses": 3830.6833333333334,
+     "complete": true,
+     "cost": 3960.7881333333335,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-20/1": {
+   "best": {
+    "profile": "semlink-v1-r8-m1",
+    "n": 600,
+    "ok": 499,
+    "uses": 3176.2366666666667,
+    "complete": true,
+    "cost": 3306.3414666666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 99.27272727272727,
+     "complete": false,
+     "cost": 229.37752727272726,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 25,
+     "ok": 14,
+     "uses": 279.28,
+     "complete": false,
+     "cost": 409.3848,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 415.8857142857143,
+     "complete": false,
+     "cost": 545.9905142857143,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 827.8857142857142,
+     "complete": false,
+     "cost": 957.9905142857142,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 1200.6274509803923,
+     "complete": false,
+     "cost": 1330.7322509803923,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 1598.5098039215686,
+     "complete": false,
+     "cost": 1728.6146039215687,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 1600.3921568627452,
+     "complete": false,
+     "cost": 1730.4969568627453,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 44,
+     "ok": 33,
+     "uses": 1637.8181818181818,
+     "complete": false,
+     "cost": 1767.9229818181818,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 1998.1176470588234,
+     "complete": false,
+     "cost": 2128.2224470588235,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 44,
+     "ok": 33,
+     "uses": 2025.090909090909,
+     "complete": false,
+     "cost": 2155.195709090909,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 3194.156862745098,
+     "complete": false,
+     "cost": 3324.261662745098,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 50,
+     "ok": 39,
+     "uses": 3195.16,
+     "complete": false,
+     "cost": 3325.2648,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 3992.5098039215686,
+     "complete": false,
+     "cost": 4122.614603921568,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 4850.090909090909,
+     "complete": false,
+     "cost": 4980.195709090909,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 9576.980392156862,
+     "complete": false,
+     "cost": 9707.085192156861,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 12768.666666666666,
+     "complete": false,
+     "cost": 12898.771466666665,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 19151.019607843136,
+     "complete": false,
+     "cost": 19281.124407843137,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 19174.549019607843,
+     "complete": false,
+     "cost": 19304.653819607844,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 25534.666666666668,
+     "complete": false,
+     "cost": 25664.77146666667,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 25566.0,
+     "complete": false,
+     "cost": 25696.1048,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 489,
+     "uses": 1193.78,
+     "complete": true,
+     "cost": 1323.8848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 494,
+     "uses": 1589.5133333333333,
+     "complete": true,
+     "cost": 1719.6181333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 495,
+     "uses": 1591.36,
+     "complete": true,
+     "cost": 1721.4648,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 496,
+     "uses": 1986.87,
+     "complete": true,
+     "cost": 2116.9748,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 499,
+     "uses": 3176.2366666666667,
+     "complete": true,
+     "cost": 3306.3414666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 499,
+     "uses": 3970.02,
+     "complete": true,
+     "cost": 4100.1248,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 9523.233333333334,
+     "complete": true,
+     "cost": 9653.338133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 12696.99,
+     "complete": true,
+     "cost": 12827.094799999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 19043.56333333333,
+     "complete": true,
+     "cost": 19173.668133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 501,
+     "uses": 19066.646666666667,
+     "complete": true,
+     "cost": 19196.75146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 25391.34,
+     "complete": true,
+     "cost": 25521.4448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 501,
+     "uses": 25422.093333333334,
+     "complete": true,
+     "cost": 25552.198133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 465,
+     "uses": 400.08,
+     "complete": true,
+     "cost": 530.1848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 8,
+     "uses": 103.25666666666666,
+     "complete": true,
+     "cost": 233.36146666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 498,
+     "uses": 4763.026666666667,
+     "complete": true,
+     "cost": 4893.131466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 458,
+     "uses": 1609.2233333333334,
+     "complete": true,
+     "cost": 1739.3281333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 489,
+     "uses": 796.5333333333333,
+     "complete": true,
+     "cost": 926.6381333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 287,
+     "uses": 268.8833333333333,
+     "complete": true,
+     "cost": 398.98813333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 496,
+     "uses": 1988.7266666666667,
+     "complete": true,
+     "cost": 2118.8314666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 499,
+     "uses": 3179.93,
+     "complete": true,
+     "cost": 3310.0348,
+     "full": true
+    }
+   ]
+  },
+  "watch/iot-20/3": {
+   "best": {
+    "profile": "semlink-v1-r8-m1",
+    "n": 600,
+    "ok": 498,
+    "uses": 3285.8633333333332,
+    "complete": true,
+    "cost": 3415.9681333333333,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 321.45454545454544,
+     "complete": false,
+     "cost": 451.55934545454545,
+     "plan_cost": 230.7048
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 17,
+     "ok": 6,
+     "uses": 445.4117647058824,
+     "complete": false,
+     "cost": 575.5165647058824,
+     "plan_cost": 391.8548
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 35,
+     "ok": 24,
+     "uses": 470.74285714285713,
+     "complete": false,
+     "cost": 600.8476571428571,
+     "plan_cost": 519.6548
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 36,
+     "ok": 25,
+     "uses": 880.6111111111111,
+     "complete": false,
+     "cost": 1010.7159111111112,
+     "plan_cost": 905.4548
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 40,
+     "ok": 29,
+     "uses": 1271.1,
+     "complete": false,
+     "cost": 1401.2048,
+     "plan_cost": 1292.2048
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 1745.2727272727273,
+     "complete": false,
+     "cost": 1875.3775272727273,
+     "plan_cost": 1677.2298
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 48,
+     "ok": 37,
+     "uses": 1657.2916666666667,
+     "complete": false,
+     "cost": 1787.3964666666668,
+     "plan_cost": 1679.1798000000001
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 44,
+     "ok": 33,
+     "uses": 1690.1818181818182,
+     "complete": false,
+     "cost": 1820.2866181818183,
+     "plan_cost": 1696.8298
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 2047.0588235294117,
+     "complete": false,
+     "cost": 2177.163623529412,
+     "plan_cost": 2064.0548
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 2048.9411764705883,
+     "complete": false,
+     "cost": 2179.0459764705884,
+     "plan_cost": 2066.0048
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 3243.098039215686,
+     "complete": false,
+     "cost": 3373.2028392156863,
+     "plan_cost": 3221.5798
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 44,
+     "ok": 33,
+     "uses": 3290.4545454545455,
+     "complete": false,
+     "cost": 3420.5593454545456,
+     "plan_cost": 3225.4798
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 44,
+     "ok": 33,
+     "uses": 4095.0,
+     "complete": false,
+     "cost": 4225.1048,
+     "plan_cost": 3994.2548
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 4838.862745098039,
+     "complete": false,
+     "cost": 4968.967545098039,
+     "plan_cost": 4766.0298
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 9625.921568627451,
+     "complete": false,
+     "cost": 9756.02636862745,
+     "plan_cost": 9399.154799999998
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 12817.607843137255,
+     "complete": false,
+     "cost": 12947.712643137254,
+     "plan_cost": 12488.1048
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 19199.960784313724,
+     "complete": false,
+     "cost": 19330.065584313725,
+     "plan_cost": 18665.2298
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 19223.49019607843,
+     "complete": false,
+     "cost": 19353.59499607843,
+     "plan_cost": 18689.6048
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 51,
+     "ok": 40,
+     "uses": 25583.607843137255,
+     "complete": false,
+     "cost": 25713.712643137256,
+     "plan_cost": 24843.504800000002
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 51,
+     "ok": 40,
+     "uses": 25614.941176470587,
+     "complete": false,
+     "cost": 25745.04597647059,
+     "plan_cost": 24876.004800000002
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 497,
+     "uses": 2082.286666666667,
+     "complete": true,
+     "cost": 2212.391466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 496,
+     "uses": 2088.233333333333,
+     "complete": true,
+     "cost": 2218.338133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 498,
+     "uses": 3285.8633333333332,
+     "complete": true,
+     "cost": 3415.9681333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 4900.983333333334,
+     "complete": true,
+     "cost": 5031.088133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 9726.56,
+     "complete": true,
+     "cost": 9856.664799999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 12951.123333333333,
+     "complete": true,
+     "cost": 13081.228133333332,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 19399.303333333333,
+     "complete": true,
+     "cost": 19529.408133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 501,
+     "uses": 19422.553333333333,
+     "complete": true,
+     "cost": 19552.658133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 501,
+     "uses": 25848.7,
+     "complete": true,
+     "cost": 25978.8048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 501,
+     "uses": 25879.68,
+     "complete": true,
+     "cost": 26009.7848,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 492,
+     "uses": 1669.7266666666667,
+     "complete": true,
+     "cost": 1799.8314666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 455,
+     "uses": 1728.16,
+     "complete": true,
+     "cost": 1858.2648000000002,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 474,
+     "uses": 493.37666666666667,
+     "complete": true,
+     "cost": 623.4814666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 10,
+     "uses": 315.00666666666666,
+     "complete": true,
+     "cost": 445.1114666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 499,
+     "uses": 4094.2433333333333,
+     "complete": true,
+     "cost": 4224.348133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 487,
+     "uses": 870.2566666666667,
+     "complete": true,
+     "cost": 1000.3614666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 294,
+     "uses": 438.6333333333333,
+     "complete": true,
+     "cost": 568.7381333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 487,
+     "uses": 1279.4866666666667,
+     "complete": true,
+     "cost": 1409.5914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 492,
+     "uses": 1683.8366666666666,
+     "complete": true,
+     "cost": 1813.9414666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 499,
+     "uses": 3285.9466666666667,
+     "complete": true,
+     "cost": 3416.051466666667,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10/1": {
+   "best": {
+    "profile": "semlink-v1-r3-m1",
+    "n": 600,
+    "ok": 124,
+    "uses": 1612.2666666666667,
+    "complete": true,
+    "cost": 1742.3714666666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 305.45454545454544,
+     "complete": false,
+     "cost": 435.55934545454545,
+     "plan_cost": 473.33060645161294
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 494.54545454545456,
+     "complete": false,
+     "cost": 624.6502545454546,
+     "plan_cost": 733.9757677419354
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 13,
+     "ok": 2,
+     "uses": 590.7692307692307,
+     "complete": false,
+     "cost": 720.8740307692308,
+     "plan_cost": 904.2983483870969
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1017.1428571428571,
+     "complete": false,
+     "cost": 1147.2476571428572,
+     "plan_cost": 1505.588670967742
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1354.6666666666667,
+     "complete": false,
+     "cost": 1484.7714666666668,
+     "plan_cost": 2117.2015741935484
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 14,
+     "ok": 3,
+     "uses": 1954.2857142857142,
+     "complete": false,
+     "cost": 2084.3905142857143,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 14,
+     "ok": 3,
+     "uses": 2422.8571428571427,
+     "complete": false,
+     "cost": 2552.9619428571427,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 4416.0,
+     "complete": false,
+     "cost": 4546.1048,
+     "plan_cost": 6563.653187096775
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 5194.666666666667,
+     "complete": false,
+     "cost": 5324.771466666667,
+     "plan_cost": 7758.491896774193
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 10346.666666666666,
+     "complete": false,
+     "cost": 10476.771466666665,
+     "plan_cost": 15278.491896774192
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 13770.666666666666,
+     "complete": false,
+     "cost": 13900.771466666665,
+     "plan_cost": 20282.36286451613
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 20576.0,
+     "complete": false,
+     "cost": 20706.1048,
+     "plan_cost": 30292.685445161293
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 20597.333333333332,
+     "complete": false,
+     "cost": 20727.438133333333,
+     "plan_cost": 30315.911251612903
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 124,
+     "uses": 1612.2666666666667,
+     "complete": true,
+     "cost": 1742.3714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 2654.6666666666665,
+     "complete": true,
+     "cost": 2784.7714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 4176.0,
+     "complete": true,
+     "cost": 4306.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 4176.0,
+     "complete": true,
+     "cost": 4306.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 5210.666666666667,
+     "complete": true,
+     "cost": 5340.771466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 6207.2,
+     "complete": true,
+     "cost": 6337.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 12301.866666666667,
+     "complete": true,
+     "cost": 12431.971466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 16359.733333333334,
+     "complete": true,
+     "cost": 16489.838133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 24504.533333333333,
+     "complete": true,
+     "cost": 24634.638133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 24522.666666666668,
+     "complete": true,
+     "cost": 24652.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 60,
+     "uses": 623.2,
+     "complete": true,
+     "cost": 753.3048000000001,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 264.26666666666665,
+     "complete": true,
+     "cost": 394.37146666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 116,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 115,
+     "uses": 1113.0666666666666,
+     "complete": true,
+     "cost": 1243.1714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 483.46666666666664,
+     "complete": true,
+     "cost": 613.5714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 124,
+     "uses": 2654.6666666666665,
+     "complete": true,
+     "cost": 2784.7714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 32600.266666666666,
+     "complete": true,
+     "cost": 32730.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 32600.266666666666,
+     "complete": true,
+     "cost": 32730.371466666667,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10-perda10/1": {
+   "best": {
+    "profile": "semlink-v1-r2-m1",
+    "n": 600,
+    "ok": 115,
+    "uses": 1113.0666666666666,
+    "complete": true,
+    "cost": 1243.1714666666667,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 305.45454545454544,
+     "complete": false,
+     "cost": 435.55934545454545,
+     "plan_cost": 473.33060645161294
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 494.54545454545456,
+     "complete": false,
+     "cost": 624.6502545454546,
+     "plan_cost": 733.9757677419354
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 13,
+     "ok": 2,
+     "uses": 590.7692307692307,
+     "complete": false,
+     "cost": 720.8740307692308,
+     "plan_cost": 904.2983483870969
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1017.1428571428571,
+     "complete": false,
+     "cost": 1147.2476571428572,
+     "plan_cost": 1505.588670967742
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1354.6666666666667,
+     "complete": false,
+     "cost": 1484.7714666666668,
+     "plan_cost": 2117.2015741935484
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 14,
+     "ok": 3,
+     "uses": 1954.2857142857142,
+     "complete": false,
+     "cost": 2084.3905142857143,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1954.2857142857142,
+     "complete": false,
+     "cost": 2084.3905142857143,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 4416.0,
+     "complete": false,
+     "cost": 4546.1048,
+     "plan_cost": 6563.653187096775
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 5194.666666666667,
+     "complete": false,
+     "cost": 5324.771466666667,
+     "plan_cost": 7758.491896774193
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 11085.714285714286,
+     "complete": false,
+     "cost": 11215.819085714285,
+     "plan_cost": 15278.491896774192
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 13770.666666666666,
+     "complete": false,
+     "cost": 13900.771466666665,
+     "plan_cost": 20282.36286451613
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 20576.0,
+     "complete": false,
+     "cost": 20706.1048,
+     "plan_cost": 30292.685445161293
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 20597.333333333332,
+     "complete": false,
+     "cost": 20727.438133333333,
+     "plan_cost": 30315.911251612903
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 103,
+     "uses": 1612.2666666666667,
+     "complete": true,
+     "cost": 1742.3714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 118,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 111,
+     "uses": 2654.6666666666665,
+     "complete": true,
+     "cost": 2784.7714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 112,
+     "uses": 2654.6666666666665,
+     "complete": true,
+     "cost": 2784.7714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 111,
+     "uses": 4176.0,
+     "complete": true,
+     "cost": 4306.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 117,
+     "uses": 4176.0,
+     "complete": true,
+     "cost": 4306.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 116,
+     "uses": 5210.666666666667,
+     "complete": true,
+     "cost": 5340.771466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 110,
+     "uses": 6207.2,
+     "complete": true,
+     "cost": 6337.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 110,
+     "uses": 16359.733333333334,
+     "complete": true,
+     "cost": 16489.838133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 113,
+     "uses": 24504.533333333333,
+     "complete": true,
+     "cost": 24634.638133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 109,
+     "uses": 24522.666666666668,
+     "complete": true,
+     "cost": 24652.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 117,
+     "uses": 32600.266666666666,
+     "complete": true,
+     "cost": 32730.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 57,
+     "uses": 623.2,
+     "complete": true,
+     "cost": 753.3048000000001,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 264.26666666666665,
+     "complete": true,
+     "cost": 394.37146666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 104,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 115,
+     "uses": 1113.0666666666666,
+     "complete": true,
+     "cost": 1243.1714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 483.46666666666664,
+     "complete": true,
+     "cost": 613.5714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 113,
+     "uses": 12301.866666666667,
+     "complete": true,
+     "cost": 12431.971466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 107,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 117,
+     "uses": 32600.266666666666,
+     "complete": true,
+     "cost": 32730.371466666667,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10/3": {
+   "best": {
+    "profile": "semlink-v1-r3-m1",
+    "n": 600,
+    "ok": 123,
+    "uses": 1615.4666666666667,
+    "complete": true,
+    "cost": 1745.5714666666668,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 305.45454545454544,
+     "complete": false,
+     "cost": 435.55934545454545,
+     "plan_cost": 473.33060645161294
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 494.54545454545456,
+     "complete": false,
+     "cost": 624.6502545454546,
+     "plan_cost": 733.9757677419354
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 586.6666666666666,
+     "complete": false,
+     "cost": 716.7714666666666,
+     "plan_cost": 904.2983483870969
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 949.3333333333334,
+     "complete": false,
+     "cost": 1079.4381333333333,
+     "plan_cost": 1505.588670967742
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1354.6666666666667,
+     "complete": false,
+     "cost": 1484.7714666666668,
+     "plan_cost": 2117.2015741935484
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 4416.0,
+     "complete": false,
+     "cost": 4546.1048,
+     "plan_cost": 6563.653187096775
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 5194.666666666667,
+     "complete": false,
+     "cost": 5324.771466666667,
+     "plan_cost": 7758.491896774193
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 10346.666666666666,
+     "complete": false,
+     "cost": 10476.771466666665,
+     "plan_cost": 15278.491896774192
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 13770.666666666666,
+     "complete": false,
+     "cost": 13900.771466666665,
+     "plan_cost": 20282.36286451613
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 20576.0,
+     "complete": false,
+     "cost": 20706.1048,
+     "plan_cost": 30292.685445161293
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 20597.333333333332,
+     "complete": false,
+     "cost": 20727.438133333333,
+     "plan_cost": 30315.911251612903
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 112,
+     "uses": 1128.8,
+     "complete": true,
+     "cost": 1258.9048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 123,
+     "uses": 1615.4666666666667,
+     "complete": true,
+     "cost": 1745.5714666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 117,
+     "uses": 2183.5733333333333,
+     "complete": true,
+     "cost": 2313.6781333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 2175.4666666666667,
+     "complete": true,
+     "cost": 2305.5714666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 2175.4666666666667,
+     "complete": true,
+     "cost": 2305.5714666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 2657.866666666667,
+     "complete": true,
+     "cost": 2787.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 2657.866666666667,
+     "complete": true,
+     "cost": 2787.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 4179.2,
+     "complete": true,
+     "cost": 4309.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 4179.2,
+     "complete": true,
+     "cost": 4309.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 5213.866666666667,
+     "complete": true,
+     "cost": 5343.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 6210.4,
+     "complete": true,
+     "cost": 6340.5048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 12305.066666666668,
+     "complete": true,
+     "cost": 12435.171466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 61,
+     "uses": 643.7866666666666,
+     "complete": true,
+     "cost": 773.8914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 284.53333333333336,
+     "complete": true,
+     "cost": 414.63813333333337,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 513.3333333333334,
+     "complete": true,
+     "cost": 643.4381333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 124,
+     "uses": 16362.933333333332,
+     "complete": true,
+     "cost": 16493.03813333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 24507.733333333334,
+     "complete": true,
+     "cost": 24637.838133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 24525.866666666665,
+     "complete": true,
+     "cost": 24655.971466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 32603.466666666667,
+     "complete": true,
+     "cost": 32733.571466666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 32603.466666666667,
+     "complete": true,
+     "cost": 32733.571466666668,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-10-perda10/3": {
+   "best": {
+    "profile": "semlink-v1-r5-m2",
+    "n": 600,
+    "ok": 117,
+    "uses": 2663.2533333333336,
+    "complete": true,
+    "cost": 2793.3581333333336,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 305.45454545454544,
+     "complete": false,
+     "cost": 435.55934545454545,
+     "plan_cost": 473.33060645161294
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 494.54545454545456,
+     "complete": false,
+     "cost": 624.6502545454546,
+     "plan_cost": 733.9757677419354
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 586.6666666666666,
+     "complete": false,
+     "cost": 716.7714666666666,
+     "plan_cost": 904.2983483870969
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1017.1428571428571,
+     "complete": false,
+     "cost": 1147.2476571428572,
+     "plan_cost": 1505.588670967742
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1451.4285714285713,
+     "complete": false,
+     "cost": 1581.5333714285714,
+     "plan_cost": 2117.2015741935484
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1954.2857142857142,
+     "complete": false,
+     "cost": 2084.3905142857143,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 14,
+     "ok": 3,
+     "uses": 1954.2857142857142,
+     "complete": false,
+     "cost": 2084.3905142857143,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 2422.8571428571427,
+     "complete": false,
+     "cost": 2552.9619428571427,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 14,
+     "ok": 3,
+     "uses": 3782.8571428571427,
+     "complete": false,
+     "cost": 3912.9619428571427,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 4416.0,
+     "complete": false,
+     "cost": 4546.1048,
+     "plan_cost": 6563.653187096775
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 5194.666666666667,
+     "complete": false,
+     "cost": 5324.771466666667,
+     "plan_cost": 7758.491896774193
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 10346.666666666666,
+     "complete": false,
+     "cost": 10476.771466666665,
+     "plan_cost": 15278.491896774192
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 13770.666666666666,
+     "complete": false,
+     "cost": 13900.771466666665,
+     "plan_cost": 20282.36286451613
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 22045.714285714286,
+     "complete": false,
+     "cost": 22175.819085714287,
+     "plan_cost": 30292.685445161293
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 20597.333333333332,
+     "complete": false,
+     "cost": 20727.438133333333,
+     "plan_cost": 30315.911251612903
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 103,
+     "uses": 2188.16,
+     "complete": true,
+     "cost": 2318.2648,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 117,
+     "uses": 2663.2533333333336,
+     "complete": true,
+     "cost": 2793.3581333333336,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 113,
+     "uses": 4203.626666666667,
+     "complete": true,
+     "cost": 4333.731466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 113,
+     "uses": 5213.866666666667,
+     "complete": true,
+     "cost": 5343.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 116,
+     "uses": 6251.626666666667,
+     "complete": true,
+     "cost": 6381.731466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 114,
+     "uses": 12333.653333333334,
+     "complete": true,
+     "cost": 12463.758133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 108,
+     "uses": 16397.653333333332,
+     "complete": true,
+     "cost": 16527.758133333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 116,
+     "uses": 24525.866666666665,
+     "complete": true,
+     "cost": 24655.971466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 110,
+     "uses": 32750.773333333334,
+     "complete": true,
+     "cost": 32880.87813333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 107,
+     "uses": 32603.466666666667,
+     "complete": true,
+     "cost": 32733.571466666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 103,
+     "uses": 1118.4533333333334,
+     "complete": true,
+     "cost": 1248.5581333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 112,
+     "uses": 1627.0933333333332,
+     "complete": true,
+     "cost": 1757.1981333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 62,
+     "uses": 637.9733333333334,
+     "complete": true,
+     "cost": 768.0781333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 284.53333333333336,
+     "complete": true,
+     "cost": 414.63813333333337,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 513.3333333333334,
+     "complete": true,
+     "cost": 643.4381333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 106,
+     "uses": 2175.4666666666667,
+     "complete": true,
+     "cost": 2305.5714666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 116,
+     "uses": 2175.4666666666667,
+     "complete": true,
+     "cost": 2305.5714666666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 120,
+     "uses": 24611.84,
+     "complete": true,
+     "cost": 24741.9448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 112,
+     "uses": 2664.0533333333333,
+     "complete": true,
+     "cost": 2794.1581333333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 115,
+     "uses": 4179.2,
+     "complete": true,
+     "cost": 4309.3048,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-5/1": {
+   "best": {
+    "profile": "semlink-v1-r8-m1",
+    "n": 600,
+    "ok": 123,
+    "uses": 4176.0,
+    "complete": true,
+    "cost": 4306.1048,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 305.45454545454544,
+     "complete": false,
+     "cost": 435.55934545454545,
+     "plan_cost": 473.33060645161294
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 494.54545454545456,
+     "complete": false,
+     "cost": 624.6502545454546,
+     "plan_cost": 733.9757677419354
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 11,
+     "ok": 0,
+     "uses": 640.0,
+     "complete": false,
+     "cost": 770.1048000000001,
+     "plan_cost": 904.2983483870969
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 11,
+     "ok": 0,
+     "uses": 1120.0,
+     "complete": false,
+     "cost": 1250.1048,
+     "plan_cost": 1505.588670967742
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 1466.6666666666667,
+     "complete": false,
+     "cost": 1596.7714666666668,
+     "plan_cost": 2117.2015741935484
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 12,
+     "ok": 1,
+     "uses": 1973.3333333333333,
+     "complete": false,
+     "cost": 2103.438133333333,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 13,
+     "ok": 2,
+     "uses": 1993.8461538461538,
+     "complete": false,
+     "cost": 2123.950953846154,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 13,
+     "ok": 2,
+     "uses": 2461.5384615384614,
+     "complete": false,
+     "cost": 2591.6432615384615,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 4416.0,
+     "complete": false,
+     "cost": 4546.1048,
+     "plan_cost": 6563.653187096775
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 5194.666666666667,
+     "complete": false,
+     "cost": 5324.771466666667,
+     "plan_cost": 7758.491896774193
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 10346.666666666666,
+     "complete": false,
+     "cost": 10476.771466666665,
+     "plan_cost": 15278.491896774192
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 13770.666666666666,
+     "complete": false,
+     "cost": 13900.771466666665,
+     "plan_cost": 20282.36286451613
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 20576.0,
+     "complete": false,
+     "cost": 20706.1048,
+     "plan_cost": 30292.685445161293
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 20597.333333333332,
+     "complete": false,
+     "cost": 20727.438133333333,
+     "plan_cost": 30315.911251612903
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 104,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 119,
+     "uses": 2654.6666666666665,
+     "complete": true,
+     "cost": 2784.7714666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 123,
+     "uses": 4176.0,
+     "complete": true,
+     "cost": 4306.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 123,
+     "uses": 4176.0,
+     "complete": true,
+     "cost": 4306.1048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 5210.666666666667,
+     "complete": true,
+     "cost": 5340.771466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 6207.2,
+     "complete": true,
+     "cost": 6337.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 12301.866666666667,
+     "complete": true,
+     "cost": 12431.971466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 16359.733333333334,
+     "complete": true,
+     "cost": 16489.838133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 24504.533333333333,
+     "complete": true,
+     "cost": 24634.638133333334,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 24522.666666666668,
+     "complete": true,
+     "cost": 24652.77146666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 32600.266666666666,
+     "complete": true,
+     "cost": 32730.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 32600.266666666666,
+     "complete": true,
+     "cost": 32730.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 1,
+     "uses": 623.2,
+     "complete": true,
+     "cost": 753.3048000000001,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 264.26666666666665,
+     "complete": true,
+     "cost": 394.37146666666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 50,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 30,
+     "uses": 1113.0666666666666,
+     "complete": true,
+     "cost": 1243.1714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 483.46666666666664,
+     "complete": true,
+     "cost": 613.5714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 68,
+     "uses": 1612.2666666666667,
+     "complete": true,
+     "cost": 1742.3714666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 99,
+     "uses": 2172.266666666667,
+     "complete": true,
+     "cost": 2302.371466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 114,
+     "uses": 2654.6666666666665,
+     "complete": true,
+     "cost": 2784.7714666666666,
+     "full": true
+    }
+   ]
+  },
+  "wifi/wifi-5/3": {
+   "best": {
+    "profile": "semlink-v1-r8-m1",
+    "n": 600,
+    "ok": 122,
+    "uses": 4179.2,
+    "complete": true,
+    "cost": 4309.3048,
+    "full": true
+   },
+   "rows": [
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 305.45454545454544,
+     "complete": false,
+     "cost": 435.55934545454545,
+     "plan_cost": 473.33060645161294
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 11,
+     "ok": 0,
+     "uses": 494.54545454545456,
+     "complete": false,
+     "cost": 624.6502545454546,
+     "plan_cost": 733.9757677419354
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 11,
+     "ok": 0,
+     "uses": 640.0,
+     "complete": false,
+     "cost": 770.1048000000001,
+     "plan_cost": 904.2983483870969
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 12,
+     "ok": 1,
+     "uses": 1026.6666666666667,
+     "complete": false,
+     "cost": 1156.7714666666668,
+     "plan_cost": 1505.588670967742
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 13,
+     "ok": 2,
+     "uses": 1476.923076923077,
+     "complete": false,
+     "cost": 1607.027876923077,
+     "plan_cost": 2117.2015741935484
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 11,
+     "ok": 0,
+     "uses": 2152.7272727272725,
+     "complete": false,
+     "cost": 2282.8320727272726,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 14,
+     "ok": 3,
+     "uses": 1954.2857142857142,
+     "complete": false,
+     "cost": 2084.3905142857143,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 1824.0,
+     "complete": false,
+     "cost": 1954.1048,
+     "plan_cost": 2801.072541935484
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 2261.3333333333335,
+     "complete": false,
+     "cost": 2391.4381333333336,
+     "plan_cost": 3412.6854451612903
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 3530.6666666666665,
+     "complete": false,
+     "cost": 3660.7714666666666,
+     "plan_cost": 5281.072541935484
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 4416.0,
+     "complete": false,
+     "cost": 4546.1048,
+     "plan_cost": 6563.653187096775
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 5194.666666666667,
+     "complete": false,
+     "cost": 5324.771466666667,
+     "plan_cost": 7758.491896774193
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 10346.666666666666,
+     "complete": false,
+     "cost": 10476.771466666665,
+     "plan_cost": 15278.491896774192
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 13770.666666666666,
+     "complete": false,
+     "cost": 13900.771466666665,
+     "plan_cost": 20282.36286451613
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 20576.0,
+     "complete": false,
+     "cost": 20706.1048,
+     "plan_cost": 30292.685445161293
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 20597.333333333332,
+     "complete": false,
+     "cost": 20727.438133333333,
+     "plan_cost": 30315.911251612903
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 15,
+     "ok": 4,
+     "uses": 27381.333333333332,
+     "complete": false,
+     "cost": 27511.438133333333,
+     "plan_cost": 40253.97576774193
+    },
+    {
+     "profile": "semlink-v1-r4-m2",
+     "n": 600,
+     "ok": 114,
+     "uses": 2180.5866666666666,
+     "complete": true,
+     "cost": 2310.6914666666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m1",
+     "n": 600,
+     "ok": 106,
+     "uses": 2657.866666666667,
+     "complete": true,
+     "cost": 2787.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r5-m2",
+     "n": 600,
+     "ok": 117,
+     "uses": 2657.866666666667,
+     "complete": true,
+     "cost": 2787.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m1",
+     "n": 600,
+     "ok": 122,
+     "uses": 4179.2,
+     "complete": true,
+     "cost": 4309.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r8-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 4179.2,
+     "complete": true,
+     "cost": 4309.3048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r10-m1",
+     "n": 600,
+     "ok": 124,
+     "uses": 5213.866666666667,
+     "complete": true,
+     "cost": 5343.971466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r12-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 6210.4,
+     "complete": true,
+     "cost": 6340.5048,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r24-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 12305.066666666668,
+     "complete": true,
+     "cost": 12435.171466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r32-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 16362.933333333332,
+     "complete": true,
+     "cost": 16493.03813333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 24507.733333333334,
+     "complete": true,
+     "cost": 24637.838133333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r48-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 24525.866666666665,
+     "complete": true,
+     "cost": 24655.971466666666,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m1",
+     "n": 600,
+     "ok": 125,
+     "uses": 32603.466666666667,
+     "complete": true,
+     "cost": 32733.571466666668,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m1",
+     "n": 600,
+     "ok": 1,
+     "uses": 658.4,
+     "complete": true,
+     "cost": 788.5047999999999,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r1-m8",
+     "n": 600,
+     "ok": 0,
+     "uses": 284.53333333333336,
+     "complete": true,
+     "cost": 414.63813333333337,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r16-m8",
+     "n": 600,
+     "ok": 58,
+     "uses": 2225.3866666666668,
+     "complete": true,
+     "cost": 2355.491466666667,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m1",
+     "n": 600,
+     "ok": 27,
+     "uses": 1146.24,
+     "complete": true,
+     "cost": 1276.3448,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r2-m6",
+     "n": 600,
+     "ok": 0,
+     "uses": 513.3333333333334,
+     "complete": true,
+     "cost": 643.4381333333333,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r3-m1",
+     "n": 600,
+     "ok": 60,
+     "uses": 1650.1333333333334,
+     "complete": true,
+     "cost": 1780.2381333333335,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r4-m1",
+     "n": 600,
+     "ok": 113,
+     "uses": 2185.7066666666665,
+     "complete": true,
+     "cost": 2315.8114666666665,
+     "full": true
+    },
+    {
+     "profile": "semlink-v1-r64-m2",
+     "n": 600,
+     "ok": 125,
+     "uses": 32603.466666666667,
+     "complete": true,
+     "cost": 32733.571466666668,
+     "full": true
+    }
+   ]
+  }
+ }
+}
